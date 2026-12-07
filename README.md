@@ -16,7 +16,8 @@ Materials for courses and training in quantitative analysis of single-cell and s
 3. [Exercise 1: QC and normalization](exercises/exercise-1/README.md).
 4. [Exercise 2: dimension reduction and sample effects](exercises/exercise-2/README.md).
 5. [Exercise 3: cell typing and marker checks](exercises/exercise-3/README.md).
-6. [Manifold teaser: Klein bottle](modules/klein-bottle/README.md).
+6. [Optional exercise: one spatial transcriptomics example](exercises/optional-spatial/README.md).
+7. [Manifold teaser: Klein bottle](modules/klein-bottle/README.md).
 
 Download the repository to open the HTML lessons in a browser. The 3D animations require WebGL support.
 
@@ -60,7 +61,17 @@ Study A's inherited teaching labels, Study B's deposited annotations, and automa
 
 **[Instructions and code](exercises/exercise-3/README.md)** · Base R
 
-## Run the exercises
+## Optional exercise: one spatial transcriptomics example
+
+Browse **SP1**, one 10x Visium ovarian cancer section from **GSE211956**, in the supplied interactive report. Compare tissue overlays, QC, gene expression, UMAP/t-SNE, and single-cell reference heatmaps. The report contains 2,884 retained spots and six expression clusters.
+
+[<img src="assets/figures/spatial-sp1-overview.jpg" width="600" alt="SP1 expression clusters over the supplied H&E tissue image">](exercises/optional-spatial/README.md)
+
+**[Browsing guide](exercises/optional-spatial/README.md)** · **[HTML report](exercises/optional-spatial/GSE211956_SP1_teaching_report.html)** · **[Sample and methods notes](exercises/optional-spatial/SP1_report.md)**
+
+Browsing only: no software installation or analysis run is required. Download the HTML report and open it in a browser. Spots can contain multiple cells; expression clusters are not validated cell-type assignments.
+
+## Run the R exercises
 
 Download the repository with **Code → Download ZIP** and extract it, or clone it:
 

@@ -22,6 +22,8 @@ def build() -> None:
         else:
             shutil.copy2(source, target)
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
+    optional = Path("exercises/optional-spatial")
+    shutil.copytree(ROOT / optional, SITE / optional, dirs_exist_ok=True)
     downloads = SITE / "downloads"
     downloads.mkdir(exist_ok=True)
     overrides = json.loads((ROOT / "provenance/repository-overrides.json").read_text(encoding="utf-8"))

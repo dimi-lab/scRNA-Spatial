@@ -52,3 +52,11 @@ The rebuilt home page and Exercise 2 guide were reviewed in the browser. The hom
 ## Animation screenshot previews
 
 Two screenshots were captured from the running Chromium lessons: the scRNA-seq whole-droplet scene and a rotated Klein bottle overview. Both appear before the materials list in the README and browser home page. Full captures, scene states, source hashes, crop rectangles, and preview hashes are recorded under `assets/figures/`. The source animations were not modified.
+
+## Optional SP1 spatial example
+
+The supplied standalone HTML report and companion Markdown note were added byte-for-byte under `exercises/optional-spatial/`; the import manifest now records 343 supplied entries. The tissue preview is decoded directly from the report's embedded JPEG. The added guide, home-page section, and Exercise 3 navigation place this optional browsing exercise after Exercise 3.
+
+The rebuilt site passed all 1,860 integration checks, including source hashes, report JavaScript syntax, internal anchors, companion-note links, and preservation of both originals in the site output. The optional report returned HTTP 200. Section-order checks confirmed that the optional section follows Exercise 3 in the README and browser home page.
+
+Browser smoke checks confirmed that the guide opens the report, the t-SNE control switches to perplexity 50, cluster C02 and COL1A1 can be selected, and the paired heatmaps switch to normalized abundance. No warning/error console entries were returned. Source images, QC decisions, values, clusters, and embeddings were not recomputed or edited. These checks verify integration and interaction, not new scientific validation.

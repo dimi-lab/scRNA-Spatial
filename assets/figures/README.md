@@ -12,6 +12,7 @@ Scientific figure previews derive from the supplied saved reference results, not
 | `exercise-3-markers.png` | `exercises/exercise-3/reference/figures/gene_EPCAM.png` | RGB PNG; original extent |
 | `scrna-animation-teaser.jpg` | `modules/scrna-animation/index.html`, chapter 04, whole-droplet view | Browser screenshot cropped to the rendered scene |
 | `klein-bottle-teaser.jpg` | `modules/klein-bottle/index.html`, rotated overview with controls hidden | Browser screenshot cropped to the main surface |
+| `spatial-sp1-overview.jpg` | Embedded image with alt text `SP1 original H and E tissue cluster map` in `exercises/optional-spatial/GSE211956_SP1_teaching_report.html` | Base64-decoded original JPEG bytes; no resizing, cropping, or analysis |
 
 The GitHub README links previews to their original full-resolution figures. The browser course guides also provide the source figures. Scientific definitions, label provenance, and caveats remain in each exercise's README.
 

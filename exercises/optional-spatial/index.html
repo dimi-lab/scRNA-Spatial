@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Optional exercise: one spatial transcriptomics example</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to exercise</a>
+<nav aria-label="Material navigation">
+  <a href="../../index.html">scRNA-Spatial</a>
+  <a href="../../guides/exercise-3.html">Exercise 3</a>
+  <a href="../../modules/klein-bottle/index.html">Manifold teaser</a>
+</nav>
+<main id="main">
+  <h1>Optional exercise: one spatial transcriptomics example</h1>
+  <p>Browse SP1, one ovarian cancer section measured with 10x Genomics Visium in GSE211956. The report includes H&E tissue, spatial spots, QC, normalization, UMAP/t-SNE, and reference heatmaps.</p>
+  <p><a href="GSE211956_SP1_teaching_report.html">Open the interactive report</a> · <a href="GSE211956_SP1_teaching_report.html" download>Download the standalone HTML</a> · <a href="SP1_report.md">Sample and methods notes</a></p>
+  <p>No software installation or analysis run is required. The downloaded report works offline, apart from its external reference links. This is a separate example from the datasets used in Exercises 1–3.</p>
+  <h2>Suggested browsing route</h2>
+  <ol>
+    <li><a href="GSE211956_SP1_teaching_report.html#cluster-embeddings">Compare UMAP, t-SNE, and tissue</a>. Select a spot or cluster and inspect the same selection across views. Try both t-SNE perplexities.</li>
+    <li><a href="GSE211956_SP1_teaching_report.html#explorer">Explore the tissue map</a>. Switch between clusters, QC metrics, and a gene; toggle H&E and excluded spots.</li>
+    <li><a href="GSE211956_SP1_teaching_report.html#qc">Review QC</a> and <a href="GSE211956_SP1_teaching_report.html#normalization">normalization</a>. Compare the distributions with their tissue context.</li>
+    <li><a href="GSE211956_SP1_teaching_report.html#celltype-heatmaps">Browse the paired reference heatmaps</a>. Compare relative gene patterns with normalized abundance.</li>
+  </ol>
+  <figure>
+    <a href="GSE211956_SP1_teaching_report.html"><img src="../../assets/figures/spatial-sp1-overview.jpg" width="600" height="612" alt="SP1 expression clusters over the supplied H&E tissue image"></a>
+    <figcaption>Saved tissue map from the supplied report: 2,884 retained spots and six expression clusters. The image is preserved unchanged.</figcaption>
+  </figure>
+  <h2>Discussion</h2>
+  <p>Does a group that separates in an embedding occupy a distinct tissue region? Does a gene pattern align with the cluster map? What additional evidence would support a cell-type interpretation?</p>
+  <p>Visium spots can contain multiple cells. Expression clusters and reference similarity do not establish pure cell types or tumour subclones. The report does not perform deconvolution, batch correction, or independent cell-type validation. SP1 has no matched single-cell donor in its reference.</p>
+  <p>Source: Denisenko et al. (2024), <a href="https://doi.org/10.1038/s41467-024-47271-y">Nature Communications 15:2860</a>; GSE211956, spatial sample GSM6506110. See the companion note for full attribution and methods.</p>
+  <p>The separate data pack and parent analysis archives mentioned in the note were not supplied and are not needed for browsing. No analysis was rerun during repository integration.</p>
+  <p><a href="../../index.html#optional-spatial">Back to materials</a></p>
+</main>
+<footer><a href="https://github.com/dimi-lab/scRNA-Spatial">dimi-lab/scRNA-Spatial</a></footer>
+</body>
+</html>

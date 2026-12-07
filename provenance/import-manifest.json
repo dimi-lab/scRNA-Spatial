@@ -2048,6 +2048,18 @@
       "source": "exercise3_README_v1_1.md",
       "sha256": "216071cddbd7df76f3ddf6d29e715fcf0da38db4429da24df7733b515fe5a1a5",
       "bytes": 24075
+    },
+    {
+      "path": "exercises/optional-spatial/GSE211956_SP1_teaching_report.html",
+      "source": "GSE211956_SP1_teaching_report (1).html",
+      "sha256": "ae5c4dedb6ba9c8ca7142c611cf6dfc341a80b8a5e53a48807c01c75896e4561",
+      "bytes": 9815837
+    },
+    {
+      "path": "exercises/optional-spatial/SP1_report.md",
+      "source": "SP1_report (1).md",
+      "sha256": "456bb4a727ac32c82c35ec5002bd8aacfdc5a21b5bc564c02c9b37ab279fde8e",
+      "bytes": 5980
     }
   ]
 }

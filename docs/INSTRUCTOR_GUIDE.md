@@ -1,6 +1,6 @@
 # Instructor guide
 
-The supplied lecture provides a teaching sequence. The three exercises implement the learning objectives on slides 9, 20, and 24. Slides 25–29 introduce spatial transcriptomics; no additional spatial coding exercise was supplied.
+The supplied lecture provides a teaching sequence. The three R exercises implement the learning objectives on slides 9, 20, and 24. Slides 25–29 introduce spatial transcriptomics. An optional browsing exercise after Exercise 3 uses the supplied SP1 spatial report; it requires no new analysis or software installation.
 
 | Teaching moment | Material | Discussion |
 |---|---|---|
@@ -9,11 +9,12 @@ The supplied lecture provides a teaching sequence. The three exercises implement
 | Slide 9 | Exercise 1 | QC policies, library denominators, fixed-cell normalization comparison |
 | Slide 20 | Exercise 2 | Coordinates, sample effects, confounding, sensitivity |
 | Slide 24 | Exercise 3 | Signature evidence, label provenance, reference matching, gradients |
+| Slides 25–29 | Optional SP1 spatial example | Browse one Visium section, connect embeddings to tissue, inspect QC/expression, and compare reference heatmaps. |
 | Advanced-analysis teaser | `modules/klein-bottle/` | Local dimension versus ambient dimension; a crossing in the immersion is not a surface junction. This is a topology analogy, not the manifold inferred by UMAP. |
 
 ## Before class
 
-1. Build and serve the site using the root README commands. Open each browser lesson on the presentation computer.
+1. Open each browser lesson and the optional SP1 report on the presentation computer. Site preview instructions for maintainers are in the [quick start](QUICKSTART.md).
 2. Use an R environment to run each exercise's `run_all.R`. Install Exercise 2 dependencies before class. See the recorded versions in its README/provenance.
 3. Compare outputs with the bundled reference results and run the package tests below.
 4. Distribute the full repository or the site builder's individual exercise ZIPs. Each exercise includes standalone inputs. Students can start at Exercise 2 or 3 without first recomputing earlier outputs.
@@ -33,6 +34,14 @@ For a deliberate updated analysis, use the packaged export helpers and manifests
 - Study B supplies deposited annotations mapped to broad groups. They are not a gold standard for Study A. Automatic proposals remain proposals.
 - The procedure animation's tissue, fluorescence, and five-cell molecular model are constructed and separate from the GEO cohorts.
 - Preserve missing groups and genes as missing. Do not convert absence of evidence to zeros or validated identity.
+
+## Optional spatial browsing exercise
+
+Use [the SP1 browsing guide](../exercises/optional-spatial/README.md) after Exercise 3. The supplied report presents one section from GSE211956, with 2,884 retained spots and six expression clusters. It is a separate dataset from the Study A/Study B exercises and does not consume their outputs.
+
+The suggested route moves from linked UMAP/t-SNE/tissue views to QC, normalization, gene overlays, and paired spatial/reference heatmaps. Students browse saved analyses; no rerun or installation is required. Treat spots as potentially mixed-cell measurements. Reference similarity does not establish pure cell types or tumour subclones, and SP1 has no matched single-cell donor in this reference.
+
+The original HTML and companion note are preserved. The separate data pack and parent analysis archives mentioned in the note were not supplied; they are unnecessary for browsing and are not claimed to be bundled.
 
 ## Existing R checks
 

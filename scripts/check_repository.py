@@ -76,7 +76,7 @@ def links(path: Path, base: Path, allow_downloads: bool = False) -> None:
             ids = parser.ids if target == path else HTML(target.read_text(encoding="utf-8")).ids
             check(unquote(url.fragment) in ids,
                   f"Missing fragment: {path.relative_to(base)} -> {reference}", "fragments")
-    if path == base / "index.html" or path.parent == base / "guides":
+    if path == base / "index.html" or path.parent == base / "guides" or path == base / "exercises/optional-spatial/index.html":
         for image in parser.images:
             check(bool(image.get("alt")), f"Image without alt text: {path}", "accessibility")
 
@@ -147,14 +147,17 @@ def validate(site: Path | None) -> None:
     study_b = rows(ex3 / "data/B/GSE165897_cellInfo_HGSOC.tsv.gz", "\t")
     check(len(study_b) == len({x['cell'] for x in study_b}) == 51786,
           "Study B deposited cell count/uniqueness differs", "handoffs")
-    authored = [ROOT / "index.html", *sorted((ROOT / "guides").glob("*.html"))]
+    authored = [ROOT / "index.html", *sorted((ROOT / "guides").glob("*.html")),
+                ROOT / "exercises/optional-spatial/index.html"]
     lessons = [ROOT / f"modules/{name}/index.html" for name in ("scaling", "scrna-animation", "klein-bottle")]
+    lessons.append(ROOT / "exercises/optional-spatial/GSE211956_SP1_teaching_report.html")
     for path in authored + lessons:
         links(path, ROOT, allow_downloads=True)
     for path in lessons:
         syntax(path)
     markdown = [ROOT / "README.md", ROOT / "NOTICE.md", *sorted((ROOT / "docs").glob("*.md")),
-                ROOT / "assets/figures/README.md", ROOT / "modules/scrna-animation/README.md"]
+                ROOT / "assets/figures/README.md", ROOT / "modules/scrna-animation/README.md",
+                ROOT / "exercises/optional-spatial/README.md", ROOT / "exercises/optional-spatial/SP1_report.md"]
     for path in markdown:
         for reference in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
             url = urlsplit(reference)
@@ -171,10 +174,17 @@ def validate(site: Path | None) -> None:
     if site:
         check((site / ".nojekyll").is_file(), "Missing .nojekyll", "site")
         for path in [site / "index.html", *sorted((site / "guides").glob("*.html")),
-                     *[site / f"modules/{name}/index.html" for name in ("scaling", "scrna-animation", "klein-bottle")]]:
+                     *[site / f"modules/{name}/index.html" for name in ("scaling", "scrna-animation", "klein-bottle")],
+                     site / "exercises/optional-spatial/index.html",
+                     site / "exercises/optional-spatial/GSE211956_SP1_teaching_report.html"]:
             check(path.is_file(), f"Missing built page: {path}", "site")
             if path.is_file():
                 links(path, site)
+        for entry in imported:
+            if entry["path"].startswith("exercises/optional-spatial/"):
+                path = site / entry["path"]
+                check(path.is_file() and digest(path) == entry["sha256"],
+                      f"Built optional spatial source differs: {entry['path']}", "site_hashes")
         for n in (1, 2, 3):
             archive = site / f"downloads/exercise-{n}.zip"
             check(archive.is_file(), f"Missing download: {archive}", "bundles")

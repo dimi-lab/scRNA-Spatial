@@ -34,6 +34,12 @@ The walkthrough and complete workflow are alternatives. Running both may repeat 
 
 The supplied reference runs used R 4.5.3; use the package-specific recorded environment when numerical reproducibility matters. Newer or different numerical libraries may change embeddings. Dense matrices need available RAM; no universal runtime or memory minimum was established by this integration.
 
+## Optional spatial example
+
+After Exercise 3, [browse the SP1 spatial transcriptomics example](../exercises/optional-spatial/README.md). Download and open its [standalone HTML report](../exercises/optional-spatial/GSE211956_SP1_teaching_report.html) in a browser. No R, Python, or installation is required for this optional exercise.
+
+Compare the same spots across tissue, UMAP, and t-SNE; inspect QC and gene overlays; then browse the paired reference heatmaps. This example uses GSE211956, a separate dataset from the three R exercises.
+
 ## What to turn in
 
 Use your instructor's assignment requirements. Suggested discussion prompts:

@@ -2,7 +2,7 @@
 
 The source materials were supplied by the course instructor and imported on December 7, 2026. Their embedded editor instructions were treated as source documentation; the integration scope was the user's request to prepare a local GitHub repository with six teaching components and key exercise figures.
 
-`import-manifest.json` records 341 supplied entries: original relative path, source archive/member or supplied filename, byte count, and SHA-256. It is the baseline record, rather than a claim that historical analyses were rerun during this integration.
+`import-manifest.json` records supplied entries: original relative path, source archive/member or supplied filename, byte count, and SHA-256. It is the baseline record, rather than a claim that historical analyses were rerun during this integration.
 
 `repository-overrides.json` records changes to Git configuration and course-specific documentation. The original exercise `.gitattributes` rules would normalize CRLF CSVs to LF, invalidating supplied source and package hashes after a checkout. A final `* -text` rule disables newline conversion. Their original bytes are archived under `source-gitattributes/`, and the site builder restores those configuration originals in downloadable exercise ZIPs.
 
@@ -15,3 +15,5 @@ The two supplied Klein bottle HTML files have identical SHA-256 hashes. A single
 The supplied scRNA animation HTML is preserved as `modules/scrna-animation/index.html`. Its Markdown preservation record mentions separately extracted component sources and prior validation screenshots, but those files were not supplied. This repository does not claim to include them. No exercise instructor-reference HTML was supplied either; optional report builders already in the archives remain available.
 
 New files comprise the repository README/home page, browser exercise guides, course documentation, traceable reduced figure previews, integration scripts, notices, Git configuration, and GitHub workflows. Figure provenance is in `assets/figures/README.md`; current preparation checks are in `docs/VALIDATION.md`.
+
+The optional SP1 spatial browsing example was added from two later-supplied files: `GSE211956_SP1_teaching_report (1).html` and `SP1_report (1).md`. Their bytes are preserved under `exercises/optional-spatial/`, with filenames aligned to the companion note's existing report link. The home-page tissue preview is decoded directly from an embedded JPEG in the report. A short browsing guide and site navigation were added; no analysis, annotation, embedding, or QC result was recomputed. The note's separately mentioned data pack and parent analysis archives were not supplied.

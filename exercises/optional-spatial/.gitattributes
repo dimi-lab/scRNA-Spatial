@@ -1,0 +1,3 @@
+# Preserve the supplied standalone report and companion note byte-for-byte.
+GSE211956_SP1_teaching_report.html -text
+SP1_report.md -text

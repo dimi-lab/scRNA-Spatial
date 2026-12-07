@@ -34,6 +34,7 @@
     <li><a href="guides/exercise-1.html">Exercise 1: QC and normalization</a>.</li>
     <li><a href="guides/exercise-2.html">Exercise 2: dimension reduction and sample effects</a>.</li>
     <li><a href="guides/exercise-3.html">Exercise 3: cell typing and marker checks</a>.</li>
+    <li><a href="exercises/optional-spatial/index.html">Optional exercise: one spatial transcriptomics example</a>.</li>
     <li><a href="modules/klein-bottle/index.html">Manifold teaser: Klein bottle</a>.</li>
   </ol>
   <p><a href="lectures/quantitative-single-cell-spatial-transcriptomics.pdf">Download the lecture slides (PDF)</a>.</p>
@@ -77,6 +78,16 @@
       <a href="assets/figures/exercise-3-markers.png"><img src="assets/figures/exercise-3-markers.png" width="1600" height="1050" loading="lazy" alt="EPCAM expression over the supplied t-SNE coordinates"></a>
       <figcaption>EPCAM expression on the supplied t-SNE coordinates. Study A's labels are teaching inferences; reference matches are proposals.</figcaption>
     </figure>
+    <section id="optional-spatial" aria-labelledby="optional-spatial-title">
+      <h2 id="optional-spatial-title">Optional exercise: one spatial transcriptomics example</h2>
+      <p>Browse SP1, one 10x Visium ovarian cancer section from GSE211956. Compare tissue overlays, QC, gene expression, UMAP/t-SNE, and single-cell reference heatmaps in the supplied report.</p>
+      <p><a href="exercises/optional-spatial/index.html">Browsing guide</a> · <a href="exercises/optional-spatial/GSE211956_SP1_teaching_report.html">Open the interactive report</a> · <a href="exercises/optional-spatial/GSE211956_SP1_teaching_report.html" download>Download HTML report</a></p>
+      <figure>
+        <a href="exercises/optional-spatial/GSE211956_SP1_teaching_report.html"><img src="assets/figures/spatial-sp1-overview.jpg" width="600" height="612" loading="lazy" alt="SP1 expression clusters over the supplied H&E tissue image"></a>
+        <figcaption>Supplied tissue map: 2,884 retained spots and six expression clusters. Spots can contain multiple cells; cluster colors do not establish cell types.</figcaption>
+      </figure>
+      <p>Browsing only. No software installation or analysis run is required.</p>
+    </section>
   </section>
 
   <h2 id="manifold">Manifold teaser</h2>
@@ -86,7 +97,7 @@
   <p>Download and extract an exercise ZIP. Open R or RStudio in the extracted folder and run:</p>
   <pre><code>source("START_HERE.R")</code></pre>
   <p>For the complete workflow, use <code>source("run_all.R")</code> instead. Each exercise includes standalone inputs and saved reference results. Exercise 2's guide explains dependency installation and the base-R replay option.</p>
-  <p>The browser animations need WebGL support. Spatial transcriptomics is covered in the lecture; the three coding exercises use scRNA-seq. Figures above are supplied saved results.</p>
+  <p>The browser animations need WebGL support. The three R exercises use scRNA-seq; the optional spatial example is a standalone browser report. Figures above are supplied saved results.</p>
 </main>
 <footer><a href="https://github.com/dimi-lab/scRNA-Spatial">dimi-lab/scRNA-Spatial</a></footer>
 </body>
