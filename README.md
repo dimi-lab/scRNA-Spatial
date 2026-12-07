@@ -18,7 +18,7 @@ Materials for courses and training in quantitative analysis of single-cell and s
 5. [Exercise 3: cell typing and marker checks](exercises/exercise-3/README.md).
 6. [Manifold teaser: Klein bottle](modules/klein-bottle/README.md).
 
-The HTML animations run in a browser. GitHub's file viewer shows their source; use the local preview below or GitHub Pages to run them.
+Download the repository to open the HTML lessons in a browser. The 3D animations require WebGL support.
 
 ## Single-cell scaling
 
@@ -78,26 +78,3 @@ source("run_all.R")
 ```
 
 Each exercise includes its own inputs and saved reference results. Exercise 2 requires a one-time `source("install_dependencies.R")` if its packages are missing. To replay its saved plots using base R only, use `source("REPLAY_PLOTS.R")`.
-
-## Preview the browser pages
-
-The preview includes the animations, exercise guides, figures, and standalone exercise downloads. Python 3.10+ is sufficient; no Python packages are needed for the site tools.
-
-```bash
-python scripts/build_site.py
-python -m http.server 8000 --bind 127.0.0.1 --directory _site
-```
-
-Open <http://127.0.0.1:8000>. The 3D animations need WebGL support. [GitHub Pages setup](docs/PUBLISHING.md).
-
-## Data and reproducibility
-
-The three coding exercises use scRNA-seq; the lecture also covers spatial transcriptomics. The procedure animation uses a separate constructed teaching model.
-
-Source code, data, and reference results retain their supplied provenance. The [import manifest](provenance/import-manifest.json), [Git configuration overrides](provenance/repository-overrides.json), and [figure sources](assets/figures/README.md) document the integration. See [validation](docs/VALIDATION.md) for checks performed and [NOTICE.md](NOTICE.md) for attribution and reuse.
-
-```bash
-python scripts/check_repository.py
-python scripts/build_site.py
-python scripts/check_repository.py --site _site
-```
