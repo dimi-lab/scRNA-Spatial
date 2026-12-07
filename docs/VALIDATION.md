@@ -60,3 +60,7 @@ The supplied standalone HTML report and companion Markdown note were added byte-
 The rebuilt site passed all 1,860 integration checks, including source hashes, report JavaScript syntax, internal anchors, companion-note links, and preservation of both originals in the site output. The optional report returned HTTP 200. Section-order checks confirmed that the optional section follows Exercise 3 in the README and browser home page.
 
 Browser smoke checks confirmed that the guide opens the report, the t-SNE control switches to perplexity 50, cluster C02 and COL1A1 can be selected, and the paired heatmaps switch to normalized abundance. No warning/error console entries were returned. Source images, QC decisions, values, clusters, and embeddings were not recomputed or edited. These checks verify integration and interaction, not new scientific validation.
+
+## Updated lecture presentation
+
+The later-supplied main-and-supplementary PDF replaces the canonical lecture file without changing its path. The copy matches the supplied file byte-for-byte and opens as 51 pages. Representative pages were rendered and inspected; the Exercise 1, 2, and 3 headings remain at pages 9, 20, and 24, preserving guide links. The current import hash and superseded Git revision are recorded in provenance. The supplied PDF content was not edited.

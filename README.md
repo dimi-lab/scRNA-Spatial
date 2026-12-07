@@ -2,7 +2,7 @@
 
 Materials for courses and training in quantitative analysis of single-cell and spatial transcriptomics.
 
-[Repository](https://github.com/dimi-lab/scRNA-Spatial) · [Lecture slides (PDF)](lectures/quantitative-single-cell-spatial-transcriptomics.pdf) · [Setup instructions](docs/QUICKSTART.md) · [Instructor guide](docs/INSTRUCTOR_GUIDE.md)
+[Repository](https://github.com/dimi-lab/scRNA-Spatial) · [Lecture slides and supplementary material (PDF)](lectures/quantitative-single-cell-spatial-transcriptomics.pdf) · [Setup instructions](docs/QUICKSTART.md) · [Instructor guide](docs/INSTRUCTOR_GUIDE.md)
 
 | scRNA-seq animation | Manifold explorer |
 | :---: | :---: |

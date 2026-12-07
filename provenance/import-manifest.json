@@ -2027,9 +2027,9 @@
     },
     {
       "path": "lectures/quantitative-single-cell-spatial-transcriptomics.pdf",
-      "source": "Quantitative Analysis of single-cell and spatial transcriptomics_main.pdf",
-      "sha256": "40a7c7299041f84f79b45d74f64115a2cf79903ca93c48eb208f76421c199e22",
-      "bytes": 10820881
+      "source": "Quantitative Analysis of single-cell and spatial transcriptomics_main_supplementary.pdf",
+      "sha256": "6c04c36b57431f2cd861a4c9ade614c4995fcedb931ebff7650460dd5f72a8e3",
+      "bytes": 18229331
     },
     {
       "path": "provenance/source-readmes/exercise1_README.md",

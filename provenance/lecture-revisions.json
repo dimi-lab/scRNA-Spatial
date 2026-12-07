@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "path": "lectures/quantitative-single-cell-spatial-transcriptomics.pdf",
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "change": "Replace the lecture PDF with the user-supplied main and supplementary presentation; keep existing lecture URLs and exercise page anchors.",
+      "previous": {
+        "path": "lectures/quantitative-single-cell-spatial-transcriptomics.pdf",
+        "source": "Quantitative Analysis of single-cell and spatial transcriptomics_main.pdf",
+        "sha256": "40a7c7299041f84f79b45d74f64115a2cf79903ca93c48eb208f76421c199e22",
+        "bytes": 10820881
+      },
+      "previous_git_revision": "ded0b1143c55e2a92a42a23c09e0c4f6301fc3cb:lectures/quantitative-single-cell-spatial-transcriptomics.pdf",
+      "current": {
+        "path": "lectures/quantitative-single-cell-spatial-transcriptomics.pdf",
+        "source": "Quantitative Analysis of single-cell and spatial transcriptomics_main_supplementary.pdf",
+        "sha256": "6c04c36b57431f2cd861a4c9ade614c4995fcedb931ebff7650460dd5f72a8e3",
+        "bytes": 18229331
+      },
+      "pages": 51,
+      "exercise_pages": {
+        "exercise_1": 9,
+        "exercise_2": 20,
+        "exercise_3": 24
+      }
+    }
+  ]
+}
