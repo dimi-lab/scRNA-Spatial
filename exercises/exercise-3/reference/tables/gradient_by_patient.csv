@@ -1,0 +1,6 @@
+"patient","n_cells","rho_check_gene_MYL9","rho_library_depth","MYL9_detected_fraction","interpretation"
+"PT-3232",22,0.369800547981062,0.0244600455330985,0.545454545454545,"Descriptive within-patient comparison"
+"PT-5150",114,0.33835681048476,0.240906263295658,0.43859649122807,"Descriptive within-patient comparison"
+"PT-6885",267,0.367144756799874,0.167198412938285,0.528089887640449,"Descriptive within-patient comparison"
+"PT-4806",339,0.450363493215098,0.251827249876857,0.607669616519174,"Descriptive within-patient comparison"
+"PT-3401",483,0.358139930414689,0.260988963946348,0.53416149068323,"Descriptive within-patient comparison"

@@ -1,0 +1,11 @@
+"reference_group","available_panel_genes","eligible"
+"B",2,TRUE
+"Endothelial",2,TRUE
+"Epithelial",4,TRUE
+"Fibroblast",3,TRUE
+"Mast",0,FALSE
+"Mesothelial",3,TRUE
+"Myeloid",4,TRUE
+"NK_ILC",4,TRUE
+"Plasma",3,TRUE
+"T",3,TRUE

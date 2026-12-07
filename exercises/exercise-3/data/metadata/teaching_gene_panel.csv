@@ -1,0 +1,21 @@
+order,gene,panel_class,display_group,teaching_note
+1,TP53,Cancer gene,Cancer gene,Tumor-suppressor / p53 pathway; RNA counts do not reveal mutation status.
+2,BRCA1,Cancer gene,Cancer gene,DNA repair / hereditary cancer context; an RNA zero is not a BRCA1 loss call.
+3,BRCA2,Cancer gene,Cancer gene,DNA repair / hereditary cancer context; an RNA zero is not a BRCA2 loss call.
+4,MYC,Cancer gene,Cancer gene,Proto-oncogene / transcriptional regulation; expression is not evidence of amplification.
+5,KRAS,Cancer gene,Cancer gene,Proto-oncogene / RAS signaling; transcript abundance is not an activating-mutation call.
+6,EPCAM,Lineage/context marker,Epithelial,Epithelial-associated marker; not specific evidence of malignancy.
+7,KRT8,Lineage/context marker,Epithelial,Epithelial cytokeratin; interpret with other markers.
+8,KRT18,Lineage/context marker,Epithelial,Epithelial cytokeratin; interpret with other markers.
+9,PAX8,Lineage/context marker,Ovarian epithelial,Mullerian/ovarian epithelial context in this study; neither ovarian-exclusive nor malignancy-specific.
+10,MUC16,Lineage/context marker,Ovarian epithelial,CA125-associated ovarian epithelial/tumor context; not a stand-alone malignant-cell call.
+11,PTPRC,Lineage/context marker,Pan-immune,CD45 / leukocyte-associated marker.
+12,CD3D,Lineage/context marker,T lineage,T-cell receptor complex component.
+13,CD3E,Lineage/context marker,T lineage,T-cell receptor complex component.
+14,NKG7,Lineage/context marker,Cytotoxic T / NK,Cytotoxic lymphocyte program; not NK-specific.
+15,MS4A1,Lineage/context marker,B lineage,CD20 / B-cell-associated marker; not all antibody-secreting states express it.
+16,CD79A,Lineage/context marker,B lineage,B-lineage-associated marker; native gene row is not deposited in every sample.
+17,LYZ,Lineage/context marker,Myeloid,Myeloid-associated marker; not a stand-alone cell label.
+18,LST1,Lineage/context marker,Myeloid,Myeloid-associated marker; not a stand-alone cell label.
+19,COL1A1,Lineage/context marker,Fibroblast / ECM,Collagen / fibroblast-rich ECM program; not exclusive to fibroblasts.
+20,PECAM1,Lineage/context marker,Endothelial,CD31 / endothelial-associated program in this context; not absolutely lineage-specific.

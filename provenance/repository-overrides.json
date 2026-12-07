@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "overrides": [
+    {
+      "path": "exercises/exercise-1/.gitattributes",
+      "original_copy": "provenance/source-gitattributes/exercise-1.gitattributes",
+      "original_sha256": "3cc5a40dfc5ee5ed75df30d75f42008036ee9ddbbd2660b0184f2ca55bc75bff",
+      "repository_sha256": "d266f9b1e5dafc59f7b21a09bf85ff192e505da0c4ebbdd14616c4cd56a8b533",
+      "reason": "Disable newline conversion so original CSV, text, and manifest bytes survive Git checkout. Download bundles restore the original configuration.",
+      "restore_in_download": true
+    },
+    {
+      "path": "exercises/exercise-2/.gitattributes",
+      "original_copy": "provenance/source-gitattributes/exercise-2.gitattributes",
+      "original_sha256": "871bb1a7b766124bee6d27b2e2eb6f65ca99d1ae8fa4656b259f675a5375ccb0",
+      "repository_sha256": "1a09d1432ea5655a7e2a397b437f47ca309c6e4e67628ced2f936d28b5817257",
+      "reason": "Disable newline conversion so original CSV, text, and manifest bytes survive Git checkout. Download bundles restore the original configuration.",
+      "restore_in_download": true
+    },
+    {
+      "path": "exercises/exercise-3/.gitattributes",
+      "original_copy": "provenance/source-gitattributes/exercise-3.gitattributes",
+      "original_sha256": "7deab05540c5cb4b2bff587906383d27dc7ad9b6b9147a3f7ac558766166d0be",
+      "repository_sha256": "465b97054d643ae3e395f5ff0a7133ccd965a7c9fe6e2d5f8524427e28facc3a",
+      "reason": "Disable newline conversion so original CSV, text, and manifest bytes survive Git checkout. Download bundles restore the original configuration.",
+      "restore_in_download": true
+    },
+    {
+      "path": "exercises/exercise-1/README.md",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-1/README.md",
+      "original_sha256": "30cd952ba00d8c692df5a41ae99dadb634e4b32adab837027880c65c6b3702c6",
+      "repository_sha256": "60d51b0ca2a105c32de928cf956d133dc8749c454da3f4592854c44aea087491",
+      "restore_in_download": false,
+      "reason": "Remove course-specific branding for reuse in future courses and training; analysis code, data, and results are unchanged."
+    },
+    {
+      "path": "exercises/exercise-2/README.md",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-2/README.md",
+      "original_sha256": "03df891eb6512cee5fd852d816c19b3ce18137773d59d68a32c0afc6eb0b148d",
+      "repository_sha256": "79a262c13f79bf19212111923fe20f8a610f6d527f0e90feb984a02bc2434195",
+      "restore_in_download": false,
+      "reason": "Remove course-specific branding for reuse in future courses and training; analysis code, data, and results are unchanged."
+    },
+    {
+      "path": "exercises/exercise-3/README.md",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-3/README.md",
+      "original_sha256": "216071cddbd7df76f3ddf6d29e715fcf0da38db4429da24df7733b515fe5a1a5",
+      "repository_sha256": "00aff1f7fd5b5ff58d05d69bd4dea4471e640f8364268ced43babb4eda24ead8",
+      "restore_in_download": false,
+      "reason": "Remove course-specific branding for reuse in future courses and training; analysis code, data, and results are unchanged."
+    },
+    {
+      "path": "exercises/exercise-3/NOTICE.md",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-3/NOTICE.md",
+      "original_sha256": "e53f82d09b73e86cfd4e577ff14d65349b8d43392c0146dae4f5ea53db19ff6f",
+      "repository_sha256": "dd6686d2db659d7c67ae9c78efc9f3ebab5cf7534539529df42a8b6a17f3fa40",
+      "restore_in_download": false,
+      "reason": "Remove course-specific branding for reuse in future courses and training; analysis code, data, and results are unchanged."
+    },
+    {
+      "path": "exercises/exercise-3/instructor/report_template.txt",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-3/instructor/report_template.txt",
+      "original_sha256": "b0ff3415393c221e61265b2880e6beeaf7941567c34edcc73513456b91dfbc84",
+      "repository_sha256": "f03243f761e8217bf6154848e162a95b6cb45bc3d8e30b7974948a18ab095d01",
+      "restore_in_download": false,
+      "reason": "Remove course-specific branding for reuse in future courses and training; analysis code, data, and results are unchanged."
+    },
+    {
+      "path": "exercises/exercise-1/MANIFEST_SHA256.csv",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-1/MANIFEST_SHA256.csv",
+      "original_sha256": "6193d7073dd467a38c0aac13e7f65bc939a54ef33f1bfb5e80161e8c0a305bb6",
+      "repository_sha256": "a5d5f90e9a48830635949488ca9b695d14eb856e56ad49a4b66ff45abfb175e2",
+      "restore_in_download": false,
+      "reason": "Update package checksums for the documented branding-only text changes. The archived original manifest remains available."
+    },
+    {
+      "path": "exercises/exercise-2/MANIFEST_SHA256.csv",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-2/MANIFEST_SHA256.csv",
+      "original_sha256": "c2ec7475395a4ebb0545644809521c74afcbb9f445b17e665675477043299f9d",
+      "repository_sha256": "f68c607838a3ec9d19ea2347e7b3987502f54ab9860f191d2d914cec9833dc1d",
+      "restore_in_download": false,
+      "reason": "Update package checksums for the documented branding-only text changes. The archived original manifest remains available."
+    },
+    {
+      "path": "exercises/exercise-3/MANIFEST_SHA256.csv",
+      "original_copy": "provenance/source-package-documents/exercises/exercise-3/MANIFEST_SHA256.csv",
+      "original_sha256": "b2c4cde45d87e5d477d4361768558730f7241b509d9b6870800a8c4d0b2be85f",
+      "repository_sha256": "eae586ec74cbc0e46e5b54893c0204e547e994ed31b127520189bf7a2201be3d",
+      "restore_in_download": false,
+      "reason": "Update package checksums for the documented branding-only text changes. The archived original manifest remains available."
+    }
+  ]
+}

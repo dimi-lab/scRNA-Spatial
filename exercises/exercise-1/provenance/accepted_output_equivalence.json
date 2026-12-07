@@ -1,0 +1,142 @@
+[
+  {
+    "file": "qc/output/figures/01_cell_metrics.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/figures/02_joint_qc.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/figures/03_mito_counts.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/figures/04_before_after.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/figures/05_review_metrics.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/figures/06_overlap.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/figures/07_retention.png",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/cell_decisions.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/cells_excluded_primary.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/filter_decisions.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/flag_counts.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/flag_overlap.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/inspect_example_cells.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/keep_plus_doublets_cell_ids.txt",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/keep_primary_cell_ids.txt",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/retained_cells_for_review.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/sample_retention.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "qc/output/tables/sample_thresholds.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/figures/01_before.png",
+    "byte_identical": true
+  },
+  {
+    "file": "output/figures/02_after.png",
+    "byte_identical": true
+  },
+  {
+    "file": "output/figures/03_after_fixed_order.png",
+    "byte_identical": true
+  },
+  {
+    "file": "output/figures/04_raw.png",
+    "byte_identical": true
+  },
+  {
+    "file": "output/figures/05_logcpm.png",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/after_column_order.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/after_panel.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/before_column_order.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/before_panel.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/descriptive_diagnostics.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/displayed_genes.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/logcpm_column_order.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/logcpm_panel.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/patient_by_inferred_group.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/raw_column_order.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/raw_panel.csv",
+    "byte_identical": true
+  },
+  {
+    "file": "output/tables/selected_1000_cells.csv",
+    "byte_identical": true
+  }
+]

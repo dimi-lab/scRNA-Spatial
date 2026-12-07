@@ -1,0 +1,26 @@
+[
+  {
+    "sample_file": "PT-2834_logcpm.rds",
+    "byte_identical_to_earlier_exercise1": true
+  },
+  {
+    "sample_file": "PT-3232_logcpm.rds",
+    "byte_identical_to_earlier_exercise1": true
+  },
+  {
+    "sample_file": "PT-3401_logcpm.rds",
+    "byte_identical_to_earlier_exercise1": true
+  },
+  {
+    "sample_file": "PT-4806_logcpm.rds",
+    "byte_identical_to_earlier_exercise1": true
+  },
+  {
+    "sample_file": "PT-5150_logcpm.rds",
+    "byte_identical_to_earlier_exercise1": true
+  },
+  {
+    "sample_file": "PT-6885_logcpm.rds",
+    "byte_identical_to_earlier_exercise1": true
+  }
+]

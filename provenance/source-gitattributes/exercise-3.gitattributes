@@ -1,0 +1,6 @@
+*.rds binary
+*.gz binary
+*.png binary
+*.R text eol=lf
+*.md text eol=lf
+*.csv text eol=lf

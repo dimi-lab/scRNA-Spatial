@@ -1,0 +1,58 @@
+{
+  "image_width": 1792,
+  "image_height": 862,
+  "original_image_width": 2048,
+  "original_image_height": 986,
+  "coordinate_frame": "1792 x 862 display-sized working frame; resize original to this frame before overlaying pixels",
+  "x_tick_pixels": [
+    267.5,
+    425.5,
+    583.0,
+    740.5,
+    898.0,
+    1055.5,
+    1213.0,
+    1370.5,
+    1528.0
+  ],
+  "x_tick_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+  ],
+  "y_tick_pixels": [
+    738.0,
+    684.5,
+    631.5,
+    578.0,
+    525.0,
+    472.0,
+    418.5
+  ],
+  "y_tick_log10_counts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "estimated_center_uncertainty_pixels": 2.5,
+  "uncertainty_meaning": "Illustrative digitization uncertainty only; not statistical confidence intervals.",
+  "method": "Manual visual selection of visible marker centers; least-squares affine calibration in year and log10(count). No OCR.",
+  "pixel_to_year_coefficients": [
+    0.0063478622230040225,
+    2007.2999723827545
+  ],
+  "pixel_to_log10_count_coefficients": [
+    -0.01879191245094825,
+    13.865752235030433
+  ]
+}

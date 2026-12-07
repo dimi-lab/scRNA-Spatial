@@ -1,0 +1,7 @@
+"flag","role","cells","already_excluded","otherwise_retained"
+"low_umi","Exclude under primary policy",0,0,0
+"low_genes","Exclude under primary policy",0,0,0
+"high_mito","Exclude under primary policy",379,379,0
+"review_high_complexity","Review; no automatic primary exclusion",129,0,129
+"review_stress","Review; no automatic primary exclusion",0,0,0
+"predicted_doublet","Review; no automatic primary exclusion",1233,19,1214

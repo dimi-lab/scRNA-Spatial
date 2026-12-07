@@ -1,0 +1,29 @@
+"check","pass"
+"26 fixed marker genes",TRUE
+"Same 11 group positions",TRUE
+"Six shared resolved groups",TRUE
+"Unresolved excluded from relative reference",TRUE
+"A means preserved",TRUE
+"A detection is percentage",TRUE
+"A patient coverage preserved",TRUE
+"A absent groups are NA",TRUE
+"A absent groups not zero-filled",TRUE
+"A detection in 0 to 100",TRUE
+"B means preserved",TRUE
+"B detection is percentage",TRUE
+"B patient coverage preserved",TRUE
+"B absent groups are NA",TRUE
+"B absent groups not zero-filled",TRUE
+"B detection in 0 to 100",TRUE
+"Shared center computed once",TRUE
+"Shared standard deviation computed once",TRUE
+"Shared standardized row means are zero",TRUE
+"Shared standardized row SDs are one",TRUE
+"Exact z values not clipped",TRUE
+"Gene order is one shared permutation",TRUE
+"Shared mean color limit",TRUE
+"Measured CD79A zero retained",TRUE
+"CD79A partial patient coverage retained",TRUE
+"Invariant row SD stays missing",TRUE
+"Invariant relative values not imputed",TRUE
+"Unavailable gene stays NA",TRUE

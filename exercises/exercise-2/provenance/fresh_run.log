@@ -1,0 +1,8 @@
+Select 1,000 genes using within-patient variance.
+Fit PCA before and after linear sample adjustment.
+Fit t-SNE and UMAP: before
+Fit t-SNE and UMAP: after
+Calculate local-neighborhood diagnostics.
+Parameter sensitivity: same frozen 1,000 cells, baseline PCA coordinates.
+Exercise 2 complete: 9506 cells. No new cell typing was performed.
+61 / 61 checks passed.

@@ -1,0 +1,3 @@
+"representation","other_patient_fraction","same_inferred_type_fraction","evaluated_known_cells","centroid_variance_fraction","neighbor_retention_vs_before"
+"before",0.158461322673399,0.997561581936582,4392,0.177507142657431,1
+"after",0.22242092713374,0.99455547740319,4393,6.28816375321508e-33,0.677109194193141

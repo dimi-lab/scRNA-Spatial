@@ -1,0 +1,16 @@
+field,meaning
+cell_id,Patient-prefixed deposited barcode; unique key.
+total_umi,Sum over ALL deposited genes for that sample before any new filtering.
+detected_genes,Number of genes with UMI count greater than zero.
+mito_pct,100 * mitochondrial UMI counts / full library total; ^MT[.-] matching.
+low_umi; low_genes; high_mito,Primary sample-specific 3-MAD diagnostics.
+exclude_primary,OR of the three primary flags; matches the earlier Exercise 1.
+review_high_complexity,Both upper-3-MAD UMI and upper-3-MAD detected-gene outliers.
+stress_score,Mean log2(CPM+1) for the fixed eight-gene exploratory panel.
+review_stress,Above upper-3-MAD sample score and at least 3 panel genes detected.
+doublet_score; predicted_doublet,"Frozen prior scDblFinder output, unknown-rate setting; not a new fit."
+exclude_plus_doublets,Optional branch: exclude_primary OR predicted_doublet.
+inferred_cell_type; comparison_group,"Frozen paper-informed NEW reanalysis labels, not author barcode assignments."
+original_cluster_id; original_cell_type,Missing; no original author memberships were recovered.
+exclusion_reason; review_reason,Human-readable per-cell explanation; preserve both separately.
+in_heatmap_1000,TRUE for one of the unchanged 500+500 comparison cells.

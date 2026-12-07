@@ -1,0 +1,8 @@
+"group","total_cells","signature_cells","signature_patients","signature_samples"
+"Endothelial",92,92,5,5
+"Epithelial",2098,2098,6,6
+"Fibroblast",1225,1225,5,5
+"Myeloid",552,552,6,6
+"Plasma",289,286,4,4
+"T",138,136,3,3
+"Unresolved",5112,5112,6,6

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Single-cell and spatial transcriptomics materials for courses and training: animations, R exercises, and reference figures.">
+  <title>scRNA-Spatial</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to materials</a>
+<nav aria-label="Main navigation">
+  <a href="https://github.com/dimi-lab/scRNA-Spatial">GitHub repository</a>
+  <a href="#materials">Materials</a>
+  <a href="#exercises">Exercises</a>
+  <a href="lectures/quantitative-single-cell-spatial-transcriptomics.pdf">Lecture slides</a>
+</nav>
+<main id="main">
+  <h1>Single-cell and spatial transcriptomics</h1>
+  <p>Materials for courses and training in quantitative analysis of single-cell and spatial transcriptomics.</p>
+
+  <table class="animation-previews" aria-label="Animation previews">
+    <thead><tr><th scope="col" width="50%"><a href="modules/scrna-animation/index.html">scRNA-seq animation</a></th><th scope="col" width="50%"><a href="modules/klein-bottle/index.html">Manifold explorer</a></th></tr></thead>
+    <tbody><tr>
+      <td><a href="modules/scrna-animation/index.html"><img src="assets/figures/scrna-animation-teaser.jpg" width="450" height="383" alt="Screenshot of the scRNA-seq animation showing a cell, gel bead, capture primers, and enzymes within a droplet"></a></td>
+      <td><a href="modules/klein-bottle/index.html"><img src="assets/figures/klein-bottle-teaser.jpg" width="450" height="383" alt="Screenshot of the Klein bottle surface with its walker marker"></a></td>
+    </tr><tr><td>Explore tissue, sorting, and molecular capture.</td><td>Walk a two-dimensional surface shown in three dimensions.</td></tr></tbody>
+  </table>
+
+  <h2 id="materials">Materials</h2>
+  <ol>
+    <li><a href="modules/scaling/index.html">Single-cell scaling</a>: source-linked timeline of reported dataset sizes, 2009–2026.</li>
+    <li><a href="modules/scrna-animation/index.html">scRNA-seq procedure animation</a>: tissue, FACS, capture, cell barcodes, UMIs, and the count matrix.</li>
+    <li><a href="guides/exercise-1.html">Exercise 1: QC and normalization</a>.</li>
+    <li><a href="guides/exercise-2.html">Exercise 2: dimension reduction and sample effects</a>.</li>
+    <li><a href="guides/exercise-3.html">Exercise 3: cell typing and marker checks</a>.</li>
+    <li><a href="modules/klein-bottle/index.html">Manifold teaser: Klein bottle</a>.</li>
+  </ol>
+  <p><a href="lectures/quantitative-single-cell-spatial-transcriptomics.pdf">Download the lecture slides (PDF)</a>.</p>
+
+  <h2>Single-cell scaling</h2>
+  <p>Reported experimental study sizes and model-training corpus sizes are shown separately. This supplied snapshot has an evidence cutoff of December 6, 2026; it includes no fitted growth law.</p>
+  <figure>
+    <a href="modules/scaling/index.html"><img src="assets/figures/scaling-overview.png" width="1800" height="1013" alt="Reported experimental study and model-training corpus sizes from 2009 to 2026"></a>
+    <figcaption><a href="modules/scaling/index.html">Open the source-linked timeline and experimental-only companion</a>.</figcaption>
+  </figure>
+
+  <section id="exercises" aria-label="Exercises">
+    <h2>Exercise 1: QC and normalization</h2>
+    <p>Calculate library sizes, detected genes, and mitochondrial percentages for 9,885 deposited cells from six ovarian cancer omental samples (GSE147082). The supplied primary QC policy retains 9,506 cells.</p>
+    <p><a href="guides/exercise-1.html">Instructions</a> · <a href="downloads/exercise-1.zip" download>Download Exercise 1</a> · Base R</p>
+    <figure>
+      <a href="assets/figures/exercise-1-qc.png"><img src="assets/figures/exercise-1-qc.png" width="1700" height="800" loading="lazy" alt="Shared-axis QC plots before and after primary filtering"></a>
+      <figcaption>QC before and after filtering. Removed cells remain visible for orientation.</figcaption>
+    </figure>
+    <figure>
+      <a href="assets/figures/exercise-1-normalization.png"><img src="assets/figures/exercise-1-normalization.png" width="1800" height="1054" loading="lazy" alt="Marker heatmap after median-depth normalization with the original cell order retained"></a>
+      <figcaption>Normalized marker heatmap with the before-view cell order retained. The display uses median-depth log-counts; the full handoff uses log2(CPM + 1).</figcaption>
+    </figure>
+
+    <h2>Exercise 2: dimension reduction and sample effects</h2>
+    <p>Compare PCA, t-SNE, and UMAP for the same 9,506 cells before and after linear sample adjustment. Inspect patient-associated structure and parameter sensitivity.</p>
+    <p><a href="guides/exercise-2.html">Instructions</a> · <a href="downloads/exercise-2.zip" download>Download Exercise 2</a> · R with scater and BiocNeighbors; base-R replay available</p>
+    <figure>
+      <a href="assets/figures/exercise-2-pca.png"><img src="assets/figures/exercise-2-pca.png" width="1800" height="840" loading="lazy" alt="PCA colored by patient before and after sample adjustment"></a>
+      <figcaption>PCA before and after adjustment, colored by patient. Each fit has its own axes. Patient mixing alone does not establish biological accuracy.</figcaption>
+    </figure>
+
+    <h2>Exercise 3: cell typing and marker checks</h2>
+    <p>Compare Study A's 9,506 cells with an 87-gene extract of 51,786 cells from Study B (GSE165897). Build patient-balanced signatures, inspect marker expression, and check gradients.</p>
+    <p><a href="guides/exercise-3.html">Instructions</a> · <a href="downloads/exercise-3.zip" download>Download Exercise 3</a> · Base R</p>
+    <figure>
+      <a href="assets/figures/exercise-3-signatures.png"><img src="assets/figures/exercise-3-signatures.png" width="1800" height="1191" loading="lazy" alt="Aligned Study A and Study B mean-expression signature heatmaps"></a>
+      <figcaption>Study A and Study B signatures, shown on aligned axes. Missing measurements remain explicit.</figcaption>
+    </figure>
+    <figure>
+      <a href="assets/figures/exercise-3-markers.png"><img src="assets/figures/exercise-3-markers.png" width="1600" height="1050" loading="lazy" alt="EPCAM expression over the supplied t-SNE coordinates"></a>
+      <figcaption>EPCAM expression on the supplied t-SNE coordinates. Study A's labels are teaching inferences; reference matches are proposals.</figcaption>
+    </figure>
+  </section>
+
+  <h2 id="manifold">Manifold teaser</h2>
+  <p><a href="modules/klein-bottle/index.html">Open the Klein bottle explorer</a>. Move along a two-dimensional surface represented in three dimensions. Crossings in the immersion are not surface junctions.</p>
+
+  <h2>Setup</h2>
+  <p>Download and extract an exercise ZIP. Open R or RStudio in the extracted folder and run:</p>
+  <pre><code>source("START_HERE.R")</code></pre>
+  <p>For the complete workflow, use <code>source("run_all.R")</code> instead. Each exercise includes standalone inputs and saved reference results. Exercise 2's guide explains dependency installation and the base-R replay option.</p>
+  <p>The browser animations need WebGL support. Spatial transcriptomics is covered in the lecture; the three coding exercises use scRNA-seq. Figures above are supplied saved results.</p>
+</main>
+<footer><a href="https://github.com/dimi-lab/scRNA-Spatial">dimi-lab/scRNA-Spatial</a></footer>
+</body>
+</html>

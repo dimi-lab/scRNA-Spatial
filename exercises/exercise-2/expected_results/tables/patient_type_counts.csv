@@ -1,0 +1,43 @@
+"patient","Var1","Var2","Freq"
+"PT-3232","PT-3232","Cancer epithelial-like",621
+"PT-5150","PT-5150","Cancer epithelial-like",257
+"PT-6885","PT-6885","Cancer epithelial-like",271
+"PT-4806","PT-4806","Cancer epithelial-like",314
+"PT-3401","PT-3401","Cancer epithelial-like",618
+"PT-2834","PT-2834","Cancer epithelial-like",17
+"PT-3232","PT-3232","Fibroblast-like",22
+"PT-5150","PT-5150","Fibroblast-like",114
+"PT-6885","PT-6885","Fibroblast-like",267
+"PT-4806","PT-4806","Fibroblast-like",339
+"PT-3401","PT-3401","Fibroblast-like",483
+"PT-2834","PT-2834","Fibroblast-like",0
+"PT-3232","PT-3232","Endothelial-like",0
+"PT-5150","PT-5150","Endothelial-like",29
+"PT-6885","PT-6885","Endothelial-like",11
+"PT-4806","PT-4806","Endothelial-like",28
+"PT-3401","PT-3401","Endothelial-like",18
+"PT-2834","PT-2834","Endothelial-like",6
+"PT-3232","PT-3232","Macrophage/myeloid-like",90
+"PT-5150","PT-5150","Macrophage/myeloid-like",110
+"PT-6885","PT-6885","Macrophage/myeloid-like",142
+"PT-4806","PT-4806","Macrophage/myeloid-like",8
+"PT-3401","PT-3401","Macrophage/myeloid-like",187
+"PT-2834","PT-2834","Macrophage/myeloid-like",15
+"PT-3232","PT-3232","Plasma-B-cell-like",9
+"PT-5150","PT-5150","Plasma-B-cell-like",136
+"PT-6885","PT-6885","Plasma-B-cell-like",24
+"PT-4806","PT-4806","Plasma-B-cell-like",2
+"PT-3401","PT-3401","Plasma-B-cell-like",117
+"PT-2834","PT-2834","Plasma-B-cell-like",1
+"PT-3232","PT-3232","T-cell-like",0
+"PT-5150","PT-5150","T-cell-like",34
+"PT-6885","PT-6885","T-cell-like",23
+"PT-4806","PT-4806","T-cell-like",0
+"PT-3401","PT-3401","T-cell-like",79
+"PT-2834","PT-2834","T-cell-like",2
+"PT-3232","PT-3232","Unresolved",296
+"PT-5150","PT-5150","Unresolved",519
+"PT-6885","PT-6885","Unresolved",300
+"PT-4806","PT-4806","Unresolved",393
+"PT-3401","PT-3401","Unresolved",1810
+"PT-2834","PT-2834","Unresolved",1794

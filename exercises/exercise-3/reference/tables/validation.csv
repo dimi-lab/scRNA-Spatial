@@ -1,0 +1,41 @@
+"check","pass"
+"A cells unchanged: 9506",TRUE
+"B cells: 51786",TRUE
+"No duplicate A identifiers",TRUE
+"No duplicate B identifiers",TRUE
+"A expression matches metadata order",TRUE
+"B expression matches metadata order",TRUE
+"All A cells pass inherited primary QC",TRUE
+"Original A source labels stay missing",TRUE
+"Inherited A labels preserved",TRUE
+"New proposals are a separate field",TRUE
+"A expression nonnegative where available",TRUE
+"B expression nonnegative where available",TRUE
+"B denominators positive",TRUE
+"B original annotation counts",TRUE
+"All B subtype labels mapped",TRUE
+"Coordinate identifiers before PCA",TRUE
+"Finite coordinates before PCA",TRUE
+"Coordinate identifiers before TSNE",TRUE
+"Finite coordinates before TSNE",TRUE
+"Coordinate identifiers before UMAP",TRUE
+"Finite coordinates before UMAP",TRUE
+"Coordinate identifiers after PCA",TRUE
+"Finite coordinates after PCA",TRUE
+"Coordinate identifiers after TSNE",TRUE
+"Finite coordinates after TSNE",TRUE
+"Coordinate identifiers after UMAP",TRUE
+"Finite coordinates after UMAP",TRUE
+"A detection in [0,1]",TRUE
+"A support is positive",TRUE
+"A no unsupported included sample",TRUE
+"B detection in [0,1]",TRUE
+"B support is positive",TRUE
+"B no unsupported included sample",TRUE
+"Automatic and check genes disjoint",TRUE
+"Only prespecified fit genes used",TRUE
+"Automatic score range",TRUE
+"No forced label on weak evidence",TRUE
+"Gradient subset unchanged",TRUE
+"Gradient held-out gene distinct",TRUE
+"No HTML in required analysis outputs",TRUE

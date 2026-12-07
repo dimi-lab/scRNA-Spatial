@@ -1,0 +1,77 @@
+QC from all original genes: PT-3232
+QC from all original genes: PT-5150
+QC from all original genes: PT-6885
+QC from all original genes: PT-4806
+QC from all original genes: PT-3401
+QC from all original genes: PT-2834
+Primary policy: 379 excluded; 9506 retained.
+Optional doublet-exclusion branch: 8292 retained.
+                    flag                                   role cells
+1                low_umi           Exclude under primary policy     0
+2              low_genes           Exclude under primary policy     0
+3              high_mito           Exclude under primary policy   379
+4 review_high_complexity Review; no automatic primary exclusion   129
+5          review_stress Review; no automatic primary exclusion     0
+6      predicted_doublet Review; no automatic primary exclusion  1233
+  already_excluded otherwise_retained
+1                0                  0
+2                0                  0
+3              379                  0
+4                0                129
+5                0                  0
+6               19               1214
+Created heatmaps and result tables for the same 500 + 500 cells under output.
+Export primary-QC log-CPM: PT-3232
+Export primary-QC log-CPM: PT-5150
+Export primary-QC log-CPM: PT-6885
+Export primary-QC log-CPM: PT-4806
+Export primary-QC log-CPM: PT-3401
+Export primary-QC log-CPM: PT-2834
+Exercise 2 handoff: 9506 cells in six plain R matrices.
+39 checks passed.
+                 input_1000_cells                 input_16041_genes 
+                             TRUE                              TRUE 
+                  labels_500_each                        ids_unique 
+                             TRUE                              TRUE 
+                 counts_ids_match                source_ids_missing 
+                             TRUE                              TRUE 
+             source_types_missing           no_false_recovery_claim 
+                             TRUE                              TRUE 
+                reanalysis_prefix              all_selected_qc_pass 
+                             TRUE                              TRUE 
+               full_metadata_9885                 unchanged_qc_pass 
+                             TRUE                              TRUE 
+               unchanged_qc_flags             unknowns_not_selected 
+                             TRUE                              TRUE 
+     all_metadata_no_source_claim     median_reference_prespecified 
+                             TRUE                              TRUE 
+         full_library_denominator         denominator_not_panel_sum 
+                             TRUE                              TRUE 
+          original_counts_integer           output_metadata_matches 
+                             TRUE                              TRUE 
+           zero_pattern_unchanged        zero_pattern_cpm_unchanged 
+                             TRUE                              TRUE 
+             gene_order_unchanged              cell_order_unchanged 
+                             TRUE                              TRUE 
+               displayed_19_genes unavailable_CD79A_not_zero_filled 
+                             TRUE                              TRUE 
+            direct_formula_before              direct_formula_after 
+                             TRUE                              TRUE 
+               direct_formula_cpm              raw_panel_from_input 
+                             TRUE                              TRUE 
+       strict_cpm_full_dimensions              cluster_orders_valid 
+                             TRUE                              TRUE 
+             fixed_order_exported                     figures_exist 
+                             TRUE                              TRUE 
+                no_html_generated            selection_reproducible 
+                             TRUE                              TRUE 
+             original_md5_PT-3232              original_md5_PT-5150 
+                             TRUE                              TRUE 
+             original_md5_PT-6885              original_md5_PT-4806 
+                             TRUE                              TRUE 
+             original_md5_PT-3401              original_md5_PT-2834 
+                             TRUE                              TRUE 
+
+42 checks passed.
+35 handoff checks passed.
+Exercise 1 complete: QC figures/tables, 1000-cell heatmaps, and Exercise 2 inputs. No HTML generated.

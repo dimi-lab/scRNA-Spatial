@@ -1,0 +1,8 @@
+* text=auto
+*.R text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.gz -text -diff
+*.rds -text -diff
+*.png -text -diff

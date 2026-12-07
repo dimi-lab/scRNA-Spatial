@@ -1,0 +1,49 @@
+{
+  "artifact": "single_cell_scaling_2026",
+  "version": "1.0.0",
+  "as_of": "2026-12-06",
+  "python_version": "3.12.3",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "1.26.4",
+    "Pillow": "13.0.0"
+  },
+  "observation_counts": {
+    "all": 66,
+    "historical_digitized": 52,
+    "new_experimental": 9,
+    "model_corpora": 5
+  },
+  "source_count": 21,
+  "network_required_for_reproduction": false,
+  "historical_basis": "User-supplied raster image; manual display-frame digitization, not original supplementary numerical data.",
+  "cellgemma_scope": "Headline total across training datasets; includes single-cell and bulk profiles. Not one experiment or pretraining only.",
+  "date_policy": "Cited version-specific publication/release dates, not a uniform earliest-public-availability timeline.",
+  "source_retrieval_limitations": "Original supplementary spreadsheet unavailable. CellGemma PDF screenshots failed; only parsed text and official HTML used, no PDF table values.",
+  "sha256": {
+    "README.md": "2c3b441b8ac7f5593c04d4014c7c9b4414d25404e330d39201196e17b06bced7",
+    "build_data.py": "0b808b324dea9a2531d0559594540734ece154687a0bd4a6d274e6f408c83615",
+    "build_report.py": "85124795378caec0587dfd7db889c56a9283620f5f931eafe7a234da8599c9ac",
+    "data/calibration.json": "36a95405246b11c351f4fa2eb37ab96ca558d3d16435f68ef49b29b21668537b",
+    "data/curated_records.json": "b1fae707b37d6c60cf197241af22a51d4a729b45f00ce2602435ece44a39a236",
+    "data/historical_pixels.csv": "d33322cccd247565a905384aef051151b5264f1b9f445c3decc6bcc0a8ff2b3a",
+    "data/plot_data.csv": "88ad3e0cec96bf6e75f16daf6ab04d058faebb3d00cd14eff6737a0beff95e23",
+    "data/sources.csv": "37279a2f3267c54c81b69f9b7f1890f809fe003d4495fbf4141c51847da33448",
+    "figures/digitization_audit.png": "e3d81f9c2641c64e3b046b1468078a433b4cee0c034e6ada05c3405b74e6eb16",
+    "figures/experimental_render_qc.json": "c5e567194cb72d231309ca34a641851fc20f757ea47d84f40d0e7ff5a1d6fd9f",
+    "figures/overview_render_qc.json": "2609c7ae5c68fef231a7ab736ef8767a54766678d913fe82286478066dbe2c3e",
+    "figures/single_cell_scaling_2026_experimental.pdf": "bc55b1abdeffe56fb29fbff98263fa664ee0a1489c5a1fd19f665e48873bbabc",
+    "figures/single_cell_scaling_2026_experimental.png": "31611145441043a467c8dadfdcfce5896ffe63e5b4eeca6c7e31a1e535da3656",
+    "figures/single_cell_scaling_2026_experimental.svg": "20ff861ef0679f8dc9c131834e4a0d1c490e8e42962e9b6f15b19dbc4b6dd4ee",
+    "figures/single_cell_scaling_2026_experimental_preview.png": "c9a0598dac0d6b8add66d90f468a2f9dc28d462b400194ecf28df5f099c7887d",
+    "figures/single_cell_scaling_2026_overview.pdf": "9353e2a3425d6da41dcd5e46ab5aed0e841a0392a939c2bf0b70fdfa9491a125",
+    "figures/single_cell_scaling_2026_overview.png": "14c07fdf6e47edcd665efc416f18082832ee4cb736a6d5518b44f91158d888fa",
+    "figures/single_cell_scaling_2026_overview.svg": "bc2a70a33dbc331bc6e530dd1a951e8d259398b327bae0f2f55033610cb70ccb",
+    "figures/single_cell_scaling_2026_overview_preview.png": "d3b5f273ccea66ee0b69889ca68850aeca84f269e4f1ebf8e2e666f3daa7bbe6",
+    "index.html": "2bbf4d5d7ede18ba46a12d5a83ac40b67f000daf70cfd45c5a21798207fb0575",
+    "make_figure.py": "be096ef438b0ac72f155d3f6243db4fb6a3b7b291939827883e5081c70e1052d",
+    "requirements.txt": "ec4ca5835ace7a625945739bf56baaf047894323d38cde93266b84273a5b52b4",
+    "source/original_figure.webp": "38108a15c88d7d4947b5a8b8e021701c98473fca5b69fa9f3141285f9d8a3fa8",
+    "tests/test_reproducibility.py": "1acb29d381bd407d6f7844a9ce61e21073a7407c05b2620d37bfe6b4a010fbac"
+  }
+}

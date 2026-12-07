@@ -1,0 +1,10 @@
+*.rds binary
+*.gz binary
+*.png binary
+*.R text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+
+# Course integration: preserve frozen file hashes on every Git checkout.
+# Original configuration is archived under provenance/source-gitattributes/.
+* -text

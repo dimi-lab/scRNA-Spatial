@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+output/
+replay/
+*.zip
+.DS_Store

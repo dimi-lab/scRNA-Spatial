@@ -1,0 +1,8 @@
+source_id,title,doi,url,use
+A,Olalekan et al. (2021),10.1016/j.celrep.2021.109165,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147082,"Dataset A; paper interpretations are context, not recovered barcode assignments."
+B,Zhang et al. (2022),10.1126/sciadv.abm1831,https://pmc.ncbi.nlm.nih.gov/articles/PMC8865800/,Dataset B; deposited subtype labels retained exactly.
+B_COUNTS,GEO deposited UMI counts,,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE165nnn/GSE165897/suppl/GSE165897_UMIcounts_HGSOC.tsv.gz,All deposited gene rows used for library totals; only declared marker rows stored in the classroom input.
+B_META,GEO deposited cell metadata,,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE165nnn/GSE165897/suppl/GSE165897_cellInfo_HGSOC.tsv.gz,Full original metadata retained.
+OV_MARKERS,Single-cell analysis reveals the stromal dynamics and tumor-specific characteristics in the microenvironment of ovarian cancer,,https://pmc.ncbi.nlm.nih.gov/articles/PMC10770164/,External marker interpretation context; not another dataset used for fitting.
+MESO,High-grade serous tubo-ovarian cancer refined with single-cell RNA sequencing,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8268616/,Mesothelial markers overlap with epithelial and fibroblast programs.
+ANNOTATION,OSCA / SingleR reference-based annotation,,https://bioconductor.org/books/3.21/OSCA.basic/cell-type-annotation.html,Further reading; this exercise does not implement or run SingleR.

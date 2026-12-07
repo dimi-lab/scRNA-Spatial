@@ -1,0 +1,11 @@
+paper_term,teaching_term,comparison_group_if_supported,interpretation_boundary
+Cancer epithelial cells,Cancer epithelial-like,Tumor-like,Broad paper interpretation plus NEW cluster and per-cell marker evidence; malignancy not established
+T cells,T-cell-like,Non-tumor-like,NEW expression-based inference; not original barcode annotation
+B cells,B-cell-like,Non-tumor-like,Supported category only; no forced assignment when a cluster is mixed
+Plasma B cells,Plasma-B-cell-like,Non-tumor-like,NEW expression-based inference
+Macrophages,Macrophage/myeloid-like,Non-tumor-like,Broader teaching label avoids claiming macrophage subtype certainty
+Fibroblasts,Fibroblast-like,Non-tumor-like,MMMT specimen fibroblast-like cells excluded from non-tumor comparison
+Endothelial cells,Endothelial-like,Non-tumor-like,NEW expression-based inference
+Mesenchymal stem cells,Not recreated,Unknown,No automatic equivalence to mural-like or fibroblast-like expression
+Embryonic stem cells,Not recreated,Unknown,No embryonic-stem-cell identity inferred in this exercise
+N1 / N2 / N3,Not recreated,Unknown,Unresolved NEW cells do not inherit these original cluster IDs

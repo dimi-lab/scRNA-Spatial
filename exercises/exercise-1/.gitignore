@@ -1,0 +1,12 @@
+# Regenerable outputs; source data and expected results remain tracked.
+/output/
+/qc/output/
+/qc/refitted_doublets/
+/provenance/generated/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+Thumbs.db
+*.zip

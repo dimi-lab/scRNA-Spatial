@@ -1,0 +1,5 @@
+"","within_patient_type_pairs","distance_depth_spearman","same_inferred_group_neighbor_fraction"
+"raw",41154,0.367921730397973,0.969
+"before",41154,0.477036399738527,0.9749
+"after",41154,0.0176495661590997,0.9782
+"logcpm",41154,0.153247773428977,0.9763

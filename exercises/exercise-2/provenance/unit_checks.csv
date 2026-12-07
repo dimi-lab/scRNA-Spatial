@@ -1,0 +1,14 @@
+"check","pass"
+"Correction preserves source matrix",TRUE
+"Correction preserves gene/cell dimnames",TRUE
+"Corrected sample means match",TRUE
+"Within-sample differences preserved",TRUE
+"One-sample adjustment is identity",TRUE
+"No clipping of negative adjusted values",TRUE
+"Matches intercept-only limma adjustment",TRUE
+"PCA orientation",TRUE
+"PCA preserves cell IDs",TRUE
+"PCA preserves feature IDs",TRUE
+"PCA scores centered",TRUE
+"PCA variance fraction is bounded",TRUE
+"All supplied R files parse",TRUE

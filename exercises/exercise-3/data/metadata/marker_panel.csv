@@ -1,0 +1,88 @@
+gene,panel,role,source_id,note
+EPCAM,Epithelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KRT8,Epithelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KRT18,Epithelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KRT7,Epithelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KRT19,Epithelial,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+PAX8,Epithelial,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+MUC16,Epithelial,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD3D,T,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD3E,T,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+TRAC,T,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD2,T,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+LCK,T,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD3G,T,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+MS4A1,B,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD79A,B,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD19,B,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD79B,B,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD37,B,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD22,B,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+MZB1,Plasma,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+JCHAIN,Plasma,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+DERL3,Plasma,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+SDC1,Plasma,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+IGHG1,Plasma,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+XBP1,Plasma,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+LYZ,Myeloid,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+LST1,Myeloid,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+TYROBP,Myeloid,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+FCER1G,Myeloid,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CSF1R,Myeloid,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CD68,Myeloid,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+C1QA,Myeloid,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+COL1A1,Fibroblast,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+COL1A2,Fibroblast,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+DCN,Fibroblast,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+COL3A1,Fibroblast,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+LUM,Fibroblast,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+PDGFRA,Fibroblast,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+PECAM1,Endothelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+VWF,Endothelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CDH5,Endothelial,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CLDN5,Endothelial,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KDR,Endothelial,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+RAMP2,Endothelial,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+NKG7,NK_ILC,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+GNLY,NK_ILC,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KLRD1,NK_ILC,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+PRF1,NK_ILC,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CTSW,NK_ILC,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+GZMB,NK_ILC,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+NCR1,NK_ILC,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+TPSAB1,Mast,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+TPSB2,Mast,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+KIT,Mast,reference_match,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+MS4A2,Mast,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+HDC,Mast,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CPA3,Mast,check_only,A;B;OV_MARKERS,Analyst-selected panel; expression is not unique to this lineage.
+CALB2,Mesothelial,reference_match,B;OV_MARKERS;MESO,Analyst-selected panel; expression is not unique to this lineage.
+UPK3B,Mesothelial,reference_match,B;OV_MARKERS;MESO,Analyst-selected panel; expression is not unique to this lineage.
+MSLN,Mesothelial,reference_match,B;OV_MARKERS;MESO,Analyst-selected panel; expression is not unique to this lineage.
+WT1,Mesothelial,check_only,B;OV_MARKERS;MESO,Analyst-selected panel; expression is not unique to this lineage.
+LRRN4,Mesothelial,check_only,B;OV_MARKERS;MESO,Analyst-selected panel; expression is not unique to this lineage.
+KRT5,Mesothelial,check_only,B;OV_MARKERS;MESO,Analyst-selected panel; expression is not unique to this lineage.
+PTPRC,Immune_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+CD74,Immune_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+HLA-DRA,Immune_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+RGS5,Mural_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+PDGFRB,Mural_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+CSPG4,Mural_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+MCAM,Mural_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+ACTA2,Contractile_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+TAGLN,Contractile_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+MYL9,Contractile_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+CNN1,Contractile_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+FOS,Stress_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+JUN,Stress_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+DDIT3,Stress_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+HSPA1A,Stress_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+MKI67,Cycling_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+TOP2A,Cycling_state,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+TP53,Cancer_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+BRCA1,Cancer_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+BRCA2,Cancer_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+MYC,Cancer_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+KRAS,Cancer_context,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+EEF1A1,General_expression,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."
+RPLP0,General_expression,context_only,A;B,"Exploratory context, not a cell-type or malignancy test."

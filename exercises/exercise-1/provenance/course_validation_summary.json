@@ -1,0 +1,25 @@
+{
+  "core_run": "Executed from all six original count matrices; no HTML generated",
+  "tests": [
+    {
+      "test_file": "qc/output/validation.csv",
+      "checks": 39,
+      "all_passed": true
+    },
+    {
+      "test_file": "output/validation_heatmaps.csv",
+      "checks": 42,
+      "all_passed": true
+    },
+    {
+      "test_file": "output/validation_handoff.csv",
+      "checks": 35,
+      "all_passed": true
+    }
+  ],
+  "total_checks": 116,
+  "accepted_output_files_byte_identical": 35,
+  "optional_metadata_rebuild": "Not rerun",
+  "optional_doublet_refit": "Not rerun",
+  "html_files_in_archive": 0
+}

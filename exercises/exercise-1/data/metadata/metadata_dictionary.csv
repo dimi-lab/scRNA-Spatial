@@ -1,0 +1,21 @@
+field,definition
+cell_id,Exact original patient:barcode key; used for all joins
+sample_id,Original GEO patient identifier
+original_cluster_id,Missing: no barcode-level original cluster membership recovered
+original_cell_type,Missing: no original per-cell label recovered
+original_assignment_recovered,FALSE for every cell; never inferred from a cluster name
+reanalysis_cluster_id,"NEW base-R Ward clustering of normalized expression; R01-R20, not author IDs"
+inferred_cluster_program,NEW marker-supported interpretation of reanalysis cluster; Unresolved allowed
+inferred_cell_type,New per-cell teaching label; requires supporting markers and no prescribed conflict
+comparison_group,"Tumor-like, Non-tumor-like, or Unknown; expression-based proxy only"
+label_origin,Explicit distinction between paper-informed interpretation and new barcode membership
+label_method,Versioned new inference procedure
+paper_doi,"Source of broad cluster interpretation, not barcode assignment"
+malignancy_validation,"Not performed: no CNV, genotype, or independent per-cell validation"
+label_reason,Support or abstention rationale
+lineage_genes_detected,Count of measured supporting genes in the accepted lineage panel
+tumor_context_genes_detected,Measured WT1/CD24/PAX8/MUC16 detections; alone not a malignancy call
+pass_qc,Unchanged original Exercise 1 sample-specific three-MAD QC decision
+full_library_umi,Normalization denominator from ALL deposited genes for this cell
+selection_order,Frozen input order for the 1000-cell comparison
+annotation_seed,6600; selection seed (clustering is deterministic given input/implementation)

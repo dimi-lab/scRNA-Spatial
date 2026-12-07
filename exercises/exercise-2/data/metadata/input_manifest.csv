@@ -1,0 +1,7 @@
+sample_id,file,genes,cells,normalization,denominator,qc_policy,md5
+PT-3232,data/normalized/PT-3232_logcpm.rds,19297,1038,log2(CPM + 1),All deposited genes in each original sample,Primary sample-specific three-MAD policy; predicted doublets not additionally excluded,a2bbb863270ab5483a2e2ce3f425cbf8
+PT-5150,data/normalized/PT-5150_logcpm.rds,24776,1199,log2(CPM + 1),All deposited genes in each original sample,Primary sample-specific three-MAD policy; predicted doublets not additionally excluded,20c6bf49220fbc068b4dc27212f96278
+PT-6885,data/normalized/PT-6885_logcpm.rds,24063,1038,log2(CPM + 1),All deposited genes in each original sample,Primary sample-specific three-MAD policy; predicted doublets not additionally excluded,e030c20019397f7510d279b656244a58
+PT-4806,data/normalized/PT-4806_logcpm.rds,26499,1084,log2(CPM + 1),All deposited genes in each original sample,Primary sample-specific three-MAD policy; predicted doublets not additionally excluded,080fe66d8edcadf1fd2888c3f1baa808
+PT-3401,data/normalized/PT-3401_logcpm.rds,32024,3312,log2(CPM + 1),All deposited genes in each original sample,Primary sample-specific three-MAD policy; predicted doublets not additionally excluded,0baf33dd89ab201d0513847bdfe2d586
+PT-2834,data/normalized/PT-2834_logcpm.rds,26221,1835,log2(CPM + 1),All deposited genes in each original sample,Primary sample-specific three-MAD policy; predicted doublets not additionally excluded,07545a04d217d3f380c0271f4edeb841

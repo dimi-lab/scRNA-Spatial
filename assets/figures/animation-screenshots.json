@@ -1,0 +1,46 @@
+{
+  "screenshots": [
+    {
+      "preview": "scrna-animation-teaser.jpg",
+      "source_screenshot": "source-captures/scrna-animation.jpg",
+      "module": "modules/scrna-animation/index.html",
+      "module_sha256": "120ecf5013c1d4221a54e6d30a4082c9ec2a3702a5947c9a8b09be7ae13905a6",
+      "capture_date": "2026-12-07",
+      "browser": "Chromium in-app browser",
+      "state": "Chapter 04: Enter a GEM world; whole droplet; paused at stage start",
+      "crop_pixels_ltrb": [
+        216,
+        588,
+        945,
+        1208
+      ],
+      "size": [
+        729,
+        620
+      ],
+      "sha256": "14ac5c3e971633c911def5e0cf9355f80788214952e571ace2a10f0d6302d287",
+      "note": "Actual browser screenshot, cropped and JPEG encoded. No scene content was generated or altered."
+    },
+    {
+      "preview": "klein-bottle-teaser.jpg",
+      "source_screenshot": "source-captures/klein-bottle.jpg",
+      "module": "modules/klein-bottle/index.html",
+      "module_sha256": "24ce6cbda8694162138608edbae8d935b416ddc749fc4690c981454a6a2953ac",
+      "capture_date": "2026-12-07",
+      "browser": "Chromium in-app browser",
+      "state": "Overview / orbit; controls hidden; view rotated by browser drag",
+      "crop_pixels_ltrb": [
+        390,
+        200,
+        900,
+        634
+      ],
+      "size": [
+        510,
+        434
+      ],
+      "sha256": "204ca15ec8a721c8735113c506e685b08846a61e64f4e4c8ef0ab847d8fa9ed7",
+      "note": "Actual browser screenshot, cropped and JPEG encoded. No scene content was generated or altered."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+output/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+*.zip
+*.html
+source_downloads/

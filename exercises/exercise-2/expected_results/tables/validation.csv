@@ -1,0 +1,62 @@
+"check","pass"
+"9506 primary-QC cells",TRUE
+"Unique cell IDs",TRUE
+"No primary-QC exclusions reintroduced",TRUE
+"1000 fixed feature genes",TRUE
+"No recovered original assignments claimed",TRUE
+"Original cluster IDs remain empty",TRUE
+"Original cell types remain empty",TRUE
+"All inherited metadata unchanged",TRUE
+"before PCA IDs",TRUE
+"before PCA finite",TRUE
+"before PCA dimensions",TRUE
+"before TSNE IDs",TRUE
+"before TSNE finite",TRUE
+"before TSNE dimensions",TRUE
+"before UMAP IDs",TRUE
+"before UMAP finite",TRUE
+"before UMAP dimensions",TRUE
+"before variance proportions",TRUE
+"after PCA IDs",TRUE
+"after PCA finite",TRUE
+"after PCA dimensions",TRUE
+"after TSNE IDs",TRUE
+"after TSNE finite",TRUE
+"after TSNE dimensions",TRUE
+"after UMAP IDs",TRUE
+"after UMAP finite",TRUE
+"after UMAP dimensions",TRUE
+"after variance proportions",TRUE
+"Expression cell order",TRUE
+"Expression genes",TRUE
+"Adjustment keeps dimnames",TRUE
+"Normalized values nonnegative",TRUE
+"Sample means aligned to tolerance",TRUE
+"Adjusted values include negatives",TRUE
+"Adjustment changes some observed-zero locations",TRUE
+"Patient centroid variance removed algebraically",TRUE
+"Same 1000 heatmap cells",TRUE
+"500 inherited tumor-like cells",TRUE
+"500 inherited non-tumor-like cells",TRUE
+"Missing CD79A not filled",TRUE
+"19 displayed panel genes",TRUE
+"before tree covers all fixed IDs",TRUE
+"after tree covers all fixed IDs",TRUE
+"TSNE_p15 same 1000 IDs",TRUE
+"TSNE_p15 finite",TRUE
+"TSNE_p50 same 1000 IDs",TRUE
+"TSNE_p50 finite",TRUE
+"UMAP_n10 same 1000 IDs",TRUE
+"UMAP_n10 finite",TRUE
+"UMAP_n50 same 1000 IDs",TRUE
+"UMAP_n50 finite",TRUE
+"Input file checksums unchanged",TRUE
+"PT-3232 source rows exact",TRUE
+"PT-5150 source rows exact",TRUE
+"PT-6885 source rows exact",TRUE
+"PT-4806 source rows exact",TRUE
+"PT-3401 source rows exact",TRUE
+"PT-2834 source rows exact",TRUE
+"Exercise3 handoff IDs",TRUE
+"Exercise3 after-UMAP unchanged",TRUE
+"Exercise3 paths resolve",TRUE

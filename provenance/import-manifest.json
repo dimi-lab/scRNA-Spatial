@@ -1,0 +1,2053 @@
+{
+  "schema_version": 1,
+  "import_date": "2026-12-07",
+  "note": "Original baseline hashes. Analysis code, data, and reference figures are unchanged. Repository Git settings and course-neutral documentation revisions are recorded in repository-overrides.json, with original copies archived. Duplicate Klein HTML was omitted after SHA-256 comparison.",
+  "files": [
+    {
+      "path": "modules/scaling/README.md",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/README.md",
+      "sha256": "2c3b441b8ac7f5593c04d4014c7c9b4414d25404e330d39201196e17b06bced7",
+      "bytes": 12453
+    },
+    {
+      "path": "modules/scaling/build_data.py",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/build_data.py",
+      "sha256": "0b808b324dea9a2531d0559594540734ece154687a0bd4a6d274e6f408c83615",
+      "bytes": 19539
+    },
+    {
+      "path": "modules/scaling/build_report.py",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/build_report.py",
+      "sha256": "85124795378caec0587dfd7db889c56a9283620f5f931eafe7a234da8599c9ac",
+      "bytes": 6904
+    },
+    {
+      "path": "modules/scaling/data/calibration.json",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/data/calibration.json",
+      "sha256": "36a95405246b11c351f4fa2eb37ab96ca558d3d16435f68ef49b29b21668537b",
+      "bytes": 1130
+    },
+    {
+      "path": "modules/scaling/data/curated_records.json",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/data/curated_records.json",
+      "sha256": "b1fae707b37d6c60cf197241af22a51d4a729b45f00ce2602435ece44a39a236",
+      "bytes": 9147
+    },
+    {
+      "path": "modules/scaling/data/historical_pixels.csv",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/data/historical_pixels.csv",
+      "sha256": "d33322cccd247565a905384aef051151b5264f1b9f445c3decc6bcc0a8ff2b3a",
+      "bytes": 937
+    },
+    {
+      "path": "modules/scaling/data/plot_data.csv",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/data/plot_data.csv",
+      "sha256": "88ad3e0cec96bf6e75f16daf6ab04d058faebb3d00cd14eff6737a0beff95e23",
+      "bytes": 30207
+    },
+    {
+      "path": "modules/scaling/data/sources.csv",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/data/sources.csv",
+      "sha256": "37279a2f3267c54c81b69f9b7f1890f809fe003d4495fbf4141c51847da33448",
+      "bytes": 5401
+    },
+    {
+      "path": "modules/scaling/figures/digitization_audit.png",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/digitization_audit.png",
+      "sha256": "e3d81f9c2641c64e3b046b1468078a433b4cee0c034e6ada05c3405b74e6eb16",
+      "bytes": 1096569
+    },
+    {
+      "path": "modules/scaling/figures/experimental_render_qc.json",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/experimental_render_qc.json",
+      "sha256": "c5e567194cb72d231309ca34a641851fc20f757ea47d84f40d0e7ff5a1d6fd9f",
+      "bytes": 144
+    },
+    {
+      "path": "modules/scaling/figures/overview_render_qc.json",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/overview_render_qc.json",
+      "sha256": "2609c7ae5c68fef231a7ab736ef8767a54766678d913fe82286478066dbe2c3e",
+      "bytes": 140
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_experimental.pdf",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_experimental.pdf",
+      "sha256": "bc55b1abdeffe56fb29fbff98263fa664ee0a1489c5a1fd19f665e48873bbabc",
+      "bytes": 44375
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_experimental.png",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_experimental.png",
+      "sha256": "31611145441043a467c8dadfdcfce5896ffe63e5b4eeca6c7e31a1e535da3656",
+      "bytes": 1358288
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_experimental.svg",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_experimental.svg",
+      "sha256": "20ff861ef0679f8dc9c131834e4a0d1c490e8e42962e9b6f15b19dbc4b6dd4ee",
+      "bytes": 85685
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_experimental_preview.png",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_experimental_preview.png",
+      "sha256": "c9a0598dac0d6b8add66d90f468a2f9dc28d462b400194ecf28df5f099c7887d",
+      "bytes": 367904
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_overview.pdf",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_overview.pdf",
+      "sha256": "9353e2a3425d6da41dcd5e46ab5aed0e841a0392a939c2bf0b70fdfa9491a125",
+      "bytes": 47664
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_overview.png",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_overview.png",
+      "sha256": "14c07fdf6e47edcd665efc416f18082832ee4cb736a6d5518b44f91158d888fa",
+      "bytes": 1479353
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_overview.svg",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_overview.svg",
+      "sha256": "bc2a70a33dbc331bc6e530dd1a951e8d259398b327bae0f2f55033610cb70ccb",
+      "bytes": 90712
+    },
+    {
+      "path": "modules/scaling/figures/single_cell_scaling_2026_overview_preview.png",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/figures/single_cell_scaling_2026_overview_preview.png",
+      "sha256": "d3b5f273ccea66ee0b69889ca68850aeca84f269e4f1ebf8e2e666f3daa7bbe6",
+      "bytes": 403124
+    },
+    {
+      "path": "modules/scaling/index.html",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/index.html",
+      "sha256": "2bbf4d5d7ede18ba46a12d5a83ac40b67f000daf70cfd45c5a21798207fb0575",
+      "bytes": 50695
+    },
+    {
+      "path": "modules/scaling/make_figure.py",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/make_figure.py",
+      "sha256": "be096ef438b0ac72f155d3f6243db4fb6a3b7b291939827883e5081c70e1052d",
+      "bytes": 16690
+    },
+    {
+      "path": "modules/scaling/manifest.json",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/manifest.json",
+      "sha256": "56dbd8a045837d23ba6d047ca0ec952f1ca350f1f2341b436188e7ae3161bdd1",
+      "bytes": 3566
+    },
+    {
+      "path": "modules/scaling/requirements.txt",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/requirements.txt",
+      "sha256": "ec4ca5835ace7a625945739bf56baaf047894323d38cde93266b84273a5b52b4",
+      "bytes": 112
+    },
+    {
+      "path": "modules/scaling/source/original_figure.webp",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/source/original_figure.webp",
+      "sha256": "38108a15c88d7d4947b5a8b8e021701c98473fca5b69fa9f3141285f9d8a3fa8",
+      "bytes": 72190
+    },
+    {
+      "path": "modules/scaling/test_results.txt",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/test_results.txt",
+      "sha256": "1029941f2a0fd94b98c9081ca4361c6c83bac25d1531eaf447e37d23cb7ca13b",
+      "bytes": 1201
+    },
+    {
+      "path": "modules/scaling/tests/test_reproducibility.py",
+      "source": "single_cell_scaling_2026.zip!/single_cell_scaling_2026/tests/test_reproducibility.py",
+      "sha256": "1acb29d381bd407d6f7844a9ce61e21073a7407c05b2620d37bfe6b4a010fbac",
+      "bytes": 4926
+    },
+    {
+      "path": "exercises/exercise-1/.gitattributes",
+      "source": "exercise1_course.zip!/Exercise_1_course/.gitattributes",
+      "sha256": "3cc5a40dfc5ee5ed75df30d75f42008036ee9ddbbd2660b0184f2ca55bc75bff",
+      "bytes": 134
+    },
+    {
+      "path": "exercises/exercise-1/.gitignore",
+      "source": "exercise1_course.zip!/Exercise_1_course/.gitignore",
+      "sha256": "bf45b8adf88998e83e9ea1285374d51ed35d3573ade89960a6104f2f1b7088e7",
+      "bytes": 206
+    },
+    {
+      "path": "exercises/exercise-1/DATA_DICTIONARY.md",
+      "source": "exercise1_course.zip!/Exercise_1_course/DATA_DICTIONARY.md",
+      "sha256": "9b6825b1f2bcaea58ca1aa9613e94720eca354ca1170de672f798fdeddd73212",
+      "bytes": 3907
+    },
+    {
+      "path": "exercises/exercise-1/MANIFEST_SHA256.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/MANIFEST_SHA256.csv",
+      "sha256": "6193d7073dd467a38c0aac13e7f65bc939a54ef33f1bfb5e80161e8c0a305bb6",
+      "bytes": 11425
+    },
+    {
+      "path": "exercises/exercise-1/NOTICE.md",
+      "source": "exercise1_course.zip!/Exercise_1_course/NOTICE.md",
+      "sha256": "3564ba4c7ade223471c09ae170c594280eecac219f25a914ca7667e0722e3b8d",
+      "bytes": 877
+    },
+    {
+      "path": "exercises/exercise-1/README.md",
+      "source": "exercise1_course.zip!/Exercise_1_course/README.md",
+      "sha256": "30cd952ba00d8c692df5a41ae99dadb634e4b32adab837027880c65c6b3702c6",
+      "bytes": 15993
+    },
+    {
+      "path": "exercises/exercise-1/START_HERE.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/START_HERE.R",
+      "sha256": "17ebffd65bb69b5541e4bc1bfcf1aa9f019c8f1b56ba01140c82a5462f05f8f7",
+      "bytes": 1210
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/cell_metadata_updated.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/cell_metadata_updated.csv",
+      "sha256": "0ba4661b40fabc9d5a0f703029c31d2bcb8ab1338d3b6810d81053fa1f91accc",
+      "bytes": 5302009
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/cell_qc.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/cell_qc.csv",
+      "sha256": "57d4e34b9987dbe577934a4998d9c9eb1bb8eb9b2af39150e5f43592fbbaef5d",
+      "bytes": 1270593
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/cluster_interpretations.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/cluster_interpretations.csv",
+      "sha256": "6a2c3944a8dc22c2384d10cb7141512d8053fa254f34764b4a21f11648486f1b",
+      "bytes": 2136
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/cluster_marker_evidence.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/cluster_marker_evidence.csv",
+      "sha256": "b28ab37687c0cedd82779dfe28739372149c16ab7d0084e0a9ca751cd10252ee",
+      "bytes": 41434
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/inference_marker_panels.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/inference_marker_panels.csv",
+      "sha256": "b581dc01a1e3254ebcaf8bf359701cc153e4a467dacbeb2c1db799651461b606",
+      "bytes": 3398
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/input_manifest.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/input_manifest.csv",
+      "sha256": "f15c8cbad7de74f15c544dff649c79cfe3b1350b224f48f711ddfa442a58157c",
+      "bytes": 1622
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/metadata_dictionary.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/metadata_dictionary.csv",
+      "sha256": "882be76ea573f00b951b421076bbf78554c17d07aeb4bcb810f4eb2a01ac1d5c",
+      "bytes": 1633
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/paper_interpretation_key.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/paper_interpretation_key.csv",
+      "sha256": "02823df5c2ac2471c423d0107ea253e3a5e6bdcd272ad849e72828583bdd7a81",
+      "bytes": 1160
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/reanalysis_clustering.rds",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/reanalysis_clustering.rds",
+      "sha256": "74682867066e783f5a53d30e15019a69cbaf2b10c7e064dadaf10538f9b36d0b",
+      "bytes": 2496216
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/reanalysis_hvg1000.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/reanalysis_hvg1000.txt",
+      "sha256": "ec10ed9c322e2e6e13a5851f24c0cd932c5a1fd28ed22db51ce26acb2be0a67b",
+      "bytes": 6229
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/sample_metadata.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/sample_metadata.csv",
+      "sha256": "e3c21891bb3b0e2361020043d6ce0fa6095f6c98dfcfa8e1e409a654f1f75124",
+      "bytes": 609
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/shared_gene_ids.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/shared_gene_ids.txt",
+      "sha256": "ed2f8eb6014a01b373b9582c0cea4f62a06cf8d2054a18d002901bcbdb453bbf",
+      "bytes": 112159
+    },
+    {
+      "path": "exercises/exercise-1/data/metadata/teaching_gene_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/metadata/teaching_gene_panel.csv",
+      "sha256": "cb260dff742e1b5c538a34780eb251a9404d03114927f3e378377e86d69635fc",
+      "bytes": 2242
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSE147082_family.soft.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSE147082_family.soft.gz",
+      "sha256": "006f98de6514ecd810d5cd3cb21fb76874e3c2ca0bfd62ac6fde7b4fce9399b5",
+      "bytes": 2913
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSM4416534_PT-3232.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSM4416534_PT-3232.csv.gz",
+      "sha256": "5af821193044a092f8f67e310a15dd29d11892f9bd062a9c4c63e7b75b265a0d",
+      "bytes": 2490791
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSM4416535_PT-5150.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSM4416535_PT-5150.csv.gz",
+      "sha256": "371d2f22b17bd1f20554c52ecccf64992bdc4a4dfccd9cef0aa4234ee49cb4c2",
+      "bytes": 2882451
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSM4416536_PT-6885.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSM4416536_PT-6885.csv.gz",
+      "sha256": "1e03148b5e37d231f9d8321d1f787ef97cdcb8bcacf1ee9726ad56d1d9808ca0",
+      "bytes": 2535133
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSM4416537_PT-4806.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSM4416537_PT-4806.csv.gz",
+      "sha256": "591d8923dbcb744ef5b6b67d5f0d5e91108c0a3376788ef15605a2a7462d7df8",
+      "bytes": 2840868
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSM4416538_PT-3401.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSM4416538_PT-3401.csv.gz",
+      "sha256": "4279669184605799074918eb142e48a6d362f7cacec1bf8e0e56d776651973bb",
+      "bytes": 8948881
+    },
+    {
+      "path": "exercises/exercise-1/data/raw/GSM4416539_PT-2834.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/data/raw/GSM4416539_PT-2834.csv.gz",
+      "sha256": "e0301debce970fb7f5dd1bc919c85aad5bef91e3ba70c7f7f755a70a36aeb93f",
+      "bytes": 4230078
+    },
+    {
+      "path": "exercises/exercise-1/exercise1_compare.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/exercise1_compare.R",
+      "sha256": "12f885f47617444976d7c9296d3d129289259d01cb046c78313ddbe1be63cc8f",
+      "bytes": 5755
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/README.md",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/README.md",
+      "sha256": "f04fedb571e11089e58e309b311f6bb435f0d26bd9af5c897910a6c6bdf97f8f",
+      "bytes": 1036
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/figures/01_before.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/figures/01_before.png",
+      "sha256": "38f2020eb42a2ecf7fe04907d4b8d8f50b0d24e0d6deb91ff55e34a8b761afb2",
+      "bytes": 124195
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/figures/02_after.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/figures/02_after.png",
+      "sha256": "8e29cb0363c78d6cfe2b92ade28485e18a45bd720069f65ccfb1aa112fd9444a",
+      "bytes": 127741
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/figures/03_after_fixed_order.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/figures/03_after_fixed_order.png",
+      "sha256": "72a09329af8619e557cfc45e48f94c6ed98c78ac4d2b844a4430bf7fa3f92593",
+      "bytes": 107194
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/figures/04_raw.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/figures/04_raw.png",
+      "sha256": "006c8c9abd8218986bf372f16879e62eae449cbe14642b6fd45d39210a70ff42",
+      "bytes": 111889
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/figures/05_logcpm.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/figures/05_logcpm.png",
+      "sha256": "d96eecca50204c4768b61e2853b912a7c2779d162d67b2cbbaf88ed99c6fe76d",
+      "bytes": 135865
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/after_column_order.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/after_column_order.csv",
+      "sha256": "22c5c4e5e58bad73e188a49de521a3223d1cdae3a6073fea33d4f402e4934582",
+      "bytes": 26910
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/after_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/after_panel.csv",
+      "sha256": "012597ae3e38c673075bdeee54fa9c3c9eecf9446cba24eef975c276dc42fa0e",
+      "bytes": 114533
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/before_column_order.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/before_column_order.csv",
+      "sha256": "1e2b5d39384c94ac25b80ea7c41324a211a058e5c2b1f0f15fbd572107d82baa",
+      "bytes": 26910
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/before_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/before_panel.csv",
+      "sha256": "a3eee24441b57cd0bb6244996d56b9d110b38b4f847f634e6456d2371dc316f3",
+      "bytes": 85764
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/descriptive_diagnostics.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/descriptive_diagnostics.csv",
+      "sha256": "7a9b6f6f3ebda9bd59cf3f04396920b27bef1b9d57efa2ba1601e0e740721b12",
+      "bytes": 253
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/displayed_genes.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/displayed_genes.csv",
+      "sha256": "7f2b63eba76b30c65866f9e3aebe1818c20a81ce5e2cdc9c1c96552f820e16f9",
+      "bytes": 2369
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/logcpm_column_order.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/logcpm_column_order.csv",
+      "sha256": "3acb61aa4829d7154b0f31c8ca6cf335dc57804bb780a6130d3ea76ea5125811",
+      "bytes": 26910
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/logcpm_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/logcpm_panel.csv",
+      "sha256": "d2ac302fa94784b42ab939eb338145556dc339407fc4fa21a4f75a3e5e2bd5a5",
+      "bytes": 113062
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/patient_by_inferred_group.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/patient_by_inferred_group.csv",
+      "sha256": "e339c041b0aa96026d2985a0d3f56237b3af41cd7e967a7e728c90e522b3b7db",
+      "bytes": 373
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/raw_column_order.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/raw_column_order.csv",
+      "sha256": "30c0301c5f9716fff7de46d1f3c94a554b404f27d3acea51b476e52bdb2ebf0e",
+      "bytes": 26910
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/raw_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/raw_panel.csv",
+      "sha256": "b45d6a0149be7a1eae1a1f7bee933ed62f7a1eca17590131bdf957b4bc234023",
+      "bytes": 61573
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/heatmaps/tables/selected_1000_cells.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/heatmaps/tables/selected_1000_cells.csv",
+      "sha256": "bdd1fee7fff837850012e40b75df9952a95db694b5ec200d4da9708657b3e545",
+      "bytes": 563132
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/01_cell_metrics.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/01_cell_metrics.png",
+      "sha256": "05153f076d5bde519e4492783a0b435470360bb33f20447c3afea16c7f186583",
+      "bytes": 242699
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/02_joint_qc.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/02_joint_qc.png",
+      "sha256": "33548f80c8856129c4edcce226df3b002ddb42802bf86da4797c9a37a9da95ed",
+      "bytes": 172413
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/03_mito_counts.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/03_mito_counts.png",
+      "sha256": "b06229f994fd33c8aeab03d757a01283910eae78dbd4603140c7bfa381cd2e1d",
+      "bytes": 152078
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/04_before_after.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/04_before_after.png",
+      "sha256": "07f6e28e7bc8f983f90937a52a90f70b7f40811e34e1929424a8145eabedb945",
+      "bytes": 169347
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/05_review_metrics.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/05_review_metrics.png",
+      "sha256": "5418fc8f52789ea78fc1573a6d54e91d8daff2d00f57435147b434400021c2c5",
+      "bytes": 241319
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/06_overlap.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/06_overlap.png",
+      "sha256": "8d82c16cc3057586d011144ec197f34c7ef43471793e87493d52cdd2660220eb",
+      "bytes": 64476
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/figures/07_retention.png",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/figures/07_retention.png",
+      "sha256": "71f956574779d884f63533bdc0621832b5be8425514af933402a8a423330cc30",
+      "bytes": 61368
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/cell_decisions.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/cell_decisions.csv",
+      "sha256": "6d8992efffc433d343b3e8f49a0e1dc3a0825d4a8739345084019172bb64f2ab",
+      "bytes": 5097893
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/cells_excluded_primary.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/cells_excluded_primary.csv",
+      "sha256": "f71ad2021a66e7a1b656d4af9bd493d9792d90fa98baba71450f8823650dd6fd",
+      "bytes": 208444
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/filter_decisions.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/filter_decisions.csv",
+      "sha256": "fb6f99f81d813dd7469b7415c4f599ab12d4d006243bab6290f6dfa4898e2f8e",
+      "bytes": 877836
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/flag_counts.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/flag_counts.csv",
+      "sha256": "b09c94b600832f3e9456d089198366eb31e1c6b426f35b327c68ae78878d45ce",
+      "bytes": 424
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/flag_overlap.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/flag_overlap.csv",
+      "sha256": "339ce57e0a2d3c8081700c8eccca38f9d1ccbc5171b670547b6a13a6094b94d5",
+      "bytes": 276
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/inspect_example_cells.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/inspect_example_cells.csv",
+      "sha256": "2dd687b4558eb20921d639c734f80045a3abedd84404d59dee3c352685ba6e21",
+      "bytes": 8510
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/keep_plus_doublets_cell_ids.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/keep_plus_doublets_cell_ids.txt",
+      "sha256": "a80af5de05c0567be00affa990adafaf31dc4c18d729693975c0d8509b5fd153",
+      "bytes": 174132
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/keep_primary_cell_ids.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/keep_primary_cell_ids.txt",
+      "sha256": "fa9ab6a2e4fae473ef5df870eea552ce7715f05bf1369dd205bc1e760d49d988",
+      "bytes": 199626
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/metadata_dictionary.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/metadata_dictionary.csv",
+      "sha256": "a13a857429948a025c480ecda0e99190e35b83116cd92ada44bd0cf5c0fc25dc",
+      "bytes": 1265
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/retained_cells_for_review.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/retained_cells_for_review.csv",
+      "sha256": "0952e04c5d14c04db72f4326a52426e8b2838640f30b8d699a5c0020ec22ccfd",
+      "bytes": 693222
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/sample_retention.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/sample_retention.csv",
+      "sha256": "7a617581a98e90db9800e769948ac5311191a592300dd04fc786fce2616d6ee5",
+      "bytes": 281
+    },
+    {
+      "path": "exercises/exercise-1/expected_results/qc/tables/sample_thresholds.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/expected_results/qc/tables/sample_thresholds.csv",
+      "sha256": "99daab50ad140b5ceced827077694c868469a8ffd71e43c995007c9c2a85148d",
+      "bytes": 749
+    },
+    {
+      "path": "exercises/exercise-1/input/cell_metadata_1000.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/input/cell_metadata_1000.csv",
+      "sha256": "218127561878ad270975cf511b7a24fe070ba76bc151917a6bd130f4dae4e904",
+      "bytes": 559223
+    },
+    {
+      "path": "exercises/exercise-1/input/counts_1000_shared_genes.csv.gz",
+      "source": "exercise1_course.zip!/Exercise_1_course/input/counts_1000_shared_genes.csv.gz",
+      "sha256": "6cf596fa38bba3fae8d9151d06e3be43d22d0604d298b2c1698effd0a8d72acc",
+      "bytes": 2506700
+    },
+    {
+      "path": "exercises/exercise-1/input/counts_1000_shared_genes.rds",
+      "source": "exercise1_course.zip!/Exercise_1_course/input/counts_1000_shared_genes.rds",
+      "sha256": "3136443f5569eb4c9b73e8c9996f2c782ca08d2f48ab34611cf77b03f7e656c3",
+      "bytes": 3113214
+    },
+    {
+      "path": "exercises/exercise-1/input/normalization_reference.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/input/normalization_reference.csv",
+      "sha256": "52759eb991328fec7d940ee3e37eb51190cd2ab2bd92d8945fa9d0940539d82f",
+      "bytes": 107
+    },
+    {
+      "path": "exercises/exercise-1/input/selected_cluster_memberships_NEW.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/input/selected_cluster_memberships_NEW.csv",
+      "sha256": "88ca5a5ab18fac34f47c0f011ba05fe408963d753a551c5cec08ee7d2425bd4e",
+      "bytes": 29034
+    },
+    {
+      "path": "exercises/exercise-1/input/teaching_gene_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/input/teaching_gene_panel.csv",
+      "sha256": "cea61ad0a533a32b2ad985dc3ba1ff57fcec9b7bf99d7bb22c297c7a0966147e",
+      "bytes": 2504
+    },
+    {
+      "path": "exercises/exercise-1/instructor/README.md",
+      "source": "exercise1_course.zip!/Exercise_1_course/instructor/README.md",
+      "sha256": "1df97ef4df9a4bd76b14f7ee6234a6b0e19b8f51092bd5387086aff49bfd194a",
+      "bytes": 2442
+    },
+    {
+      "path": "exercises/exercise-1/instructor/archive/03_doublets_original.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/instructor/archive/03_doublets_original.R",
+      "sha256": "6efabe363931f840e3b662a255b6a8dc07b5d9f0f5826a4a0617a8a9e8bd721f",
+      "bytes": 2352
+    },
+    {
+      "path": "exercises/exercise-1/instructor/prepare_metadata.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/instructor/prepare_metadata.R",
+      "sha256": "ccd3f02f30e972b8ef229a6cdac35651e4865be07e8d7e4df0717a50cf389136",
+      "bytes": 12064
+    },
+    {
+      "path": "exercises/exercise-1/instructor/refit_doublets.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/instructor/refit_doublets.R",
+      "sha256": "5784d52a43526ed1262cb99c7e9c5b9d13e5697e740ff86192dfdf7be6b50a44",
+      "bytes": 2184
+    },
+    {
+      "path": "exercises/exercise-1/provenance/accepted_output_equivalence.json",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/accepted_output_equivalence.json",
+      "sha256": "6b11ab8a27413c395fddc2392f947ba8e21eeae1a79d46ceab1339b2de08502e",
+      "bytes": 3065
+    },
+    {
+      "path": "exercises/exercise-1/provenance/course_replay.log",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/course_replay.log",
+      "sha256": "aa3504f90d69d9d60e03c02e392884a19aa7af32918e59481f0220db5b4d32c3",
+      "bytes": 4474
+    },
+    {
+      "path": "exercises/exercise-1/provenance/course_sessionInfo.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/course_sessionInfo.txt",
+      "sha256": "217f16fa3b13b1b4e6944359e67333f3ca90b64e11af556c89c6a34ce6126a87",
+      "bytes": 525
+    },
+    {
+      "path": "exercises/exercise-1/provenance/course_validation.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/course_validation.csv",
+      "sha256": "e5f8dbc25b223c56a07124d65d2e01a8c562f87735718eafafeab6bd44c644a2",
+      "bytes": 1457
+    },
+    {
+      "path": "exercises/exercise-1/provenance/course_validation_handoff.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/course_validation_handoff.csv",
+      "sha256": "26afea3d8f7e024dcff2b8ebbef2062aafb9616bbaefb5d234c4c3c00ba7d27a",
+      "bytes": 964
+    },
+    {
+      "path": "exercises/exercise-1/provenance/course_validation_heatmaps.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/course_validation_heatmaps.csv",
+      "sha256": "63f10e53cb514885c54d6ac5e6a9570658d3d16203726bc178184d289a2d2227",
+      "bytes": 1207
+    },
+    {
+      "path": "exercises/exercise-1/provenance/course_validation_summary.json",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/course_validation_summary.json",
+      "sha256": "86bb40105c36b40eb92b132e499b7095ac44b50abc68b69ad1abea8bf68c3b18",
+      "bytes": 612
+    },
+    {
+      "path": "exercises/exercise-1/provenance/input_preservation.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/input_preservation.csv",
+      "sha256": "371400d99584e9f8e3f5d5da7764381008bec9bf98d69a2a065637b36c585bcd",
+      "bytes": 5533
+    },
+    {
+      "path": "exercises/exercise-1/provenance/metadata_sessionInfo.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/metadata_sessionInfo.txt",
+      "sha256": "217f16fa3b13b1b4e6944359e67333f3ca90b64e11af556c89c6a34ce6126a87",
+      "bytes": 525
+    },
+    {
+      "path": "exercises/exercise-1/provenance/normalized_handoff_equivalence.json",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/normalized_handoff_equivalence.json",
+      "sha256": "ede2e38e33d22e7133efd3943995147bea65c8c5c690906497dabb1b596644fc",
+      "bytes": 591
+    },
+    {
+      "path": "exercises/exercise-1/provenance/package_changes.md",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/package_changes.md",
+      "sha256": "389194156cdcf9514cb1eab079113349b996a24f2e15aabf6a294b354a53487a",
+      "bytes": 1822
+    },
+    {
+      "path": "exercises/exercise-1/provenance/previous_comparison_sessionInfo.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/previous_comparison_sessionInfo.txt",
+      "sha256": "82784c4855b3475b89847af8c86c13653505b9dc8b30b14d9e3c836d77349d75",
+      "bytes": 510
+    },
+    {
+      "path": "exercises/exercise-1/provenance/previous_qc_sessionInfo.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/provenance/previous_qc_sessionInfo.txt",
+      "sha256": "82784c4855b3475b89847af8c86c13653505b9dc8b30b14d9e3c836d77349d75",
+      "bytes": 510
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/doublet_cell_audit.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/doublet_cell_audit.csv",
+      "sha256": "2a34cc5b0cd0ee71bb003dcc0c9e8bcbd3737ca0686e1909f143315d2ef89c87",
+      "bytes": 747628
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/doublet_scores_all_settings.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/doublet_scores_all_settings.csv",
+      "sha256": "6b7dc59d4912ac6fe47052d0655633eb2f2157d332708b00c4cc30c748b8a38d",
+      "bytes": 2290464
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/doublet_summary.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/doublet_summary.csv",
+      "sha256": "1dc1b5cfc6d2b6f76fd66400264a6c06a142165c22cbdf5b2741bd8c968d3e02",
+      "bytes": 1317
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/input_checksums.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/input_checksums.csv",
+      "sha256": "52e5f5266d1a022fc3b95d4bc6088b7bd12ac88471ffaa340c40961635e6416c",
+      "bytes": 1193
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/recomputed_cell_metrics.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/recomputed_cell_metrics.csv",
+      "sha256": "c99926300e37d748a672e8c0ed66fc67c3abc5297fba46693001b64e8b3931e6",
+      "bytes": 1804805
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/recomputed_thresholds.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/recomputed_thresholds.csv",
+      "sha256": "99daab50ad140b5ceced827077694c868469a8ffd71e43c995007c9c2a85148d",
+      "bytes": 749
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/session_doublets.txt",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/session_doublets.txt",
+      "sha256": "f399ca7b12e15d50799d6a3b21a93afa983009f162aad05f1aee9cbe5ac17f1b",
+      "bytes": 2988
+    },
+    {
+      "path": "exercises/exercise-1/qc/input/stress_panel.csv",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/input/stress_panel.csv",
+      "sha256": "ec8839e8c47f30dacaca9416b314bb348af9c2b68b344ed172dcc8d363b5babf",
+      "bytes": 494
+    },
+    {
+      "path": "exercises/exercise-1/qc/scripts/plots.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/scripts/plots.R",
+      "sha256": "bbbc2acbf3cc8d5bff65c16c63297cd882412402b87d14e23a740f71990848cb",
+      "bytes": 9130
+    },
+    {
+      "path": "exercises/exercise-1/qc/scripts/run_qc.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc/scripts/run_qc.R",
+      "sha256": "7c3d0c96436c346eb0b31ad2d5143c02413c75b4d36569e6b70234e370179fc4",
+      "bytes": 5652
+    },
+    {
+      "path": "exercises/exercise-1/qc_cells.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/qc_cells.R",
+      "sha256": "e065babbefcf61a7874d18c5d24060f6320c3c921ccc1e7aee6c7f4938999d10",
+      "bytes": 4069
+    },
+    {
+      "path": "exercises/exercise-1/run_all.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/run_all.R",
+      "sha256": "4b865b7d8e20c0e66610139ba2d06a48ac5798654d44f1f941b5b5b4595cd415",
+      "bytes": 701
+    },
+    {
+      "path": "exercises/exercise-1/scripts/export_normalized.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/scripts/export_normalized.R",
+      "sha256": "105cb5b852562b25dbbf122f599c379fad9e2d897b03e1df2d6154efa9685626",
+      "bytes": 2464
+    },
+    {
+      "path": "exercises/exercise-1/scripts/heatmap_plots.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/scripts/heatmap_plots.R",
+      "sha256": "cff070b98942b684bb1e458aeaee052fbf3275c767ea33412d4c3ac6c2776017",
+      "bytes": 3990
+    },
+    {
+      "path": "exercises/exercise-1/tests/test_handoff.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/tests/test_handoff.R",
+      "sha256": "b8b1e1384dd04db907b50b81f262414f4669d595a3cb0f157ab579803f9525cd",
+      "bytes": 1656
+    },
+    {
+      "path": "exercises/exercise-1/tests/test_heatmaps.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/tests/test_heatmaps.R",
+      "sha256": "8de0f5dc7ba971404ea71961181fa7dcd6c68225db821fb522f7e13484467bf5",
+      "bytes": 3667
+    },
+    {
+      "path": "exercises/exercise-1/tests/test_qc.R",
+      "source": "exercise1_course.zip!/Exercise_1_course/tests/test_qc.R",
+      "sha256": "ae73958455f9810b72b2203829a18fe93a832f325ff539e6749bcb77bd850da5",
+      "bytes": 4200
+    },
+    {
+      "path": "exercises/exercise-2/.gitattributes",
+      "source": "exercise2_course.zip!/Exercise_2_course/.gitattributes",
+      "sha256": "871bb1a7b766124bee6d27b2e2eb6f65ca99d1ae8fa4656b259f675a5375ccb0",
+      "bytes": 107
+    },
+    {
+      "path": "exercises/exercise-2/.gitignore",
+      "source": "exercise2_course.zip!/Exercise_2_course/.gitignore",
+      "sha256": "be93f7880d5f7a9bf9faa8bf0f88368b60213659ead646223243334dd84dcb57",
+      "bytes": 62
+    },
+    {
+      "path": "exercises/exercise-2/DATA_DICTIONARY.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/DATA_DICTIONARY.md",
+      "sha256": "30e1f10f0ad36eca5467062c33b2550b2f1512006dd19a8c1360c76a738c5b39",
+      "bytes": 3522
+    },
+    {
+      "path": "exercises/exercise-2/MANIFEST_SHA256.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/MANIFEST_SHA256.csv",
+      "sha256": "c2ec7475395a4ebb0545644809521c74afcbb9f445b17e665675477043299f9d",
+      "bytes": 8946
+    },
+    {
+      "path": "exercises/exercise-2/NOTICE.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/NOTICE.md",
+      "sha256": "a675d71a54ac112aadf04f03abb745ba31f15815670877da5b1fcf4e0b27a2e7",
+      "bytes": 1255
+    },
+    {
+      "path": "exercises/exercise-2/README.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/README.md",
+      "sha256": "03df891eb6512cee5fd852d816c19b3ce18137773d59d68a32c0afc6eb0b148d",
+      "bytes": 13985
+    },
+    {
+      "path": "exercises/exercise-2/REPLAY_PLOTS.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/REPLAY_PLOTS.R",
+      "sha256": "ed84be8ba7baf5dd5986e32f17c33560cf0ca46f23dc59a4d08af4e268e208e2",
+      "bytes": 421
+    },
+    {
+      "path": "exercises/exercise-2/START_HERE.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/START_HERE.R",
+      "sha256": "2cc5627e47ccc977c23d9bb111b9534db23c4988b9f7ec7dfef1d4b0447aa624",
+      "bytes": 2314
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/cell_metadata.csv.gz",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/cell_metadata.csv.gz",
+      "sha256": "aeaa0459a9e1170108d63f71c5e088977e2b28a042c0d5c09945795f8cd82b57",
+      "bytes": 627304
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/cluster_interpretations.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/cluster_interpretations.csv",
+      "sha256": "6a2c3944a8dc22c2384d10cb7141512d8053fa254f34764b4a21f11648486f1b",
+      "bytes": 2136
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/heatmap1000_cell_ids.txt",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/heatmap1000_cell_ids.txt",
+      "sha256": "cd2ed2780b9454f6137d127482176d2e4891701b4827e29de0f6a2df822c3cae",
+      "bytes": 21000
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/inference_marker_panels.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/inference_marker_panels.csv",
+      "sha256": "b581dc01a1e3254ebcaf8bf359701cc153e4a467dacbeb2c1db799651461b606",
+      "bytes": 3398
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/input_manifest.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/input_manifest.csv",
+      "sha256": "07cee23585df62ae5925363ec6a29f1a2a49fde2bfad5280bfb4537905c63708",
+      "bytes": 1466
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/paper_interpretation_key.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/paper_interpretation_key.csv",
+      "sha256": "02823df5c2ac2471c423d0107ea253e3a5e6bdcd272ad849e72828583bdd7a81",
+      "bytes": 1160
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/sample_metadata.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/sample_metadata.csv",
+      "sha256": "e3c21891bb3b0e2361020043d6ce0fa6095f6c98dfcfa8e1e409a654f1f75124",
+      "bytes": 609
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/shared_gene_ids.txt",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/shared_gene_ids.txt",
+      "sha256": "ed2f8eb6014a01b373b9582c0cea4f62a06cf8d2054a18d002901bcbdb453bbf",
+      "bytes": 112159
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/source_counts_manifest.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/source_counts_manifest.csv",
+      "sha256": "f15c8cbad7de74f15c544dff649c79cfe3b1350b224f48f711ddfa442a58157c",
+      "bytes": 1622
+    },
+    {
+      "path": "exercises/exercise-2/data/metadata/teaching_gene_panel.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/metadata/teaching_gene_panel.csv",
+      "sha256": "cb260dff742e1b5c538a34780eb251a9404d03114927f3e378377e86d69635fc",
+      "bytes": 2242
+    },
+    {
+      "path": "exercises/exercise-2/data/normalized/PT-2834_logcpm.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/normalized/PT-2834_logcpm.rds",
+      "sha256": "5603cc45a12b451b2a61219370fbe4b065092e5435277999d5ba7397c70e2191",
+      "bytes": 7533735
+    },
+    {
+      "path": "exercises/exercise-2/data/normalized/PT-3232_logcpm.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/normalized/PT-3232_logcpm.rds",
+      "sha256": "351bf24b28a3234f9fdceddd980af781cee6ff0639752fee04149a2493274915",
+      "bytes": 4450352
+    },
+    {
+      "path": "exercises/exercise-2/data/normalized/PT-3401_logcpm.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/normalized/PT-3401_logcpm.rds",
+      "sha256": "7b921f94fb923a6cf1c26355a5396997fc808fe3ec7b535bd74191027ba581d3",
+      "bytes": 15752475
+    },
+    {
+      "path": "exercises/exercise-2/data/normalized/PT-4806_logcpm.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/normalized/PT-4806_logcpm.rds",
+      "sha256": "adfc75d030cff2915f645285e102b39343596f14dd908b10c14994bc0494e479",
+      "bytes": 4606302
+    },
+    {
+      "path": "exercises/exercise-2/data/normalized/PT-5150_logcpm.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/normalized/PT-5150_logcpm.rds",
+      "sha256": "adabff40f150558dde613099bfab48c52c32702a2180a9f07a189c05f810f249",
+      "bytes": 4631227
+    },
+    {
+      "path": "exercises/exercise-2/data/normalized/PT-6885_logcpm.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/data/normalized/PT-6885_logcpm.rds",
+      "sha256": "066990f71297779e7555f5932cf593176c1f2c309c77292aee81d083149f61db",
+      "bytes": 4293788
+    },
+    {
+      "path": "exercises/exercise-2/exercise2.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/exercise2.R",
+      "sha256": "05b36b40eeb0f965af66b6966953e1ffd40f1c2694296afb96d17bc6e08bd134",
+      "bytes": 12254
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/README.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/README.md",
+      "sha256": "c1de2e358e638f14559cb0b9a7a9d3b30863f0d39ae0dc8ce80fc133dc82ea61",
+      "bytes": 269
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/exercise2_results.rds",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/exercise2_results.rds",
+      "sha256": "8a095adf962bc0b5eb972ec7b7bad421eb4862fc031906a2cbb82b4a18f5e6e6",
+      "bytes": 11665444
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/hierarchical_after.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/hierarchical_after.png",
+      "sha256": "5b9b00cc24f74cb0152d41814885348821898f3c253ada606d3c6920831e721f",
+      "bytes": 148064
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/hierarchical_before.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/hierarchical_before.png",
+      "sha256": "71c1512becc0c7f8e9595ce6593c6a02c1edafaa87e1d3adcba6f140c83d6d25",
+      "bytes": 136747
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/patient_composition.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/patient_composition.png",
+      "sha256": "61bad30859eb6020ba2b96bbf2f609a1548fc2410f10bf8ce807d6528e5156ce",
+      "bytes": 62123
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/pca_after_patient.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/pca_after_patient.png",
+      "sha256": "3cf6751e0d31705db453e11aa203ef3366a87bfad3bf0d905255c0a3febf8b43",
+      "bytes": 166989
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/pca_after_type.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/pca_after_type.png",
+      "sha256": "67159f88bc31b8adee509ec9b61701746cc28e0978e5e2db63dad826d57a88e2",
+      "bytes": 153679
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/pca_before_patient.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/pca_before_patient.png",
+      "sha256": "72cab5eaf2d66846d4ba05a02a9d00be9056023cb7f241e155caafb2b2336e13",
+      "bytes": 162860
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/pca_before_type.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/pca_before_type.png",
+      "sha256": "1ecfc75758e26677c6695439ee4e1ddc716c7467c3dfd1663e07fe6ebe007c2a",
+      "bytes": 156116
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/pca_library_depth.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/pca_library_depth.png",
+      "sha256": "2bfe0f8ab1dfbac482cf629594b89eb46cf6040913a4552f3c15fc78cd683271",
+      "bytes": 218206
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/pca_variance.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/pca_variance.png",
+      "sha256": "a42ed99ab1af3606018c0ca7e4e9eefc486a5b3162995f8e3679b37ea361d23b",
+      "bytes": 65568
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/sensitivity_tsne_p15.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/sensitivity_tsne_p15.png",
+      "sha256": "a56f379dc46fbd87b139f73c8a17c9bcab474577911d4204197d4cd409f99924",
+      "bytes": 57319
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/sensitivity_tsne_p50.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/sensitivity_tsne_p50.png",
+      "sha256": "24187aabd48ac7121817c2eeda77a349250ae4b3eb2d4c4a1bd2fd9e13683f4c",
+      "bytes": 58099
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/sensitivity_umap_n10.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/sensitivity_umap_n10.png",
+      "sha256": "70a83f5e060a1f62841a60188ead23bc7317a797425ced2fe5d1d3e867386d8c",
+      "bytes": 56323
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/sensitivity_umap_n50.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/sensitivity_umap_n50.png",
+      "sha256": "edc719a4a70e8e2a88d6c683c524ddb5cbfe5d88a0d64857be19841207d52b7f",
+      "bytes": 54000
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/tsne_after_patient.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/tsne_after_patient.png",
+      "sha256": "4724e00f6f0e4b86fb2e569d58e2028b9a93279c48887bde95bd064c04226001",
+      "bytes": 142332
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/tsne_after_type.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/tsne_after_type.png",
+      "sha256": "79ffdcb057cff5829226c6c44ab5761b250e7347f8c6bbea09647c79b4623c0c",
+      "bytes": 145089
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/tsne_before_patient.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/tsne_before_patient.png",
+      "sha256": "4f7d3181a9face2660533614270a58dd61b1347f22af9d9adb8546251be4540a",
+      "bytes": 142096
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/tsne_before_type.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/tsne_before_type.png",
+      "sha256": "a4af174ecb9538b40bedf16306ff2f52a43daf4a6b56b8c3ca53b3d967d3b5dd",
+      "bytes": 142609
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/umap_after_patient.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/umap_after_patient.png",
+      "sha256": "2b2cdd8c848b3368ed5e82ed30d55961b85b43043400bff088373d47f537a385",
+      "bytes": 151963
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/umap_after_type.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/umap_after_type.png",
+      "sha256": "f0b80da0cf840393155d201739b0e9449531d62128fe2ee0f3b419f6e4e17fcc",
+      "bytes": 143136
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/umap_before_patient.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/umap_before_patient.png",
+      "sha256": "4257d77e7833cb169703b0f5392ec86e8facb776b86c1f05c4857825c632490b",
+      "bytes": 125830
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/figures/umap_before_type.png",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/figures/umap_before_type.png",
+      "sha256": "32874ad003500dd1a4d39193dac4561d3a56622e7e7a184527e0dd6f737268f8",
+      "bytes": 125199
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/cell_metadata.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/cell_metadata.csv",
+      "sha256": "b500a266f23f35e7f3eb73fc56681d47070e5c8be54701f7ff4f4cbfc0c26030",
+      "bytes": 7418322
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/depth_diagnostics.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/depth_diagnostics.csv",
+      "sha256": "e4ea50ca7f3501aaf24e57dc28b885b5d8bff09613f07759f54e82361d9cc7c2",
+      "bytes": 82
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/diagnostics.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/diagnostics.csv",
+      "sha256": "bcd5574d89b4f30cc6c6c937f590e2a13b1977f063d4f60baab969c28bf4d37d",
+      "bytes": 312
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/embedding_genes.txt",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/embedding_genes.txt",
+      "sha256": "a92b0f48b4ff55dae2aa30b5978278290b07d6158bec171934a3070382925bee",
+      "bytes": 6222
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/gene_selection.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/gene_selection.csv",
+      "sha256": "77582f5cb3696d52f1e1ff4893bb53007831a5415c8a757a851f50411e851740",
+      "bytes": 2160940
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/heatmap_gene_availability.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/heatmap_gene_availability.csv",
+      "sha256": "b906888cc341fa814b8ee8efbf2e5566a07aa8513be0b2d29597837eb838e55a",
+      "bytes": 428
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/heatmap_order_after.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/heatmap_order_after.csv",
+      "sha256": "a3e0410608f39029bd7d00ca3d425fd1dbd104efb80b893f289dd71e58ff5e81",
+      "bytes": 26914
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/heatmap_order_before.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/heatmap_order_before.csv",
+      "sha256": "d344de35a212f6f382fcb716843ca70fbc827327c9885fde6386aee11d27e44e",
+      "bytes": 26914
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/neighbors_after.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/neighbors_after.csv",
+      "sha256": "74f0105924e3359f9bbd462f59632406e8481b3c0b6174764e8eb73e2531767d",
+      "bytes": 365372
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/neighbors_before.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/neighbors_before.csv",
+      "sha256": "6f42d479c75a804ee370989f224fefe185747a38689c8ce96fb1ed94355e64cd",
+      "bytes": 336352
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/patient_type_counts.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/patient_type_counts.csv",
+      "sha256": "44b403eac7fd25e56562534bf1d2a8cdd261777b0b07610d07a68363f7014904",
+      "bytes": 1825
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/pca_after.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/pca_after.csv",
+      "sha256": "aeaabb5a5eb6befdcad07364861173b1a0d94d22910469cfaecca06614d0db06",
+      "bytes": 5214897
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/pca_before.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/pca_before.csv",
+      "sha256": "8124ae3943f6b1c55d570ba126e92402250ddbdcbc2afe3de5d8ffabdffdaff5",
+      "bytes": 5211735
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/pca_variance.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/pca_variance.csv",
+      "sha256": "f86c84babcf89faabaa4ededb758e7b3c2caf6994d84039e8547488b35a5b394",
+      "bytes": 1292
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/sample_gene_means.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/sample_gene_means.csv",
+      "sha256": "37f59505b25ff8d501fd4761e444f874a4cb4c778ce9c39020c4471f13fb46c6",
+      "bytes": 121701
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/tsne_after.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/tsne_after.csv",
+      "sha256": "29f1d40ae6ec7e6fa36b5a98df7f3a1054f9ddf4f205da16692a796a8f5ef99d",
+      "bytes": 550677
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/tsne_before.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/tsne_before.csv",
+      "sha256": "97e2c1e00c2d1bb959b2a7472fb615857e54b4c03160a097ca795ef14ac92914",
+      "bytes": 550307
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/umap_after.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/umap_after.csv",
+      "sha256": "6027cf02c3b526e486230390f4d05103d2ca91a4f3a0e97c973d4380d3e93ff1",
+      "bytes": 552598
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/umap_before.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/umap_before.csv",
+      "sha256": "b11a4a05d1714d317c76d500d3ab912daad2077e35a9c4c6e7f2387bacaef05a",
+      "bytes": 552588
+    },
+    {
+      "path": "exercises/exercise-2/expected_results/tables/validation.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/expected_results/tables/validation.csv",
+      "sha256": "63d121711f432ba144d412a44b5ae28eb7f9e22c217cc21dad7c3202c74a8119",
+      "bytes": 1957
+    },
+    {
+      "path": "exercises/exercise-2/install_dependencies.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/install_dependencies.R",
+      "sha256": "25a1c748f0af51d4de4993fcbe71c18ecb49df9dc0fcfc5074720368d59ac25e",
+      "bytes": 628
+    },
+    {
+      "path": "exercises/exercise-2/provenance/VALIDATION.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/VALIDATION.md",
+      "sha256": "732cac6b7ffbc4267f40810d818ca99dd02bbb12b01e7dfd59b66cb2ce8677a2",
+      "bytes": 1268
+    },
+    {
+      "path": "exercises/exercise-2/provenance/fresh_extraction_checks.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/fresh_extraction_checks.csv",
+      "sha256": "64ef20b0debfa0acbf3ed8d07088bd739e7886c7cd3ea688cb745e0e1fda7b6d",
+      "bytes": 489
+    },
+    {
+      "path": "exercises/exercise-2/provenance/fresh_run.log",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/fresh_run.log",
+      "sha256": "d2d85668caced66b8b3e722ea411357743e5c64ebf7707563ed4989a249d3147",
+      "bytes": 360
+    },
+    {
+      "path": "exercises/exercise-2/provenance/input_handoff.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/input_handoff.md",
+      "sha256": "17f1d76f5104d40929660ca94aa361f50192a0093d64dce7e8e74573e602a3a5",
+      "bytes": 562
+    },
+    {
+      "path": "exercises/exercise-2/provenance/package_scope.md",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/package_scope.md",
+      "sha256": "6fd647007a8b43b8784cb44bca80c2f1317a89cc3db97148bee1328d4ee76e80",
+      "bytes": 609
+    },
+    {
+      "path": "exercises/exercise-2/provenance/reference_html_checks.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/reference_html_checks.csv",
+      "sha256": "f92e6d6928950808afbff869e8cdb962310dee34ab2da2a22571a44e0ca28a7e",
+      "bytes": 1576
+    },
+    {
+      "path": "exercises/exercise-2/provenance/reference_interface_checks.json",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/reference_interface_checks.json",
+      "sha256": "370fd432a1034e6c5a5674cca3d25bf0970a8a1ad5a185448ce1cdbfd868e3a1",
+      "bytes": 1446
+    },
+    {
+      "path": "exercises/exercise-2/provenance/sessionInfo.txt",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/sessionInfo.txt",
+      "sha256": "9e966d8bbaa7907ba4afa1c70c2b18792c720eb2744f7ec155c029fa4ff228c9",
+      "bytes": 2443
+    },
+    {
+      "path": "exercises/exercise-2/provenance/unit_checks.csv",
+      "source": "exercise2_course.zip!/Exercise_2_course/provenance/unit_checks.csv",
+      "sha256": "180dbb865d6982f91b19ee7ce62f836192dc64fa60731db29cb5f63f834595c1",
+      "bytes": 505
+    },
+    {
+      "path": "exercises/exercise-2/run_all.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/run_all.R",
+      "sha256": "6481679377dc905126763fa702d5364bf2ae7841c28c6b4624a11b4f9c89f667",
+      "bytes": 178
+    },
+    {
+      "path": "exercises/exercise-2/scripts/export_exercise3.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/scripts/export_exercise3.R",
+      "sha256": "519b8535d199c5c29eb721bb1d2fe85b1fbc1e07f23fe0479b582ced792f36b6",
+      "bytes": 2023
+    },
+    {
+      "path": "exercises/exercise-2/scripts/plot_results.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/scripts/plot_results.R",
+      "sha256": "34bf76b63c8cd7773ebba778d35e481d41a55a22305e5ab5095e7d1b637793fc",
+      "bytes": 8538
+    },
+    {
+      "path": "exercises/exercise-2/tests/check_results.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/tests/check_results.R",
+      "sha256": "7f1dbe5334f885bbc11dc304e0c6c8ba5daa5b881d5057a9acf180c250303d42",
+      "bytes": 4219
+    },
+    {
+      "path": "exercises/exercise-2/tests/test_functions.R",
+      "source": "exercise2_course.zip!/Exercise_2_course/tests/test_functions.R",
+      "sha256": "311e1902fa0095676908879c265ec886503aee245ab4bfef6d7c79801a79fbfc",
+      "bytes": 1793
+    },
+    {
+      "path": "exercises/exercise-3/.gitattributes",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/.gitattributes",
+      "sha256": "7deab05540c5cb4b2bff587906383d27dc7ad9b6b9147a3f7ac558766166d0be",
+      "bytes": 89
+    },
+    {
+      "path": "exercises/exercise-3/.gitignore",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/.gitignore",
+      "sha256": "3ba23c75a61ab95e365a1d84ce1eddfa26e9333d64d95a568910df2b4c8f1b7a",
+      "bytes": 80
+    },
+    {
+      "path": "exercises/exercise-3/ADD_HEATMAPS.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/ADD_HEATMAPS.R",
+      "sha256": "20bdb6a5c261508d0efcb0109c474ba65489713a173630e55d60558112de2936",
+      "bytes": 764
+    },
+    {
+      "path": "exercises/exercise-3/DATA_DICTIONARY.md",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/DATA_DICTIONARY.md",
+      "sha256": "4a8c966730b31febb32ce14a372e3adb5771bce359b3b6db371b1f85862f2cea",
+      "bytes": 6929
+    },
+    {
+      "path": "exercises/exercise-3/MANIFEST_SHA256.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/MANIFEST_SHA256.csv",
+      "sha256": "b2c4cde45d87e5d477d4361768558730f7241b509d9b6870800a8c4d0b2be85f",
+      "bytes": 12457
+    },
+    {
+      "path": "exercises/exercise-3/NOTICE.md",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/NOTICE.md",
+      "sha256": "e53f82d09b73e86cfd4e577ff14d65349b8d43392c0146dae4f5ea53db19ff6f",
+      "bytes": 1272
+    },
+    {
+      "path": "exercises/exercise-3/R/heatmaps.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/R/heatmaps.R",
+      "sha256": "f0218b14b2ca173baf2da4f4761df948d797ddca9cbdaa5601a3601b44af79b9",
+      "bytes": 9572
+    },
+    {
+      "path": "exercises/exercise-3/R/plots.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/R/plots.R",
+      "sha256": "2a0019d56f86f2fc1f4bd80c8d5188c114a435044c12fedd9e8149e8b079fd6d",
+      "bytes": 8891
+    },
+    {
+      "path": "exercises/exercise-3/README.md",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/README.md",
+      "sha256": "216071cddbd7df76f3ddf6d29e715fcf0da38db4429da24df7733b515fe5a1a5",
+      "bytes": 24075
+    },
+    {
+      "path": "exercises/exercise-3/START_HERE.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/START_HERE.R",
+      "sha256": "13f14fd2cba52b3b836c7791d4bfdfa65d175fb7c6bfe7761ae8ffacb8a59d8a",
+      "bytes": 2397
+    },
+    {
+      "path": "exercises/exercise-3/data/A/cell_metadata.csv.gz",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/cell_metadata.csv.gz",
+      "sha256": "aeaa0459a9e1170108d63f71c5e088977e2b28a042c0d5c09945795f8cd82b57",
+      "bytes": 627304
+    },
+    {
+      "path": "exercises/exercise-3/data/A/coordinates.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/coordinates.rds",
+      "sha256": "0f559b775d5811cf96c713c0b8e51932bd8b12abc53a065876ea9e5458918e92",
+      "bytes": 5226739
+    },
+    {
+      "path": "exercises/exercise-3/data/A/normalized/PT-2834_logcpm.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/normalized/PT-2834_logcpm.rds",
+      "sha256": "5603cc45a12b451b2a61219370fbe4b065092e5435277999d5ba7397c70e2191",
+      "bytes": 7533735
+    },
+    {
+      "path": "exercises/exercise-3/data/A/normalized/PT-3232_logcpm.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/normalized/PT-3232_logcpm.rds",
+      "sha256": "351bf24b28a3234f9fdceddd980af781cee6ff0639752fee04149a2493274915",
+      "bytes": 4450352
+    },
+    {
+      "path": "exercises/exercise-3/data/A/normalized/PT-3401_logcpm.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/normalized/PT-3401_logcpm.rds",
+      "sha256": "7b921f94fb923a6cf1c26355a5396997fc808fe3ec7b535bd74191027ba581d3",
+      "bytes": 15752475
+    },
+    {
+      "path": "exercises/exercise-3/data/A/normalized/PT-4806_logcpm.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/normalized/PT-4806_logcpm.rds",
+      "sha256": "adfc75d030cff2915f645285e102b39343596f14dd908b10c14994bc0494e479",
+      "bytes": 4606302
+    },
+    {
+      "path": "exercises/exercise-3/data/A/normalized/PT-5150_logcpm.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/normalized/PT-5150_logcpm.rds",
+      "sha256": "adabff40f150558dde613099bfab48c52c32702a2180a9f07a189c05f810f249",
+      "bytes": 4631227
+    },
+    {
+      "path": "exercises/exercise-3/data/A/normalized/PT-6885_logcpm.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/A/normalized/PT-6885_logcpm.rds",
+      "sha256": "066990f71297779e7555f5932cf593176c1f2c309c77292aee81d083149f61db",
+      "bytes": 4293788
+    },
+    {
+      "path": "exercises/exercise-3/data/B/GSE165897_cellInfo_HGSOC.tsv.gz",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/B/GSE165897_cellInfo_HGSOC.tsv.gz",
+      "sha256": "7366ec57d7de361360fd20a501f1942cc6c56f57f53a9dbd6028d63fff85d6fd",
+      "bytes": 1156693
+    },
+    {
+      "path": "exercises/exercise-3/data/B/marker_counts.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/B/marker_counts.rds",
+      "sha256": "ca063a07847a947c571ce49baff3a6cc0f9596707ab40054cc20f307cbd44876",
+      "bytes": 2591019
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/broad_group_mapping.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/broad_group_mapping.csv",
+      "sha256": "4bb70778b0c822ad03c6d4ac8b4ec266b26b704435378bb91c5ec919a5280a97",
+      "bytes": 3426
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/cluster_interpretations.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/cluster_interpretations.csv",
+      "sha256": "6a2c3944a8dc22c2384d10cb7141512d8053fa254f34764b4a21f11648486f1b",
+      "bytes": 2136
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/heatmap1000_cell_ids.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/heatmap1000_cell_ids.txt",
+      "sha256": "cd2ed2780b9454f6137d127482176d2e4891701b4827e29de0f6a2df822c3cae",
+      "bytes": 21000
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/inference_marker_panels.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/inference_marker_panels.csv",
+      "sha256": "b581dc01a1e3254ebcaf8bf359701cc153e4a467dacbeb2c1db799651461b606",
+      "bytes": 3398
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/marker_panel.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/marker_panel.csv",
+      "sha256": "a9d2238f874f263d1492e85cf9725063178cff5bfaff738b50a169690c1ff5d8",
+      "bytes": 9253
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/paper_interpretation_key.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/paper_interpretation_key.csv",
+      "sha256": "02823df5c2ac2471c423d0107ea253e3a5e6bdcd272ad849e72828583bdd7a81",
+      "bytes": 1160
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/sample_metadata.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/sample_metadata.csv",
+      "sha256": "e3c21891bb3b0e2361020043d6ce0fa6095f6c98dfcfa8e1e409a654f1f75124",
+      "bytes": 609
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/shared_gene_ids.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/shared_gene_ids.txt",
+      "sha256": "ed2f8eb6014a01b373b9582c0cea4f62a06cf8d2054a18d002901bcbdb453bbf",
+      "bytes": 112159
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/source_counts_manifest.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/source_counts_manifest.csv",
+      "sha256": "f15c8cbad7de74f15c544dff649c79cfe3b1350b224f48f711ddfa442a58157c",
+      "bytes": 1622
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/sources.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/sources.csv",
+      "sha256": "09ce286275bca0e06af48d8c9efdbd81572b002b55672cffd80e6766828439fb",
+      "bytes": 1454
+    },
+    {
+      "path": "exercises/exercise-3/data/metadata/teaching_gene_panel.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/data/metadata/teaching_gene_panel.csv",
+      "sha256": "cb260dff742e1b5c538a34780eb251a9404d03114927f3e378377e86d69635fc",
+      "bytes": 2242
+    },
+    {
+      "path": "exercises/exercise-3/exercise3.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/exercise3.R",
+      "sha256": "f24bde377c361709d6a1b789ff4c361f3563f299bc8f19aa1ca4e87cd0efb849",
+      "bytes": 12094
+    },
+    {
+      "path": "exercises/exercise-3/instructor/build_report.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/instructor/build_report.R",
+      "sha256": "d3b3f936fc2b6292a07b98c07e309281026a1d87fab5983cdadcc7dc6c730eb4",
+      "bytes": 10466
+    },
+    {
+      "path": "exercises/exercise-3/instructor/extract_B_panel.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/instructor/extract_B_panel.R",
+      "sha256": "bd1ad6989a321dc75b4a3a2d7c678117faab244a4e9cd8709c19bdfaa6d196af",
+      "bytes": 1547
+    },
+    {
+      "path": "exercises/exercise-3/instructor/rebuild_A_handoff.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/instructor/rebuild_A_handoff.R",
+      "sha256": "76abb0e5b90f593b2eac25ca0f9ab6497fdc3436be586007f3751e0858132805",
+      "bytes": 1363
+    },
+    {
+      "path": "exercises/exercise-3/instructor/rebuild_B_input.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/instructor/rebuild_B_input.R",
+      "sha256": "482020e19d44dbe143ebde8466ee977024192a750c848aa1c33a6ff8a147b439",
+      "bytes": 897
+    },
+    {
+      "path": "exercises/exercise-3/instructor/report_template.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/instructor/report_template.txt",
+      "sha256": "b0ff3415393c221e61265b2880e6beeaf7941567c34edcc73513456b91dfbc84",
+      "bytes": 25032
+    },
+    {
+      "path": "exercises/exercise-3/provenance/A_handoff_identity.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/A_handoff_identity.csv",
+      "sha256": "9a5d6fcc99ab49a8ec1741956ee96369047c942d56306f3ce6fa411bddefcab1",
+      "bytes": 581
+    },
+    {
+      "path": "exercises/exercise-3/provenance/VALIDATION.md",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/VALIDATION.md",
+      "sha256": "0e277d921cc756918980e9095a702b8a857e2701b761eb343f6bf87aa1caddf0",
+      "bytes": 2972
+    },
+    {
+      "path": "exercises/exercise-3/provenance/exercise2_handoff.md",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/exercise2_handoff.md",
+      "sha256": "e738c073522ab4839ccfd619495e74ce9f8ccbb48b0130d4560ada7fd214e2bf",
+      "bytes": 339
+    },
+    {
+      "path": "exercises/exercise-3/provenance/exercise2_normalized_manifest.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/exercise2_normalized_manifest.csv",
+      "sha256": "07cee23585df62ae5925363ec6a29f1a2a49fde2bfad5280bfb4537905c63708",
+      "bytes": 1466
+    },
+    {
+      "path": "exercises/exercise-3/provenance/fresh_replay_checks.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/fresh_replay_checks.csv",
+      "sha256": "c92c273a0f6238911aa684a036a276d2f0afc35052f86c887b9d65a8c8a6c710",
+      "bytes": 1562
+    },
+    {
+      "path": "exercises/exercise-3/provenance/html_checks.json",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/html_checks.json",
+      "sha256": "d520c385da7892ae48301c3978d1e57a1e50ff5e5d32f143bb0924dbf0fb2eea",
+      "bytes": 1391
+    },
+    {
+      "path": "exercises/exercise-3/provenance/input_checksums.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/input_checksums.csv",
+      "sha256": "9f7d5cf57583f9af5b21728bbf10c069ed80e6ee2ceac3688d4c9a21e06356ce",
+      "bytes": 2984
+    },
+    {
+      "path": "exercises/exercise-3/provenance/interface_checks.json",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/interface_checks.json",
+      "sha256": "7cfbbe5206f60952096985bbb18c59edac30b157b0f3036f359690b7ec92019d",
+      "bytes": 822
+    },
+    {
+      "path": "exercises/exercise-3/provenance/sessionInfo.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/sessionInfo.txt",
+      "sha256": "82784c4855b3475b89847af8c86c13653505b9dc8b30b14d9e3c836d77349d75",
+      "bytes": 510
+    },
+    {
+      "path": "exercises/exercise-3/provenance/source_downloads.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/source_downloads.csv",
+      "sha256": "da5bb7001ab0c2402243ba99ab7c1d1507d57f83fb8f65fa7ff78f8288c5f4a2",
+      "bytes": 515
+    },
+    {
+      "path": "exercises/exercise-3/provenance/v1_1_fresh_replay_checks.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/v1_1_fresh_replay_checks.csv",
+      "sha256": "01dd23f2ecf85635d8d595167544b554f8ebb33a37db30ab825440f92afe8f5b",
+      "bytes": 2197
+    },
+    {
+      "path": "exercises/exercise-3/provenance/v1_1_html_checks.json",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/v1_1_html_checks.json",
+      "sha256": "908de1f3191ed121e7c69f205a93517059681d9bad9b4eca562be56e869dd90c",
+      "bytes": 834
+    },
+    {
+      "path": "exercises/exercise-3/provenance/v1_1_input_identity.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/v1_1_input_identity.csv",
+      "sha256": "08873b3a7c772ce3ef25e237963edb0ad72f9d44ba4d47f50935cf4bc2f1e767",
+      "bytes": 888
+    },
+    {
+      "path": "exercises/exercise-3/provenance/v1_1_preserved_outputs.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/provenance/v1_1_preserved_outputs.csv",
+      "sha256": "eb90ec06ff1ce990b4a10cd4b300d57b24909e6c5f053003c68600ead0672908",
+      "bytes": 1553
+    },
+    {
+      "path": "exercises/exercise-3/reference/README.md",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/README.md",
+      "sha256": "b93b8657d079cf96e6b672790052f8773aa1287a4891ea47e33fcaf836d3fbcc",
+      "bytes": 261
+    },
+    {
+      "path": "exercises/exercise-3/reference/exercise3_results.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/exercise3_results.rds",
+      "sha256": "8e5aa81ba01a17d0c4459feed3a1cec98a56003c19d7e35965a137cbfd0c441d",
+      "bytes": 2677863
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/automatic_uncertainty.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/automatic_uncertainty.png",
+      "sha256": "2b0466353b78c5d57ab5ad84433ba31bbb4365dd68808a1aa0225b42718ec53d",
+      "bytes": 120543
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gene_CD3D.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gene_CD3D.png",
+      "sha256": "365d18493ca7f8f518a4141175e396e003438623976de17450fe5f1c452dbc53",
+      "bytes": 108440
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gene_CD74.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gene_CD74.png",
+      "sha256": "2a6b5ed24aa6dee1525e14d505d56d8ba1def716ba2c84b985e572793bb92633",
+      "bytes": 164867
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gene_COL1A1.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gene_COL1A1.png",
+      "sha256": "4c03432c9a59d9c4f19e9bc3b157565f7e7a0fea48e9c55d1349a04c59062f74",
+      "bytes": 145897
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gene_EPCAM.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gene_EPCAM.png",
+      "sha256": "cc4ed9b168bf6284d974c157d5e95007a372f958482624b5944c5c30f1b54507",
+      "bytes": 136231
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gene_LYZ.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gene_LYZ.png",
+      "sha256": "0c0432fc9a4510750a5e6e42127495501a2d7b1772286ba7b446f5b77482bab8",
+      "bytes": 104223
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gene_PECAM1.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gene_PECAM1.png",
+      "sha256": "94dbbe958077c89383bba45eee14a616cb672fdeacab4e1dfbc8a2d53090ec97",
+      "bytes": 117868
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gradient_PCA.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gradient_PCA.png",
+      "sha256": "1e1c33afd35e1f4585f17b01e63d1075fba57094ba0870d33fd8a49882d7098d",
+      "bytes": 67654
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gradient_TSNE.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gradient_TSNE.png",
+      "sha256": "1b4f6b5b61ba0da226e9ff6f739962c1e791294e5355ddba72017296c0dd3ce6",
+      "bytes": 69193
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gradient_check.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gradient_check.png",
+      "sha256": "0894c806902610059199e7fdedd7759e2daba86d5815abf7d00f7168e03dc60f",
+      "bytes": 62804
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/gradient_patient.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/gradient_patient.png",
+      "sha256": "cb73aae18578c5769c3d504e19aa23241d7e534ddb98288af2679bb040f61941",
+      "bytes": 59684
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/heatmaps_AB_clustered.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/heatmaps_AB_clustered.png",
+      "sha256": "29c65813aba9449b1d482359253a6fe7f1d90e1b091fe84069b7fe96cb372e61",
+      "bytes": 152209
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/heatmaps_AB_detection.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/heatmaps_AB_detection.png",
+      "sha256": "af5006d2ba8003b5931ae01de197a6d555b4b624874114c5f593477bcf066464",
+      "bytes": 247834
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/heatmaps_AB_mean.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/heatmaps_AB_mean.png",
+      "sha256": "c00e2d6a2423a14da64f6b70fa4f4754a25a111707ad926005b93132c3bf3090",
+      "bytes": 248673
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/heatmaps_AB_relative.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/heatmaps_AB_relative.png",
+      "sha256": "ba1b0c8bcc44d7479206b418596175e1c6c11a23cb99f31a2b80b2b57009add0",
+      "bytes": 152830
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/labels_automatic.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/labels_automatic.png",
+      "sha256": "b21af6d08118c68ef658e23e2b79f59dbb913a7dc78c588f05122df357045642",
+      "bytes": 186674
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/labels_inherited.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/labels_inherited.png",
+      "sha256": "0e71bc76454f66fb993e7f4e71f0101445b528bbf58327b8534201a1fa297be1",
+      "bytes": 158083
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/signature_A.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/signature_A.png",
+      "sha256": "50f0b01919adc29f0d4367d39dd28d57de73f2615104999a9bdedd3146a66104",
+      "bytes": 128861
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/signature_B.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/signature_B.png",
+      "sha256": "527ae8a19574f8641d17f27555949e296c572c73c9ac26211b11578401443b84",
+      "bytes": 159926
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/signature_comparison.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/signature_comparison.png",
+      "sha256": "f183f0437e120b7886cb14aa9b842e267310c80d3b843d075478381b900d2296",
+      "bytes": 115460
+    },
+    {
+      "path": "exercises/exercise-3/reference/figures/signature_tree.png",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/figures/signature_tree.png",
+      "sha256": "8e226c2952c1a82c7caa5d47d9543a6dede87fc0f68b6955e7248e63cb321131",
+      "bytes": 61456
+    },
+    {
+      "path": "exercises/exercise-3/reference/signature_heatmaps.rds",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/signature_heatmaps.rds",
+      "sha256": "851d3faeb96c5d548a007b17b797a51c8536a31e34e49ce6f3c2be8616702c87",
+      "bytes": 12133
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_cell_metadata.csv.gz",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_cell_metadata.csv.gz",
+      "sha256": "04cf59894c77c177a854e8aba97eaac07399391ae478cdbcad8c20b31d0d52fb",
+      "bytes": 852654
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_detection.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_detection.csv",
+      "sha256": "68d84329addeb522ceba14bfdfded6b6b89ba9b39f15367e77185ac15eeaebf8",
+      "bytes": 10954
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_mean.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_mean.csv",
+      "sha256": "4f8784fa5b0a5ccd9d96ab9a6c03337d8e967d529895a0bd7a5b7e85db40da77",
+      "bytes": 10431
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_measured_patients.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_measured_patients.csv",
+      "sha256": "34b7d576fb845155d156725c17605ca884b986c0b11b7c0338f3993ee0bd3f20",
+      "bytes": 1948
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_patient_detection.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_patient_detection.csv",
+      "sha256": "12af56d38035bc7ccf709025fea1ef2d082abda95953182bcd4220046e965334",
+      "bytes": 39999
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_patient_means.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_patient_means.csv",
+      "sha256": "e97484bc4a84bc4debe3aee10d47b4233afb64e6daab419cc980f1781ddb002e",
+      "bytes": 39658
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_patient_metadata.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_patient_metadata.csv",
+      "sha256": "dde695f698a1b933405216a6c68a8964e69ce9bc9eba1d47803e2b21f28263ec",
+      "bytes": 983
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_sample_metadata.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_sample_metadata.csv",
+      "sha256": "4bc20b2c050823664253134743f7581550afc6a167c8441eaf9acf9cb9f101c0",
+      "bytes": 1260
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/A_support.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/A_support.csv",
+      "sha256": "2de20f525c19a41fad434b1973002f5741e4980e931e6fff63ef0ed9bd61a7db",
+      "bytes": 245
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_cell_metadata.csv.gz",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_cell_metadata.csv.gz",
+      "sha256": "f09e1e330ea00dd50ffbc4ab60f95ac483d2841b7f66f2cb5a78f28c4df0af43",
+      "bytes": 1367818
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_detection.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_detection.csv",
+      "sha256": "0a462e2b0a9b80e2fc724ff811d30182011638342d75b99c941a0071faedd237",
+      "bytes": 16007
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_mean.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_mean.csv",
+      "sha256": "c5066494c10a97e544c903661972915dbb026400c9f80a3e51c176c882b7f303",
+      "bytes": 15405
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_measured_patients.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_measured_patients.csv",
+      "sha256": "188b3f32dba3a478526bd9617c5e125898c9f2d712efb4bac1bc599a7ee71a01",
+      "bytes": 3187
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_patient_detection.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_patient_detection.csv",
+      "sha256": "93c0b0d84732cba1fccad3fed74a128b0a820e02edf510c6dd12de3492c52201",
+      "bytes": 118789
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_patient_means.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_patient_means.csv",
+      "sha256": "c55ae3b8f9de188e7eda488ef148cbecd92d35c4c9c239b2ee19c4273c76fe15",
+      "bytes": 121669
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_patient_metadata.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_patient_metadata.csv",
+      "sha256": "d8bebec78cbd7bfcccaa260ef3b3e3cd6fb6301af1aff723aac8de1fa2f3fda8",
+      "bytes": 2525
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_sample_metadata.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_sample_metadata.csv",
+      "sha256": "4c7389e41d97f8e16461c0e388ff1dbb463ba15a90caf85da69f8c4f858641c6",
+      "bytes": 9138
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/B_support.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/B_support.csv",
+      "sha256": "09ff7064fcda2a2da708177c79f9bf8d1aad4564756556ef341026ac73f87167",
+      "bytes": 329
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/automatic_counts.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/automatic_counts.csv",
+      "sha256": "c2d8e39eef1d42a043bca79f286d24046cf7223748df1aa6c47d246bfaa244b1",
+      "bytes": 172
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/automatic_match_genes.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/automatic_match_genes.txt",
+      "sha256": "87651580d57887ec6f3867b5851f37c6f33c5f6feaa38fbe260853528b27c5b7",
+      "bytes": 156
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/comparison_check_genes.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/comparison_check_genes.txt",
+      "sha256": "17e14a371fe231bee221d15bd7a03c01d776771565b761c92cb6e9b703287715",
+      "bytes": 152
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/cross_study_signature_correlation.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/cross_study_signature_correlation.csv",
+      "sha256": "70aeeaca6cb4d6eb37446a93b0ded280e7f898f8339bb25ab1c9fb39c7334898",
+      "bytes": 1252
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/gene_availability.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/gene_availability.csv",
+      "sha256": "4434f7f0882948374f2c36ccc8bcc71d67e37461097f8854736be6c790a26fe5",
+      "bytes": 20263
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/gradient_by_patient.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/gradient_by_patient.csv",
+      "sha256": "cacc6a549c984e89401c48f11e2a33b6b4957ffe7050dd540500c5844ec6e1aa",
+      "bytes": 641
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/gradient_cells.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/gradient_cells.csv",
+      "sha256": "e6327503acba8174d80da4f5901c291f19bc902e37a4389d608a345eb6ea1370",
+      "bytes": 94525
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_A_detection.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_A_detection.csv",
+      "sha256": "0aa416f775b774f0c48a90b1a9f6a7f2a1e73ee69ffc4fc93d778edda9d3011a",
+      "bytes": 3595
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_A_mean.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_A_mean.csv",
+      "sha256": "2ce79788fe04b4b832c56824d5749b17e01cc0619827fde0910d597adf3c0edf",
+      "bytes": 3708
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_A_patients.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_A_patients.csv",
+      "sha256": "2f682b8b3280a5d6739ded541ab1bcd98a7b50f7ce9838babc4007838ad08b5d",
+      "bytes": 988
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_A_relative.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_A_relative.csv",
+      "sha256": "1f1cf431c80e00ff248da89e0a6ca0ffe1ad468a07810f177ed5dd0e66e4f1a5",
+      "bytes": 3999
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_B_detection.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_B_detection.csv",
+      "sha256": "4831b017fdee22f3f7571015efea5731870d8b482c9affe7d10998c10318de73",
+      "bytes": 4697
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_B_mean.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_B_mean.csv",
+      "sha256": "1627b589d7968dc27a7bc0d950541ebf9ce70016d012755969ecad954b2be07c",
+      "bytes": 4875
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_B_patients.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_B_patients.csv",
+      "sha256": "5164aa33b87f46747e86c896a6773c281a6ab3e93a30a50e268fbd0ea26c4361",
+      "bytes": 1118
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_B_relative.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_B_relative.csv",
+      "sha256": "ccdf2d41d3c8dba89a22e97f1784d426428b7c2980ee41f7fb0f638640d5fbf7",
+      "bytes": 5206
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_joint_gene_order.txt",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_joint_gene_order.txt",
+      "sha256": "798d4c967fd4803f68c729065719b522633489973faea0641c051371c831ae55",
+      "bytes": 147
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_joint_scaling.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_joint_scaling.csv",
+      "sha256": "166403c8cf2dfb7016a29f2584d2479b7eee82a2bca928fb91e2c733b6118478",
+      "bytes": 1118
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_validation.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_validation.csv",
+      "sha256": "70b0dbe8a91204cc801beb97d0d026933a827767d23a1dd087072d72a817f506",
+      "bytes": 1027
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/heatmap_values_long.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/heatmap_values_long.csv",
+      "sha256": "d18d395d9b39f902c17ed0101676412e27dcd991703d4e032f3a35a703435344",
+      "bytes": 51259
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/inherited_vs_automatic.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/inherited_vs_automatic.csv",
+      "sha256": "198979e81b55e4259b12eb9267dbee64359538dffc4643a6da4e3132e79e2dd4",
+      "bytes": 388
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/reference_eligibility.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/reference_eligibility.csv",
+      "sha256": "ad90c385dfb5244d19e59c968f2fad49e2be375fbfaf892c44a22476085fd910",
+      "bytes": 221
+    },
+    {
+      "path": "exercises/exercise-3/reference/tables/validation.csv",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/reference/tables/validation.csv",
+      "sha256": "0baab17dff1d1ddf0a233dcf95e556397b674d51afc4189fb6d138d191d64d82",
+      "bytes": 1519
+    },
+    {
+      "path": "exercises/exercise-3/run_all.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/run_all.R",
+      "sha256": "0d795175a761c8ad78b73ba88998f9fada829e440a024e55d281dbcb4a5e3f21",
+      "bytes": 390
+    },
+    {
+      "path": "exercises/exercise-3/tests/check_heatmaps.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/tests/check_heatmaps.R",
+      "sha256": "104d0e50edfbe1a215a0aa8d80024597e5d326837bd3cb1dbd9e8dc137716f54",
+      "bytes": 3176
+    },
+    {
+      "path": "exercises/exercise-3/tests/check_results.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/tests/check_results.R",
+      "sha256": "fb5e28d673c785fad062457751c343a1758eb1e24e0877c36f10ab8dad29acb4",
+      "bytes": 3131
+    },
+    {
+      "path": "exercises/exercise-3/tests/test_functions.R",
+      "source": "exercise3_course_v1_1.zip!/Exercise_3_course/tests/test_functions.R",
+      "sha256": "f7cb624953ddcf8814684940a777f63347fd4ec440aa74262bb6d5d11794c33c",
+      "bytes": 791
+    },
+    {
+      "path": "modules/scrna-animation/index.html",
+      "source": "scrna_3d_interactive_lesson_v10_integrated_ovarian_tissue (1).html",
+      "sha256": "120ecf5013c1d4221a54e6d30a4082c9ec2a3702a5947c9a8b09be7ae13905a6",
+      "bytes": 10332595
+    },
+    {
+      "path": "modules/scrna-animation/scRNA_animation.md",
+      "source": "scRNA_animation.md",
+      "sha256": "8d88b506ab8488c3ee1cc9f6021405beb52b14de482b3e84f50dfb4d831543e4",
+      "bytes": 20871
+    },
+    {
+      "path": "modules/klein-bottle/index.html",
+      "source": "klein_bottle_walk_v6.html",
+      "sha256": "24ce6cbda8694162138608edbae8d935b416ddc749fc4690c981454a6a2953ac",
+      "bytes": 24180
+    },
+    {
+      "path": "modules/klein-bottle/README.md",
+      "source": "Klein_Bottle_README.md",
+      "sha256": "31381185ba599f6588b4d4bc67e5c5def757c231a979e521719b35f0a3381237",
+      "bytes": 8789
+    },
+    {
+      "path": "lectures/quantitative-single-cell-spatial-transcriptomics.pdf",
+      "source": "Quantitative Analysis of single-cell and spatial transcriptomics_main.pdf",
+      "sha256": "40a7c7299041f84f79b45d74f64115a2cf79903ca93c48eb208f76421c199e22",
+      "bytes": 10820881
+    },
+    {
+      "path": "provenance/source-readmes/exercise1_README.md",
+      "source": "exercise1_README.md",
+      "sha256": "30cd952ba00d8c692df5a41ae99dadb634e4b32adab837027880c65c6b3702c6",
+      "bytes": 15993
+    },
+    {
+      "path": "provenance/source-readmes/exercise2_README.md",
+      "source": "exercise2_README.md",
+      "sha256": "0fb1a2fe25e1503a5246de6034c0b5f45533dc37cc524f0186897fe69c9eae21",
+      "bytes": 16082
+    },
+    {
+      "path": "provenance/source-readmes/exercise3_README_v1_1.md",
+      "source": "exercise3_README_v1_1.md",
+      "sha256": "216071cddbd7df76f3ddf6d29e715fcf0da38db4429da24df7733b515fe5a1a5",
+      "bytes": 24075
+    }
+  ]
+}

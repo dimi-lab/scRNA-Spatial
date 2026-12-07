@@ -1,0 +1,15 @@
+test_cellgemma_is_not_a_single_study_or_pretraining_only (test_reproducibility.DataTests.test_cellgemma_is_not_a_single_study_or_pretraining_only) ... ok
+test_date_precision_is_preserved (test_reproducibility.DataTests.test_date_precision_is_preserved) ... ok
+test_digitized_coordinates_recompute (test_reproducibility.DataTests.test_digitized_coordinates_recompute) ... ok
+test_every_source_resolves (test_reproducibility.DataTests.test_every_source_resolves) ... ok
+test_manifest_hashes (test_reproducibility.DataTests.test_manifest_hashes) ... ok
+test_original_and_working_frame_dimensions (test_reproducibility.DataTests.test_original_and_working_frame_dimensions) ... ok
+test_positive_counts_and_asof (test_reproducibility.DataTests.test_positive_counts_and_asof) ... ok
+test_rendered_variants_and_no_text_overlap (test_reproducibility.DataTests.test_rendered_variants_and_no_text_overlap) ... ok
+test_row_counts_and_unique_ids (test_reproducibility.DataTests.test_row_counts_and_unique_ids) ... ok
+test_tahoe_is_not_duplicated (test_reproducibility.DataTests.test_tahoe_is_not_duplicated) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.021s
+
+OK

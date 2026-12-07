@@ -1,0 +1,59 @@
+check,pass
+HTML title,True
+No duplicate element IDs,True
+Anchor #reduce,True
+Anchor #colors,True
+Anchor #compare,True
+Image 0 is embedded,True
+Image 0 valid PNG,True
+Image 1 is embedded,True
+Image 1 valid PNG,True
+Image 2 is embedded,True
+Image 2 valid PNG,True
+Image 3 is embedded,True
+Image 3 valid PNG,True
+Image 4 is embedded,True
+Image 4 valid PNG,True
+Image 5 is embedded,True
+Image 5 valid PNG,True
+Image 6 is embedded,True
+Image 6 valid PNG,True
+Image 7 is embedded,True
+Image 7 valid PNG,True
+Image 8 is embedded,True
+Image 8 valid PNG,True
+Image 9 is embedded,True
+Image 9 valid PNG,True
+No external scripts,True
+No external style resources,True
+Exactly 9506 cell IDs,True
+Unique payload cell IDs,True
+Aligned patient,True
+Aligned type,True
+Aligned group,True
+Aligned umi,True
+Aligned mito,True
+Aligned doublet,True
+before PCA payload dimensions,True
+before TSNE payload dimensions,True
+before UMAP payload dimensions,True
+after PCA payload dimensions,True
+after TSNE payload dimensions,True
+after UMAP payload dimensions,True
+Six baseline image options,True
+PCA patient PNG,True
+PCA type PNG,True
+TSNE patient PNG,True
+TSNE type PNG,True
+UMAP patient PNG,True
+UMAP type PNG,True
+Original label caveat visible,True
+Sample proxy caveat visible,True
+9506 population stated,True
+No CDN dependencies,True
+exercise2_course.zip integrity,True
+exercise2_report.zip integrity,True
+Student ZIP excludes HTML,True
+Student ZIP has README,True
+Student ZIP has six input matrices,True
+Every manifest checksum valid,True

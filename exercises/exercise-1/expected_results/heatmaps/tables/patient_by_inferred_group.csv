@@ -1,0 +1,13 @@
+"patient","inferred_group","cells"
+"PT-2834","Non-tumor-like",5
+"PT-3232","Non-tumor-like",27
+"PT-3401","Non-tumor-like",193
+"PT-4806","Non-tumor-like",82
+"PT-5150","Non-tumor-like",92
+"PT-6885","Non-tumor-like",101
+"PT-2834","Tumor-like",4
+"PT-3232","Tumor-like",148
+"PT-3401","Tumor-like",147
+"PT-4806","Tumor-like",75
+"PT-5150","Tumor-like",61
+"PT-6885","Tumor-like",65

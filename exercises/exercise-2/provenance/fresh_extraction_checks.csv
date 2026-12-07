@@ -1,0 +1,15 @@
+"check","pass","maximum_absolute_difference"
+"Metadata identical after fresh extraction",TRUE,NA
+"Selected gene order identical",TRUE,NA
+"before PCA coordinates",TRUE,0
+"before TSNE coordinates",TRUE,0
+"before UMAP coordinates",TRUE,0
+"after PCA coordinates",TRUE,0
+"after TSNE coordinates",TRUE,0
+"after UMAP coordinates",TRUE,0
+"TSNE_p15",TRUE,0
+"TSNE_p50",TRUE,0
+"UMAP_n10",TRUE,0
+"UMAP_n50",TRUE,0
+"Diagnostic tables identical",TRUE,NA
+"Heatmap trees and expression identical",TRUE,NA

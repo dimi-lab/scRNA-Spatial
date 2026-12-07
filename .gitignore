@@ -1,0 +1,16 @@
+# Generated classroom/site outputs. Frozen exercise inputs stay in Git.
+_site/
+tmp/
+output/
+replay/
+__pycache__/
+*.py[cod]
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.DS_Store
+Thumbs.db
+*.zip
+

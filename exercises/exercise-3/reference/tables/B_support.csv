@@ -1,0 +1,11 @@
+"group","total_cells","signature_cells","signature_patients","signature_samples"
+"B",2635,2631,11,20
+"Endothelial",79,59,7,8
+"Epithelial",8806,8806,11,22
+"Fibroblast",5660,5657,11,20
+"Mast",804,794,9,15
+"Mesothelial",2306,2303,11,21
+"Myeloid",8214,8214,11,22
+"NK_ILC",2032,2032,11,22
+"Plasma",586,576,10,18
+"T",20664,20664,11,22

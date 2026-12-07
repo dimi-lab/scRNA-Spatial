@@ -1,0 +1,90 @@
+[
+  {
+    "check": "Initial legend drawn",
+    "pass": true
+  },
+  {
+    "check": "PCA patient both canvases",
+    "pass": true
+  },
+  {
+    "check": "PCA type both canvases",
+    "pass": true
+  },
+  {
+    "check": "PCA group both canvases",
+    "pass": true
+  },
+  {
+    "check": "PCA depth both canvases",
+    "pass": true
+  },
+  {
+    "check": "TSNE patient both canvases",
+    "pass": true
+  },
+  {
+    "check": "TSNE type both canvases",
+    "pass": true
+  },
+  {
+    "check": "TSNE group both canvases",
+    "pass": true
+  },
+  {
+    "check": "TSNE depth both canvases",
+    "pass": true
+  },
+  {
+    "check": "UMAP patient both canvases",
+    "pass": true
+  },
+  {
+    "check": "UMAP type both canvases",
+    "pass": true
+  },
+  {
+    "check": "UMAP group both canvases",
+    "pass": true
+  },
+  {
+    "check": "UMAP depth both canvases",
+    "pass": true
+  },
+  {
+    "check": "Baseline PCA patient",
+    "pass": true
+  },
+  {
+    "check": "Baseline PCA type",
+    "pass": true
+  },
+  {
+    "check": "Baseline TSNE patient",
+    "pass": true
+  },
+  {
+    "check": "Baseline TSNE type",
+    "pass": true
+  },
+  {
+    "check": "Baseline UMAP patient",
+    "pass": true
+  },
+  {
+    "check": "Baseline UMAP type",
+    "pass": true
+  },
+  {
+    "check": "before click identifies barcode",
+    "pass": true
+  },
+  {
+    "check": "after click identifies barcode",
+    "pass": true
+  },
+  {
+    "check": "Clear selection",
+    "pass": true
+  }
+]

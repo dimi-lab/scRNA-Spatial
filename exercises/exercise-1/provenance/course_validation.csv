@@ -1,0 +1,40 @@
+"check","passed"
+"9885 unique deposited IDs",TRUE
+"Original metadata order preserved",TRUE
+"Full-library counts unchanged",TRUE
+"Detected genes unchanged",TRUE
+"Original mitochondrial percentages recovered",TRUE
+"Primary policy unchanged",TRUE
+"379 exclusions",TRUE
+"9506 retained",TRUE
+"No missing Boolean flags",TRUE
+"Exclusion is explicit OR",TRUE
+"Doublet option is explicit OR",TRUE
+"Optional doublet branch keeps 8292",TRUE
+"Review only does not silently remove cells",TRUE
+"Core rule has no doublet-only exclusions",TRUE
+"Exact 1000-cell IDs retained",TRUE
+"500 plus 500 unchanged",TRUE
+"All heatmap cells pass primary",TRUE
+"Primary filter preserves the heatmap input",TRUE
+"Optional filter has 861 heatmap cells",TRUE
+"Optional removal uses existing IDs only",TRUE
+"No original author assignments invented",TRUE
+"Frozen inferred types unchanged",TRUE
+"Failed cells not assigned types",TRUE
+"No low-UMI cases fabricated",TRUE
+"No low-gene cases fabricated",TRUE
+"Stress flags not tuned to force cases",TRUE
+"Mitochondrial fractions bounded",TRUE
+"Doublet scores bounded",TRUE
+"Thresholds separate all six samples",TRUE
+"Primary keep IDs correct",TRUE
+"Optional keep IDs correct",TRUE
+"Every excluded cell has reason",TRUE
+"Every review-only cell has reason",TRUE
+"CPM implementation",TRUE
+"Normalization preserves zeros",TRUE
+"Mismatch error is explicit",TRUE
+"Invalid MAD rejected",TRUE
+"Seven new plots exist",TRUE
+"No course HTML generated",TRUE
