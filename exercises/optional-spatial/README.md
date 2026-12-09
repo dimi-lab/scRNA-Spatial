@@ -1,4 +1,8 @@
-# Optional exercise: browse one spatial transcriptomics example
+# Exercise 4 optional spatial transcriptomics example
+
+**[Download Exercise 4 ZIP — report, prepared data/metadata, and source (10 MB)](https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-4-spatial.zip)**
+
+Extract all files, then double-click **START_HERE.html**. No Git account, cloning, or installation is required.
 
 [HTML report](GSE211956_SP1_teaching_report.html) · [Sample and methods notes](SP1_report.md)
 
@@ -8,7 +12,7 @@ This is an optional browsing exercise after Exercise 3. No R, Python, installati
 
 ## Open the report
 
-Download the repository and open `GSE211956_SP1_teaching_report.html` in a browser. You can also open the HTML file on GitHub, use **Download raw file**, save it, and open the saved file. GitHub's file viewer displays the HTML source.
+Download the ZIP above, extract all files, and open `START_HERE.html`. It links directly to the self-contained interactive report. The ZIP also includes prepared data and metadata exported from that report and its readable HTML/JavaScript source.
 
 The report includes its images, data for the interactive views, and JavaScript. Browsing works offline; following its external references requires internet access.
 

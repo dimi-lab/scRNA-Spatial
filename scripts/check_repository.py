@@ -9,6 +9,7 @@ import argparse
 import csv
 import gzip
 import hashlib
+import io
 import json
 import re
 import shutil
@@ -166,6 +167,17 @@ def validate(site: Path | None) -> None:
             target = (path.parent / unquote(url.path)).resolve()
             check(target.is_relative_to(ROOT) and target.exists(),
                   f"Broken Markdown link: {path.relative_to(ROOT)} -> {reference}", "markdown_links")
+    catalog = json.loads((ROOT / "assets/downloads.json").read_text(encoding="utf-8"))
+    check([x["id"] for x in catalog["exercises"]] == [1, 2, 3, 4],
+          "The student download catalog must contain exactly four exercises", "download_navigation")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    check(catalog["description"] in readme and catalog["description"] in home,
+          "Missing course companion subtitle", "download_navigation")
+    for exercise in catalog["exercises"]:
+        url = f"https://github.com/{catalog['repository']}/releases/download/{catalog['release_tag']}/{exercise['filename']}"
+        check(readme.count(url) >= 2 and home.count(url) >= 2,
+              f"Exercise {exercise['id']} needs download links at the top and in its section", "download_navigation")
     for path in ROOT.rglob("*"):
         if not path.is_file() or {".git", "_site", "tmp", "__pycache__", ".venv"}.intersection(path.relative_to(ROOT).parts):
             continue
@@ -201,6 +213,53 @@ def validate(site: Path | None) -> None:
                     expected_hash = entry["sha256"] if modification.get("restore_in_download", True) else modification["repository_sha256"]
                     check(found and hashlib.sha256(bundle.read(name)).hexdigest() == expected_hash,
                           f"Download differs from the documented package: {name}", "bundle_hashes")
+        generated = json.loads((site / "downloads/downloads.json").read_text(encoding="utf-8"))
+        check(len(generated["exercises"]) == 4, "Missing generated download records", "bundles")
+        for exercise in generated["exercises"]:
+            path = site / "downloads" / exercise["filename"]
+            check(path.is_file() and path.stat().st_size == exercise["bytes"] and digest(path) == exercise["sha256"],
+                  f"Download record mismatch: {exercise['filename']}", "bundles")
+        archive = site / "downloads/exercise-4-spatial.zip"
+        with zipfile.ZipFile(archive) as bundle:
+            prefix = "Exercise_4_spatial/"
+            check(bundle.testzip() is None, "Corrupt Exercise 4 ZIP", "spatial_bundle")
+            for entry in imported:
+                if entry["path"].startswith("exercises/optional-spatial/"):
+                    name = prefix + Path(entry["path"]).name
+                    check(hashlib.sha256(bundle.read(name)).hexdigest() == entry["sha256"],
+                          f"Exercise 4 original changed: {name}", "spatial_bundle")
+            manifest = csv.DictReader(io.StringIO(bundle.read(prefix + "MANIFEST_SHA256.csv").decode("utf-8")))
+            for entry in manifest:
+                payload = bundle.read(prefix + entry["file"])
+                check(len(payload) == int(entry["bytes"]) and hashlib.sha256(payload).hexdigest() == entry["sha256"],
+                      f"Exercise 4 manifest mismatch: {entry['file']}", "spatial_bundle")
+            from build_downloads import ReportParts
+            source = ReportParts((ROOT / "exercises/optional-spatial/GSE211956_SP1_teaching_report.html").read_text(encoding="utf-8"))
+            for key, value in source.data.items():
+                check(json.loads(bundle.read(prefix + f"data/{key}.json")) == json.loads(value),
+                      f"Exercise 4 JSON changed: {key}", "spatial_bundle")
+            sample = json.loads(source.data["report-data"])["samples"]["SP1"]
+            q = sample["q"]
+            metadata = list(csv.DictReader(io.StringIO(bundle.read(prefix + "metadata/spot-metadata.csv").decode("utf-8"))))
+            check(len(metadata) == 2940 and [x["barcode"] for x in metadata] == q["barcode"],
+                  "Exercise 4 spot IDs/count differ", "spatial_bundle")
+            for kind, filename in (("raw", "selected-gene-counts.csv.gz"), ("norm", "selected-gene-normalized.csv.gz")):
+                matrix = list(csv.reader(io.StringIO(gzip.decompress(bundle.read(prefix + "data/" + filename)).decode("utf-8"))))
+                check(matrix[0][1:] == q["barcode"] and len(matrix) == 39,
+                      f"Exercise 4 matrix dimensions differ: {kind}", "spatial_bundle")
+                for row in matrix[1:]:
+                    expected = sample[kind][row[0]]
+                    same = len(row[1:]) == len(expected) and all(
+                        (actual == "" if original is None else float(actual) == original)
+                        for actual, original in zip(row[1:], expected))
+                    check(same, f"Exercise 4 values changed: {kind}/{row[0]}", "spatial_bundle")
+            embedding = json.loads(source.data["cluster-embedding-data"])["samples"]["SP1"]
+            coords = list(csv.DictReader(io.StringIO(bundle.read(prefix + "data/embedding-coordinates.csv").decode("utf-8"))))
+            check(len(coords) == 2884 and [x["barcode"] for x in coords] == [q["barcode"][i] for i in embedding["indices"]],
+                  "Exercise 4 embedding IDs/count differ", "spatial_bundle")
+            for key, values in embedding["coords"].items():
+                check(all(float(row[key]) == value for row, value in zip(coords, values)),
+                      f"Exercise 4 coordinates changed: {key}", "spatial_bundle")
     for category, count in sorted(COUNTS.items()):
         print(f"{category}: {count} checks")
     if FAILURES:

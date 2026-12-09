@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Single-cell and spatial transcriptomics materials for courses and training: animations, R exercises, and reference figures.">
+  <meta name="description" content="Course companion materials for teaching single-cell and spatial transcriptomics analytics.">
   <title>scRNA-Spatial</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -11,13 +11,26 @@
 <a class="skip" href="#main">Skip to materials</a>
 <nav aria-label="Main navigation">
   <a href="https://github.com/dimi-lab/scRNA-Spatial">GitHub repository</a>
+  <a href="#downloads">Download exercises</a>
   <a href="#materials">Materials</a>
   <a href="#exercises">Exercises</a>
   <a href="lectures/quantitative-single-cell-spatial-transcriptomics.pdf">Lecture slides</a>
 </nav>
 <main id="main">
   <h1>Single-cell and spatial transcriptomics</h1>
-  <p>Materials for courses and training in quantitative analysis of single-cell and spatial transcriptomics.</p>
+  <p><strong>Course companion materials for teaching single-cell and spatial transcriptomics analytics.</strong></p>
+
+  <section id="downloads" aria-labelledby="downloads-title">
+    <h2 id="downloads-title">Download an exercise</h2>
+    <p><strong>Choose one ZIP, save it, and extract all files. No Git account or cloning is needed.</strong></p>
+    <table><thead><tr><th>Exercise</th><th>Direct ZIP download</th><th>Included</th></tr></thead><tbody>
+      <tr><td><strong>Exercise 1: QC and normalization</strong></td><td><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-1.zip">Download Exercise 1 ZIP (37 MB)</a></strong></td><td>Prepared counts, metadata, R code, and reference results</td></tr>
+      <tr><td><strong>Exercise 2: Dimension reduction and sample effects</strong></td><td><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-2.zip">Download Exercise 2 ZIP (63 MB)</a></strong></td><td>Normalized data, metadata, R code, and reference results</td></tr>
+      <tr><td><strong>Exercise 3: Cell typing and marker checks</strong></td><td><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-3.zip">Download Exercise 3 ZIP (58 MB)</a></strong></td><td>Prepared Study A/B data, metadata, R code, and reference results</td></tr>
+      <tr><td><strong>Exercise 4: One spatial example (optional)</strong></td><td><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-4-spatial.zip">Download Exercise 4 ZIP (10 MB)</a></strong></td><td>SP1 report, prepared report data/metadata, and HTML/JavaScript source</td></tr>
+    </tbody></table>
+    <p>Exercises 1–3: open <code>START_HERE.R</code> in R/RStudio. Exercise 4: double-click <code>START_HERE.html</code>; no installation is required.</p>
+  </section>
 
   <table class="animation-previews" aria-label="Animation previews">
     <thead><tr><th scope="col" width="50%"><a href="modules/scrna-animation/index.html">scRNA-seq animation</a></th><th scope="col" width="50%"><a href="modules/klein-bottle/index.html">Manifold explorer</a></th></tr></thead>
@@ -28,15 +41,15 @@
   </table>
 
   <h2 id="materials">Materials</h2>
-  <ol>
+  <ul>
     <li><a href="modules/scaling/index.html">Single-cell scaling</a>: source-linked timeline of reported dataset sizes, 2009–2026.</li>
     <li><a href="modules/scrna-animation/index.html">scRNA-seq procedure animation</a>: tissue, FACS, capture, cell barcodes, UMIs, and the count matrix.</li>
     <li><a href="guides/exercise-1.html">Exercise 1: QC and normalization</a>.</li>
     <li><a href="guides/exercise-2.html">Exercise 2: dimension reduction and sample effects</a>.</li>
     <li><a href="guides/exercise-3.html">Exercise 3: cell typing and marker checks</a>.</li>
-    <li><a href="exercises/optional-spatial/index.html">Optional exercise: one spatial transcriptomics example</a>.</li>
+    <li><a href="exercises/optional-spatial/index.html">Exercise 4 (optional): one spatial transcriptomics example</a>.</li>
     <li><a href="modules/klein-bottle/index.html">Manifold teaser: Klein bottle</a>.</li>
-  </ol>
+  </ul>
   <p><a href="lectures/quantitative-single-cell-spatial-transcriptomics.pdf">Download the lecture slides and supplementary material (PDF)</a>.</p>
 
   <h2>Single-cell scaling</h2>
@@ -48,8 +61,9 @@
 
   <section id="exercises" aria-label="Exercises">
     <h2>Exercise 1: QC and normalization</h2>
+    <p><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-1.zip">Download the complete Exercise 1 ZIP (37 MB)</a></strong> — includes prepared data, metadata, R code, and reference results.</p>
     <p>Calculate library sizes, detected genes, and mitochondrial percentages for 9,885 deposited cells from six ovarian cancer omental samples (GSE147082). The supplied primary QC policy retains 9,506 cells.</p>
-    <p><a href="guides/exercise-1.html">Instructions</a> · <a href="downloads/exercise-1.zip" download>Download Exercise 1</a> · Base R</p>
+    <p><a href="guides/exercise-1.html">Instructions</a> · <a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-1.zip">Download Exercise 1 ZIP</a> · Base R</p>
     <figure>
       <a href="assets/figures/exercise-1-qc.png"><img src="assets/figures/exercise-1-qc.png" width="1700" height="800" loading="lazy" alt="Shared-axis QC plots before and after primary filtering"></a>
       <figcaption>QC before and after filtering. Removed cells remain visible for orientation.</figcaption>
@@ -60,16 +74,18 @@
     </figure>
 
     <h2>Exercise 2: dimension reduction and sample effects</h2>
+    <p><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-2.zip">Download the complete Exercise 2 ZIP (63 MB)</a></strong> — includes prepared data, metadata, R code, and reference results.</p>
     <p>Compare PCA, t-SNE, and UMAP for the same 9,506 cells before and after linear sample adjustment. Inspect patient-associated structure and parameter sensitivity.</p>
-    <p><a href="guides/exercise-2.html">Instructions</a> · <a href="downloads/exercise-2.zip" download>Download Exercise 2</a> · R with scater and BiocNeighbors; base-R replay available</p>
+    <p><a href="guides/exercise-2.html">Instructions</a> · <a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-2.zip">Download Exercise 2 ZIP</a> · R with scater and BiocNeighbors; base-R replay available</p>
     <figure>
       <a href="assets/figures/exercise-2-pca.png"><img src="assets/figures/exercise-2-pca.png" width="1800" height="840" loading="lazy" alt="PCA colored by patient before and after sample adjustment"></a>
       <figcaption>PCA before and after adjustment, colored by patient. Each fit has its own axes. Patient mixing alone does not establish biological accuracy.</figcaption>
     </figure>
 
     <h2>Exercise 3: cell typing and marker checks</h2>
+    <p><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-3.zip">Download the complete Exercise 3 ZIP (58 MB)</a></strong> — includes prepared data, metadata, R code, and reference results.</p>
     <p>Compare Study A's 9,506 cells with an 87-gene extract of 51,786 cells from Study B (GSE165897). Build patient-balanced signatures, inspect marker expression, and check gradients.</p>
-    <p><a href="guides/exercise-3.html">Instructions</a> · <a href="downloads/exercise-3.zip" download>Download Exercise 3</a> · Base R</p>
+    <p><a href="guides/exercise-3.html">Instructions</a> · <a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-3.zip">Download Exercise 3 ZIP</a> · Base R</p>
     <figure>
       <a href="assets/figures/exercise-3-signatures.png"><img src="assets/figures/exercise-3-signatures.png" width="1800" height="1191" loading="lazy" alt="Aligned Study A and Study B mean-expression signature heatmaps"></a>
       <figcaption>Study A and Study B signatures, shown on aligned axes. Missing measurements remain explicit.</figcaption>
@@ -79,14 +95,15 @@
       <figcaption>EPCAM expression on the supplied t-SNE coordinates. Study A's labels are teaching inferences; reference matches are proposals.</figcaption>
     </figure>
     <section id="optional-spatial" aria-labelledby="optional-spatial-title">
-      <h2 id="optional-spatial-title">Optional exercise: one spatial transcriptomics example</h2>
+      <h2 id="optional-spatial-title">Exercise 4 (optional): one spatial transcriptomics example</h2>
+      <p><strong><a href="https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-4-spatial.zip">Download the complete Exercise 4 ZIP (10 MB)</a></strong> — includes the report, prepared view data/metadata, and HTML/JavaScript source.</p>
       <p>Browse SP1, one 10x Visium ovarian cancer section from GSE211956. Compare tissue overlays, QC, gene expression, UMAP/t-SNE, and single-cell reference heatmaps in the supplied report.</p>
       <p><a href="exercises/optional-spatial/index.html">Browsing guide</a> · <a href="exercises/optional-spatial/GSE211956_SP1_teaching_report.html">Open the interactive report</a> · <a href="exercises/optional-spatial/GSE211956_SP1_teaching_report.html" download>Download HTML report</a></p>
       <figure>
         <a href="exercises/optional-spatial/GSE211956_SP1_teaching_report.html"><img src="assets/figures/spatial-sp1-overview.jpg" width="600" height="612" loading="lazy" alt="SP1 expression clusters over the supplied H&E tissue image"></a>
         <figcaption>Supplied tissue map: 2,884 retained spots and six expression clusters. Spots can contain multiple cells; cluster colors do not establish cell types.</figcaption>
       </figure>
-      <p>Browsing only. No software installation or analysis run is required.</p>
+      <p>Browsing only. Extract the ZIP and open <code>START_HERE.html</code>. No installation is required. Prepared exports cover the report display panel, rather than the full source count matrix or parent R analysis workflow.</p>
     </section>
   </section>
 
@@ -94,10 +111,10 @@
   <p><a href="modules/klein-bottle/index.html">Open the Klein bottle explorer</a>. Move along a two-dimensional surface represented in three dimensions. Crossings in the immersion are not surface junctions.</p>
 
   <h2>Setup</h2>
-  <p>Download and extract an exercise ZIP. Open R or RStudio in the extracted folder and run:</p>
+  <p>For Exercises 1–3, download one ZIP above, extract all files, and set R/RStudio’s working directory to the extracted exercise folder. Then run:</p>
   <pre><code>source("START_HERE.R")</code></pre>
   <p>For the complete workflow, use <code>source("run_all.R")</code> instead. Each exercise includes standalone inputs and saved reference results. Exercise 2's guide explains dependency installation and the base-R replay option.</p>
-  <p>The browser animations need WebGL support. The three R exercises use scRNA-seq; the optional spatial example is a standalone browser report. Figures above are supplied saved results.</p>
+  <p>For Exercise 4, open <code>START_HERE.html</code> in the extracted ZIP. The browser animations need WebGL support. The three R exercises use scRNA-seq; the optional spatial example is a standalone browser report. Figures above are supplied saved results.</p>
 </main>
 <footer><a href="https://github.com/dimi-lab/scRNA-Spatial">dimi-lab/scRNA-Spatial</a></footer>
 </body>

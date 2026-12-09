@@ -64,3 +64,11 @@ Browser smoke checks confirmed that the guide opens the report, the t-SNE contro
 ## Updated lecture presentation
 
 The later-supplied main-and-supplementary PDF replaces the canonical lecture file without changing its path. The copy matches the supplied file byte-for-byte and opens as 51 pages. Representative pages were rendered and inspected; the Exercise 1, 2, and 3 headings remain at pages 9, 20, and 24, preserving guide links. The current import hash and superseded Git revision are recorded in provenance. The supplied PDF content was not edited.
+
+## Four direct student downloads
+
+The home page and README now identify the repository as course companion materials for teaching single-cell and spatial transcriptomics analytics. Both include a four-exercise ZIP table and repeat the direct download link in each exercise section. Student instructions start with downloading and extracting one bundle. `assets/downloads.json` records the versioned release URLs; the generated download manifest records byte sizes and SHA-256 digests.
+
+The four archives contain 105, 83, 119, and 18 files and are approximately 36.8, 63.0, 57.8, and 10.0 MB. The first three preserve the previously validated teaching packages. Exercise 4 includes the original SP1 report/note, a portable browser start page, its three original JSON data blocks, 38-gene count/normalized display exports, 2,940-spot metadata, 2,884-spot coordinates, and the embedded JavaScript/CSS source. These exports preserve report values and precision; they do not add an unavailable full source matrix or parent R workflow.
+
+All 1,985 repository/site checks passed, including 111 checks on the fourth bundle's originals, checksums, JSON identity, CSV values, spot IDs, and embedding coordinates. The fourth ZIP was extracted and its start-page links resolved within its own folder. The local home page was reviewed in a browser: all four ZIP links and the subtitle were visible, with no horizontal overflow. No analysis was rerun.

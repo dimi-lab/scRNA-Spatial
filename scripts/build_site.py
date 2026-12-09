@@ -2,13 +2,11 @@
 from __future__ import annotations
 
 import shutil
-import zipfile
-import json
+from build_downloads import build_downloads
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
-EXCLUDED = {"__pycache__", ".Rproj.user", "output", "replay", "source_downloads"}
 
 
 def build() -> None:
@@ -24,32 +22,7 @@ def build() -> None:
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     optional = Path("exercises/optional-spatial")
     shutil.copytree(ROOT / optional, SITE / optional, dirs_exist_ok=True)
-    downloads = SITE / "downloads"
-    downloads.mkdir(exist_ok=True)
-    overrides = json.loads((ROOT / "provenance/repository-overrides.json").read_text(encoding="utf-8"))
-    original_files = {x["path"]: ROOT / x["original_copy"] for x in overrides["overrides"]
-                      if x.get("restore_in_download", True)}
-    for n in (1, 2, 3):
-        folder = ROOT / "exercises" / f"exercise-{n}"
-        target = downloads / f"exercise-{n}.zip"
-        # Match original extraction names, which are referenced in package READMEs.
-        archive_root = f"Exercise_{n}_course"
-        count = 0
-        with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as out:
-            for path in sorted(folder.rglob("*")):
-                rel = path.relative_to(folder)
-                if not path.is_file() or EXCLUDED.intersection(rel.parts):
-                    continue
-                if path.suffix in {".zip", ".pyc"} or path.name in {".Rhistory", ".RData", "Rplots.pdf"}:
-                    continue
-                # Fixed timestamps and sorted paths produce repeatable archives.
-                item = zipfile.ZipInfo(f"{archive_root}/{rel.as_posix()}", (2026, 12, 7, 0, 0, 0))
-                item.compress_type = zipfile.ZIP_DEFLATED
-                item.external_attr = 0o100644 << 16
-                payload = original_files.get(path.relative_to(ROOT).as_posix(), path)
-                out.writestr(item, payload.read_bytes(), compresslevel=6)
-                count += 1
-        print(f"Exercise {n}: {count} files, {target.stat().st_size / 1_000_000:.1f} MB")
+    build_downloads(SITE / "downloads")
     print(f"Site ready: {SITE}")
 
 

@@ -14,10 +14,10 @@ The supplied lecture provides a teaching sequence. The three R exercises impleme
 
 ## Before class
 
-1. Open each browser lesson and the optional SP1 report on the presentation computer. Site preview instructions for maintainers are in the [quick start](QUICKSTART.md).
+1. Open each browser lesson and the optional SP1 report on the presentation computer. Site preview instructions for maintainers are in [Publishing](PUBLISHING.md).
 2. Use an R environment to run each exercise's `run_all.R`. Install Exercise 2 dependencies before class. See the recorded versions in its README/provenance.
 3. Compare outputs with the bundled reference results and run the package tests below.
-4. Distribute the full repository or the site builder's individual exercise ZIPs. Each exercise includes standalone inputs. Students can start at Exercise 2 or 3 without first recomputing earlier outputs.
+4. Distribute the four direct exercise ZIP links from the home page. Exercises 1–3 include standalone prepared inputs and R code; Exercise 4 includes the SP1 browser report, prepared report exports, metadata, and HTML/JavaScript source. Students do not need to clone the repository or recompute earlier exercises.
 
 ## Handoffs
 

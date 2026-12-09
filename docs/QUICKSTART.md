@@ -1,58 +1,53 @@
 # Student quick start
 
-Download and extract the repository, or download an individual exercise bundle from the built course site. Keep each exercise folder intact. Paths below start at the repository root.
+Choose **one exercise ZIP** from the table below. Save it, use **Extract All**, and keep the extracted folder intact. You do not need a Git account or to clone the repository.
 
-## Browser lessons
+| Exercise | Download | Extracted folder | Start with |
+|---|---|---|---|
+| 1: QC and normalization | [Exercise 1 ZIP](https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-1.zip) | `Exercise_1_course` | `START_HERE.R` in R/RStudio |
+| 2: Dimension reduction and sample effects | [Exercise 2 ZIP](https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-2.zip) | `Exercise_2_course` | `START_HERE.R` in R/RStudio |
+| 3: Cell typing and marker checks | [Exercise 3 ZIP](https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-3.zip) | `Exercise_3_course` | `START_HERE.R` in R/RStudio |
+| 4: Spatial example (optional) | [Exercise 4 ZIP](https://github.com/dimi-lab/scRNA-Spatial/releases/download/course-downloads-v1/exercise-4-spatial.zip) | `Exercise_4_spatial` | Double-click `START_HERE.html` |
 
-Open the HTML directly, or run the local preview:
+## Exercises 1 through 3
 
-```bash
-python scripts/build_site.py
-python -m http.server 8000 --bind 127.0.0.1 --directory _site
-```
+The ZIPs include prepared data, metadata, R source code, instructions, and saved reference figures/results. Each exercise can be used independently.
 
-Visit http://127.0.0.1:8000. The scaling lesson works offline. The procedure lesson needs WebGL 2, and the Klein bottle needs WebGL. External reference links need internet access. No npm install or JavaScript build is required.
-
-## R exercises
-
-Use R or RStudio. Set the working directory to the exercise folder before sourcing a script. For example, from the repository root:
+1. Download and extract the chosen ZIP.
+2. Open R or RStudio. In RStudio, choose **Session → Set Working Directory → Choose Directory** and select the extracted exercise folder. It should contain `START_HERE.R` and `run_all.R`.
+3. Open `START_HERE.R` and work through it, or run the walkthrough using the command below.
 
 ```r
-setwd("exercises/exercise-1")
 source("START_HERE.R")
 ```
 
-If using RStudio's menus, choose **Session → Set Working Directory → Choose Directory**, and select the exercise folder. Check `file.exists("START_HERE.R")` returns `TRUE`.
+For the complete workflow instead, run:
 
-| Exercise | Folder | Walkthrough | Complete workflow | Requirements |
-|---|---|---|---|---|
-| 1 | `exercises/exercise-1` | `source("START_HERE.R")` | `source("run_all.R")` | Base R |
-| 2 | `exercises/exercise-2` | `source("START_HERE.R")` | `source("run_all.R")` | R + scater + BiocNeighbors |
-| 3 | `exercises/exercise-3` | `source("START_HERE.R")` | `source("run_all.R")` | Base R |
+```r
+source("run_all.R")
+```
 
-The walkthrough and complete workflow are alternatives. Running both may repeat expensive computation. Exercise 2 installs missing packages with `source("install_dependencies.R")`; do this before class with internet access. Its saved-result replay, `source("REPLAY_PLOTS.R")`, uses base R and does not refit the analyses.
+Use the walkthrough or the complete workflow as appropriate; executing both may repeat computation.
 
-The supplied reference runs used R 4.5.3; use the package-specific recorded environment when numerical reproducibility matters. Newer or different numerical libraries may change embeddings. Dense matrices need available RAM; no universal runtime or memory minimum was established by this integration.
+**Exercises 1 and 3:** base R only. **Exercise 2:** install missing dependencies before class using `source("install_dependencies.R")` with internet access. Its base-R replay, `source("REPLAY_PLOTS.R")`, draws the supplied saved results without refitting PCA, t-SNE, UMAP, or adjustment.
 
-## Optional spatial example
+The reference runs used R 4.5.3; exact environments are recorded in the exercise packages. Embeddings can differ across numerical libraries and software versions. If a file is missing, check that you extracted the whole ZIP and that `file.exists("START_HERE.R")` returns `TRUE` in R.
 
-After Exercise 3, [browse the SP1 spatial transcriptomics example](../exercises/optional-spatial/README.md). Download and open its [standalone HTML report](../exercises/optional-spatial/GSE211956_SP1_teaching_report.html) in a browser. No R, Python, or installation is required for this optional exercise.
+## Exercise 4 optional spatial example
 
-Compare the same spots across tissue, UMAP, and t-SNE; inspect QC and gene overlays; then browse the paired reference heatmaps. This example uses GSE211956, a separate dataset from the three R exercises.
+Extract the fourth ZIP and double-click **START_HERE.html**. Follow its link to the standalone SP1 report. No R, Python, Git, or installation is required for browsing.
 
-## What to turn in
+Compare the same spots across tissue, UMAP, and t-SNE; inspect QC and gene overlays; then browse the paired reference heatmaps. The bundle includes prepared report data and metadata, selected-gene CSV exports, and the HTML/JavaScript source. Those exports cover the report's display panel; the full-transcriptome source matrix and parent R analysis workflow were not supplied. See the bundle README and sample note for details.
 
-Use your instructor's assignment requirements. Suggested discussion prompts:
+## Discussion prompts
 
-1. **Exercise 1:** state your exclusion policy, report retained cells, distinguish review flags from exclusions, and explain how library-size scaling differs from a log transform.
-2. **Exercise 2:** compare the same cells by patient and teaching type before/after adjustment; explain a tradeoff that patient mixing alone cannot resolve.
-3. **Exercise 3:** support or question a proposed label using signatures and individual markers; distinguish matching genes from check-only genes and describe missing evidence.
+- **Exercise 1:** explain your QC policy and how library-size scaling differs from a log transform.
+- **Exercise 2:** compare the same cells by patient and teaching type before/after adjustment; explain a tradeoff that patient mixing alone cannot resolve.
+- **Exercise 3:** support or question a proposed label using signatures and individual markers; describe missing evidence.
+- **Exercise 4:** compare an embedding with tissue context and distinguish a spot's expression from a single-cell identity.
 
-## Troubleshooting
+Use your instructor's assignment requirements for submission.
 
-- **File not found in R:** check `getwd()` and that the full exercise folder was extracted.
-- **Missing R package:** use Exercise 2's installer. Exercises 1 and 3 need no extra student packages.
-- **Exercise 2 cannot install packages during class:** use `REPLAY_PLOTS.R`, and identify your output as a replay of supplied results.
-- **Blank 3D lesson:** use a desktop browser with the required WebGL support. Check the lesson's failure message; external citations are optional for running it.
-- **Want to inspect results first:** see `expected_results/` in Exercises 1–2 and `reference/` in Exercise 3.
+## Browser animations
 
+The [procedure animation guide](../modules/scrna-animation/README.md) and [Klein bottle guide](../modules/klein-bottle/README.md) explain how to open those separate HTML lessons. Their 3D views need WebGL support. Site build and preview instructions for maintainers are in [Publishing](PUBLISHING.md).

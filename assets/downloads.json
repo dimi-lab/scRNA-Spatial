@@ -1,0 +1,12 @@
+{
+  "repository": "dimi-lab/scRNA-Spatial",
+  "release_tag": "course-downloads-v1",
+  "release_title": "Exercise ZIP downloads",
+  "description": "Course companion materials for teaching single-cell and spatial transcriptomics analytics.",
+  "exercises": [
+    {"id": 1, "filename": "exercise-1.zip", "folder": "exercises/exercise-1", "archive_root": "Exercise_1_course", "kind": "r", "title": "QC and normalization"},
+    {"id": 2, "filename": "exercise-2.zip", "folder": "exercises/exercise-2", "archive_root": "Exercise_2_course", "kind": "r", "title": "Dimension reduction and sample effects"},
+    {"id": 3, "filename": "exercise-3.zip", "folder": "exercises/exercise-3", "archive_root": "Exercise_3_course", "kind": "r", "title": "Cell typing and marker checks"},
+    {"id": 4, "filename": "exercise-4-spatial.zip", "folder": "exercises/optional-spatial", "archive_root": "Exercise_4_spatial", "kind": "spatial", "title": "One spatial example (optional)"}
+  ]
+}
